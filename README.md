@@ -44,6 +44,10 @@ pressing force // piano-wise
 
 ### MIDI Receiver Design
 
+### MIDI Storage Design
+
+![MidiController_MidiStorage_Design.svg](docs/res/MidiController_MidiStorage_Design.svg)
+
 ### MIDI Mapper Design
 
 ![MidiController_MidiMapper_Design.svg](docs/res/MidiController_MidiMapper_Design.svg)
