@@ -18,3 +18,6 @@
 ## Resources
 
 1. [Set Java version in Maven](https://www.baeldung.com/maven-java-version) by Geeks For Geeks
+2. [Java MIDI ShortMessage](https://docs.oracle.com/en/java/javase/25/docs//api/java.desktop/javax/sound/midi/ShortMessage.html)
+   by Oracle
+3. 
