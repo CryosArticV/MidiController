@@ -9,9 +9,7 @@
 
 ## About
 
-## Design
-
-### MIDI Input
+## Data Handling
 
 MIDI input has the:
 
@@ -29,11 +27,11 @@ false // is key toggable
 pressing force // piano-wise
 ```
 
-### System Design
+## System Design
 
 ![MidiController.flowchart.drawio.svg](docs/res/MidiController.flowchart.drawio.svg)
 
-#### MIDI Receiver Design
+### MIDI Receiver Design
 
 ## Requirements
 
