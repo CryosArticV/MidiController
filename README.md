@@ -23,7 +23,7 @@ MIDI input has the:
 public record MidiKey {
     int midiCode;
     float pressingForce;
-    // /*Insert Class*/ keyBinding;
+    int keyBinding;
     boolean isTogglable;
     boolean isToggled;
 }
