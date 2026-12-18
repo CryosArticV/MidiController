@@ -29,11 +29,13 @@ pressing force // piano-wise
 
 ## System Design
 
-![MidiController.flowchart.drawio.svg](docs/res/MidiController.flowchart.drawio.svg)
+![MidiController_Overall_Design.svg](docs/res/MidiController_Overall_Design.svg)
 
 ### MIDI Receiver Design
 
 ### MIDI Mapper Design
+
+![MidiController_MidiMapper_Design.svg](docs/res/MidiController_MidiMapper_Design.svg)
 
 ## Requirements
 
