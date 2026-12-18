@@ -33,6 +33,8 @@ pressing force // piano-wise
 
 ### MIDI Receiver Design
 
+### MIDI Mapper Design
+
 ## Requirements
 
 1. PowerShell 7.7 (Some CLI)
