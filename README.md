@@ -31,7 +31,7 @@ pressing force // piano-wise
 
 ### System Design
 
-![MidiController.flowchart.drawio.svg](res/MidiController.flowchart.drawio.svg)
+![MidiController.flowchart.drawio.svg](docs/res/MidiController.flowchart.drawio.svg)
 
 #### MIDI Receiver Design
 
