@@ -40,6 +40,7 @@ pressing force // piano-wise
 1. PowerShell 7.7 (Some CLI)
 2. Java 25.0.2
 3. Maven 3.10.2
+4. JetBrains IntelliJ IDEA (or a Java IDE)
 
 ## Resources
 
