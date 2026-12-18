@@ -1,3 +1,0 @@
-# Resources
-
-1. 
