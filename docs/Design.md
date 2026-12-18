@@ -17,3 +17,7 @@ KEY_A // keyboard --> A
 false // is key toggable
 pressing force // piano-wise
 ```
+
+## System Design
+
+![MidiController.flowchart.drawio.svg](res/MidiController.flowchart.drawio.svg)
