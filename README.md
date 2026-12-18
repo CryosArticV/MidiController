@@ -13,10 +13,21 @@
 
 MIDI input has the:
 
-1. key num,
-2. pressing force (piano)
-3. name
-4. keybinding
+1. midi key num: the midi key's code
+2. pressing force (piano): How hard was the key pressed
+3. Keybinding: Mouse or Key to be pressed or moved
+4. isTogglable: is the key togglable
+5. isToggled: is the key on or off
+
+```java
+public record MidiKey {
+    int midiCode;
+    float pressingForce;
+    // /*Insert Class*/ keyBinding;
+    boolean isTogglable;
+    boolean isToggled;
+}
+```
 
 Example:
 
