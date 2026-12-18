@@ -1,6 +1,8 @@
-# Resources
+# Design
 
-1. 
+## MIDI Input
+
+MIDI input has the:
 
 1. key num,
 2. pressing force (piano)
@@ -13,4 +15,5 @@ Example:
 KEY_A // keyboard --> A
 64 // midi key - dont know what the actual num is
 false // is key toggable
+pressing force // piano-wise
 ```
