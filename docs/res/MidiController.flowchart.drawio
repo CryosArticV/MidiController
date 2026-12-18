@@ -1,6 +1,26 @@
-<mxfile host="Electron">
-  <diagram name="Page-1" id="bt-gu-AyeXAyFCKiPbaG">
-    <mxGraphModel dx="4330" dy="2500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+<mxfile host="Electron" pages="2">
+  <diagram id="bZDJvk_4P3xNOU-2CPdC" name="Page-2">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="x2XmSvHqLP9hM5YfoR7P-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="" vertex="1">
+          <mxGeometry height="340" width="220" x="366" y="323" as="geometry" />
+        </mxCell>
+        <mxCell id="x2XmSvHqLP9hM5YfoR7P-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fontFamily=Lucida Console;" value="MIDI Receiver" vertex="1">
+          <mxGeometry height="30" width="220" x="366" y="293" as="geometry" />
+        </mxCell>
+        <mxCell id="x2XmSvHqLP9hM5YfoR7P-3" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;strokeColor=light-dark(#8BCB9F, #255c37);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#E7F6EC, #142018);fontFamily=Lucida Console;" value="Run" vertex="1">
+          <mxGeometry height="100" width="160" x="-29" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="x2XmSvHqLP9hM5YfoR7P-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Receive&lt;div&gt;MIDI Input&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="406" y="350" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Overall System Design" id="bt-gu-AyeXAyFCKiPbaG">
+    <mxGraphModel dx="2101" dy="1213" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -133,7 +153,7 @@
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-40" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-48" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-39" value="No">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="qv0B2LSS26iEiIgkSvVQ-67" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;strokeColor=light-dark(#FF0080,#007FFF);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="MidiKey">
+        <mxCell id="qv0B2LSS26iEiIgkSvVQ-67" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;strokeColor=light-dark(#FF0080,#007FFF);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-54" value="MidiKey">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1470" y="220" as="targetPoint" />
           </mxGeometry>
@@ -183,11 +203,11 @@
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-75" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-73" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-35">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="qv0B2LSS26iEiIgkSvVQ-76" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-73" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#5A626E,#007FFF);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="Midi Key">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="qv0B2LSS26iEiIgkSvVQ-76" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-73" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#5A626E,#007FFF);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-64" value="Midi Key">
+          <mxGeometry relative="1" x="0.1039" as="geometry">
             <Array as="points">
               <mxPoint x="1400" y="989" />
-              <mxPoint x="1400" y="631" />
+              <mxPoint x="1400" y="692" />
             </Array>
             <mxPoint x="1460" y="631" as="targetPoint" />
           </mxGeometry>
