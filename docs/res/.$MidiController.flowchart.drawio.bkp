@@ -1,26 +1,65 @@
 <mxfile host="Electron" pages="2">
   <diagram id="bZDJvk_4P3xNOU-2CPdC" name="Page-2">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+    <mxGraphModel dx="3766" dy="1684" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="x2XmSvHqLP9hM5YfoR7P-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="" vertex="1">
-          <mxGeometry height="340" width="220" x="366" y="323" as="geometry" />
+          <mxGeometry height="340" width="220" x="571" y="733" as="geometry" />
         </mxCell>
-        <mxCell id="x2XmSvHqLP9hM5YfoR7P-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fontFamily=Lucida Console;" value="MIDI Receiver" vertex="1">
-          <mxGeometry height="30" width="220" x="366" y="293" as="geometry" />
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-5" edge="1" parent="1" source="x2XmSvHqLP9hM5YfoR7P-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="WBY5Gjc9IF3JNMsz3vGw-2">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="x2XmSvHqLP9hM5YfoR7P-3" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;strokeColor=light-dark(#8BCB9F, #255c37);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#E7F6EC, #142018);fontFamily=Lucida Console;" value="Run" vertex="1">
-          <mxGeometry height="100" width="160" x="-29" y="170" as="geometry" />
+          <mxGeometry height="100" width="160" x="-650" y="160" as="geometry" />
         </mxCell>
         <mxCell id="x2XmSvHqLP9hM5YfoR7P-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Receive&lt;div&gt;MIDI Input&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="160" x="406" y="350" as="geometry" />
+          <mxGeometry height="100" width="160" x="340" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="f4VHHUATEzJ0DCvZgy0o-1" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;strokeColor=light-dark(#E8C36A, #624300);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;MidiStorage.size&lt;div&gt;&amp;gt;= 10&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="150" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="f4VHHUATEzJ0DCvZgy0o-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fontFamily=Lucida Console;" value="Midi Mapper" vertex="1">
+          <mxGeometry height="30" width="220" x="240" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=32;fontColor=light-dark(#1B1F24, #cfd3d7);fontFamily=Lucida Console;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Midi Mapper" vertex="1">
+          <mxGeometry height="73" width="510" x="-810" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Get config file" vertex="1">
+          <mxGeometry height="100" width="160" x="-650" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-8" edge="1" parent="1" source="WBY5Gjc9IF3JNMsz3vGw-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="x2XmSvHqLP9hM5YfoR7P-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-6" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;strokeColor=light-dark(#8BCB9F, #255c37);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#E7F6EC, #142018);fontFamily=Lucida Console;" value="Start Process" vertex="1">
+          <mxGeometry height="100" width="160" x="340" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fontFamily=Lucida Console;" value="Midi Input to MidiKey" vertex="1">
+          <mxGeometry height="30" width="205" x="-809" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-16" edge="1" parent="1" source="WBY5Gjc9IF3JNMsz3vGw-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="WBY5Gjc9IF3JNMsz3vGw-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-11" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;strokeColor=light-dark(#8BCB9F, #255c37);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#E7F6EC, #142018);fontFamily=Lucida Console;" value="Parse Config&lt;div&gt;File&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="-650" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-12" edge="1" parent="1" source="WBY5Gjc9IF3JNMsz3vGw-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="WBY5Gjc9IF3JNMsz3vGw-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-17" edge="1" parent="1" source="WBY5Gjc9IF3JNMsz3vGw-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="WBY5Gjc9IF3JNMsz3vGw-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Get Line" vertex="1">
+          <mxGeometry height="100" width="160" x="-650" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="WBY5Gjc9IF3JNMsz3vGw-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Parse using&lt;div&gt;CSV&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="-650" y="725" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram name="Overall System Design" id="bt-gu-AyeXAyFCKiPbaG">
-    <mxGraphModel dx="2101" dy="1213" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -49,55 +88,55 @@
           <mxGeometry height="30" width="220" x="690" y="195" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="" vertex="1">
-          <mxGeometry height="570" width="220" x="265" y="52" as="geometry" />
+          <mxGeometry height="570" width="220" x="315" y="174" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fontFamily=Lucida Console;" value="MIDI Threads Setup" vertex="1">
-          <mxGeometry height="30" width="220" x="265" y="22" as="geometry" />
+          <mxGeometry height="30" width="220" x="315" y="144" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="" vertex="1">
-          <mxGeometry height="570" width="220" x="20" y="52" as="geometry" />
+          <mxGeometry height="570" width="220" x="70" y="174" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-9" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Choose Config" vertex="1">
-          <mxGeometry height="100" width="160" x="50" y="212" as="geometry" />
+          <mxGeometry height="100" width="160" x="100" y="334" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-8" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-6" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;strokeColor=light-dark(#8BCB9F, #255c37);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#E7F6EC, #142018);fontFamily=Lucida Console;" value="Midi UI" vertex="1">
-          <mxGeometry height="100" width="160" x="50" y="72" as="geometry" />
+          <mxGeometry height="100" width="160" x="100" y="194" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Choose MIDI Device" vertex="1">
-          <mxGeometry height="100" width="160" x="50" y="352" as="geometry" />
+          <mxGeometry height="100" width="160" x="100" y="474" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-11" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;strokeColor=light-dark(#8BCB9F, #255c37);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#E7F6EC, #142018);fontFamily=Lucida Console;" value="Run" vertex="1">
-          <mxGeometry height="100" width="160" x="50" y="492" as="geometry" />
+          <mxGeometry height="100" width="160" x="100" y="614" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-12" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fontFamily=Lucida Console;" value="Config and Device Setup" vertex="1">
-          <mxGeometry height="30" width="220" x="20" y="22" as="geometry" />
+          <mxGeometry height="30" width="220" x="70" y="144" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-19" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-15" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;strokeColor=light-dark(#8BCB9F, #255c37);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#E7F6EC, #142018);fontFamily=Lucida Console;" value="Run" vertex="1">
-          <mxGeometry height="100" width="160" x="295" y="72" as="geometry" />
+          <mxGeometry height="100" width="160" x="345" y="194" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-18" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-17">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Send Config&lt;div&gt;to MidiMapper&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="160" x="295" y="212" as="geometry" />
+          <mxGeometry height="100" width="160" x="345" y="334" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Send MIDI Device&lt;div&gt;to MIDI Receiver&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="160" x="295" y="352" as="geometry" />
+          <mxGeometry height="100" width="160" x="345" y="474" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-22" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;strokeColor=light-dark(#8BCB9F, #255c37);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#E7F6EC, #142018);fontFamily=Lucida Console;" value="Start Processes" vertex="1">
-          <mxGeometry height="100" width="160" x="295" y="492" as="geometry" />
+          <mxGeometry height="100" width="160" x="345" y="614" as="geometry" />
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-23" edge="1" parent="1" source="qv0B2LSS26iEiIgkSvVQ-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qv0B2LSS26iEiIgkSvVQ-22">
           <mxGeometry relative="1" as="geometry" />
@@ -214,6 +253,9 @@
         </mxCell>
         <mxCell id="qv0B2LSS26iEiIgkSvVQ-73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);fontFamily=Lucida Console;" value="Send MidiKey&lt;div&gt;to Midi UI&lt;/div&gt;" vertex="1">
           <mxGeometry height="100" width="160" x="1010" y="939" as="geometry" />
+        </mxCell>
+        <mxCell id="nwVRVtdtPYPtLjAEzdIG-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=32;fontColor=light-dark(#1B1F24, #cfd3d7);fontFamily=Lucida Console;" value="Overall System Design" vertex="1">
+          <mxGeometry height="73" width="510" x="40" y="37" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
