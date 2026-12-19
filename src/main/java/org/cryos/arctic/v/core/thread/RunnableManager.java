@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.thread;
+package org.cryos.arctic.v.core.thread;
 
 
 //import org.apache.logging.log4j.LogManager;
