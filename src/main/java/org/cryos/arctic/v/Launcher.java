@@ -1,11 +1,14 @@
 package org.cryos.arctic.v;
 
+import javafx.application.Application;
+import org.cryos.arctic.v.gui.BreezeUI;
+
 /**
  * Hello world!
  *
  */
 public class Launcher {
     static void main(String[] args) {
-        System.out.println("Hello World!");
+        Application.launch(BreezeUI.class, args);
     }
 }
