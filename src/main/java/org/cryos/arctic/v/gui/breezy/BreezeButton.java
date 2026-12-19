@@ -33,6 +33,18 @@ public class BreezeButton extends Button {
 
         if (svgPath != null) {
 
+            Color clr = (Color) color;
+
+            boolean isLight = !((0.299 * clr.getRed() + 0.587 * clr.getGreen() + 0.114 * clr.getBlue()) > 0.5);
+
+            if (svgPath.getStroke() == null) {
+                if (isLight) {
+                    svgPath.setFill(Color.WHITESMOKE);
+                } else {
+                    svgPath.setFill(Color.BLACK);
+                }
+            }
+
             /*
              `getPrefHeight()` height of button
              `SCALE_FACTOR` how much should the button height be scaled
