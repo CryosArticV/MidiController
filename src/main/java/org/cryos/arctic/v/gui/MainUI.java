@@ -21,8 +21,14 @@ public class MainUI extends Application {
         // #E04545 / #163319 / #3FECFC
         BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT_PATH), true, Paint.valueOf("#E04545"));
         exitButton.setOnAction(e -> System.exit(0));
-        BorderPane.setMargin(exitButton, InsetLibrary.CENTER_RIGHT);
+        BorderPane.setMargin(exitButton, InsetLibrary.CENTER_RIGHT_8);
         breezeBorderPane.setBreezeRight(exitButton, Pos.CENTER);
+
+        // 04A4F9
+        BreezeButton reloadButton = new BreezeButton("Reload", SVGLibrary.getSVG(SVGLibrary.RELOAD_PATH), false, Paint.valueOf("#04A4F9"));
+        BorderPane.setMargin(reloadButton, InsetLibrary.CENTER_LEFT_8);
+        breezeBorderPane.setBreezeLeft(reloadButton, Pos.CENTER);
+
 
         BreezeScene scene = new BreezeScene(breezeBorderPane, 800, 48);
 
