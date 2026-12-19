@@ -44,12 +44,12 @@ public class BreezeButton extends Button {
             System.out.printf("Final Scale: %.2f\n", finalScale);
             System.out.println();
 
-            System.out.printf("Width: %.2fpx\n", svgWidth);
-            System.out.printf("Height: %.2fpx\n", svgHeight);
             System.out.printf("Before Scale X: %.2fpx\n", svgPath.getScaleX());
             System.out.printf("Before Scale Y: %.2fpx\n", svgPath.getScaleY());
             System.out.println();
 
+            svgPath.setScaleX(svgPath.getScaleX() * finalScale);
+            svgPath.setScaleY(svgPath.getScaleY() * finalScale);
 
             System.out.printf("Before Scale X: %.2fpx\n", svgPath.getScaleX());
             System.out.printf("Before Scale Y: %.2fpx\n", svgPath.getScaleY());
