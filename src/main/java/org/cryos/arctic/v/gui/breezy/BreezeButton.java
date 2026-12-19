@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui;
+package org.cryos.arctic.v.gui.breezy;
 
 import javafx.geometry.Insets;
 import javafx.scene.control.Button;
@@ -8,6 +8,8 @@ import javafx.scene.layout.CornerRadii;
 import javafx.scene.paint.Color;
 import javafx.scene.paint.Paint;
 import javafx.scene.shape.SVGPath;
+import org.cryos.arctic.v.gui.loaders.BackgroundLibrary;
+import org.cryos.arctic.v.gui.loaders.FontLibrary;
 
 public class BreezeButton extends Button {
     public BreezeButton(String text, String svgPath, boolean iconOnly, Paint color) {

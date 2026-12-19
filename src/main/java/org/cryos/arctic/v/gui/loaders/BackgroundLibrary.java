@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui;
+package org.cryos.arctic.v.gui.loaders;
 
 import javafx.geometry.Insets;
 import javafx.scene.layout.Background;

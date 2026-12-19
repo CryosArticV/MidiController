@@ -3,6 +3,7 @@ package org.cryos.arctic.v.gui;
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
+import org.cryos.arctic.v.gui.breezy.BreezePane;
 
 public class MainUI extends Application {
     @Override

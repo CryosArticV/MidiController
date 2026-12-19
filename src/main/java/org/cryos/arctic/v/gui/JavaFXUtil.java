@@ -7,6 +7,7 @@ import javafx.stage.Stage;
 import javafx.stage.StageStyle;
 import lombok.Getter;
 import lombok.Setter;
+import org.cryos.arctic.v.gui.loaders.BackgroundLibrary;
 
 public class JavaFXUtil {
     public static Scene getScene(Pane pane) {
