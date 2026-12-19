@@ -4,7 +4,6 @@ import javafx.application.Application;
 import javafx.geometry.Pos;
 import javafx.scene.control.ComboBox;
 import javafx.scene.layout.BorderPane;
-import javafx.scene.layout.HBox;
 import javafx.scene.paint.Paint;
 import javafx.stage.Stage;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
@@ -40,6 +39,7 @@ public class MainUI extends Application {
         games.add("Aviassembly");
         ComboBox<String> comboBox = new ComboBox<>();
         comboBox.getItems().addAll(games);
+        breezeBorderPane.setBreezeCenter(comboBox, Pos.CENTER);
 
         BreezeScene scene = new BreezeScene(breezeBorderPane, 800, 48);
 
