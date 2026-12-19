@@ -2,6 +2,7 @@ package org.cryos.arctic.v.gui.breezy.component;
 
 import javafx.geometry.Dimension2D;
 import javafx.geometry.Insets;
+import javafx.scene.Group;
 import javafx.scene.control.Button;
 import javafx.scene.layout.Background;
 import javafx.scene.layout.BackgroundFill;
@@ -61,7 +62,7 @@ public class BreezeButton extends Button {
 
             svgPath.setScaleX(svgPath.getScaleX() * finalScale);
             svgPath.setScaleY(svgPath.getScaleY() * finalScale);
-            setGraphic(svgPath);
+            setGraphic(new Group(svgPath));
         }
 
         if (color == null)
