@@ -6,8 +6,9 @@ import javafx.scene.paint.Paint;
 import javafx.scene.shape.SVGPath;
 
 public class BreezeDialPadMenu extends BreezeButton {
+    private final BreezeDialPadPopup popup;
+
     public BreezeDialPadMenu(String text, SVGPath svgPath, boolean iconOnly, Paint color) {
         super(text, svgPath, iconOnly, color);
-        BreezeContextMenu popupMenu = new BreezeContextMenu();
     }
 }
