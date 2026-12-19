@@ -9,24 +9,15 @@ public class BreezeUI extends Application {
     @Override
     public void start(Stage stage) throws Exception {
 
-        BorderPane root = new BorderPane();
-
+        BorderPane root = JavaFXUtil.getBorderPane();
         root.setPrefSize(800, 40);
-        root.setBackground(
-                new Background(
-                        new BackgroundFill(
-                                Color.WHITESMOKE,
-                                new CornerRadii(10),
-                                Insets.EMPTY
-                        )
-                )
-        );
 
         Scene scene = JavaFXUtil.getScene(root);
+
+        JavaFXUtil.stageSetup(stage);
+        JavaFXUtil.movableStage(stage, root);
         stage.setScene(scene);
         stage.setTitle("Breeze");
-        stage.setResizable(false);
-        stage.initStyle(StageStyle.TRANSPARENT);
         stage.show();
     }
 }
