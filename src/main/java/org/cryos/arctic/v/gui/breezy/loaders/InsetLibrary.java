@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.page;
+package org.cryos.arctic.v.gui.breezy.loaders;
 
 import javafx.geometry.Insets;
 

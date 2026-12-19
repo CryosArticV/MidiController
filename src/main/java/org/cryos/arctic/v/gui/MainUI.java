@@ -6,8 +6,8 @@ import javafx.scene.layout.BorderPane;
 import javafx.scene.paint.Paint;
 import javafx.stage.Stage;
 import org.cryos.arctic.v.gui.breezy.component.*;
+import org.cryos.arctic.v.gui.breezy.loaders.InsetLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.SVGLibrary;
-import org.cryos.arctic.v.gui.page.InsetLibrary;
 
 import java.util.ArrayList;
 
