@@ -51,7 +51,8 @@ public class BreezeComboBox<T> extends ComboBox<T> {
 
             {
                 listView.setBackground(BackgroundLibrary.BASE_BACKGROUND);
-
+                listView.setFixedCellSize(30);
+                listView.setPadding(new Insets(5));
             }
 
             @Override
