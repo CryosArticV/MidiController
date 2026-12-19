@@ -19,8 +19,12 @@ public class BreezeButton extends Button {
             iSvgPath.setContent(svgPath);
             setGraphic(iSvgPath);
         }
+
+
+
         if (color == null)
             color = Color.WHITESMOKE;
+
         setPrefSize(80, 30);
         setFont(FontLibrary.getParagraphFont1());
         setBackground(new Background(new BackgroundFill(
@@ -28,6 +32,7 @@ public class BreezeButton extends Button {
                 BackgroundLibrary.baseBackground.getFills().getFirst().getRadii(),
                 BackgroundLibrary.baseBackground.getFills().getFirst().getInsets()
         )));
+
         Color finalColor = ((Color) color).deriveColor(0, 1, 0.9, 1);
         hoverProperty().addListener((obs, was, is) -> {
             setBackground(new Background(new BackgroundFill(
