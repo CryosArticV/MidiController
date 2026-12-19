@@ -33,11 +33,18 @@ public class BreezeButton extends Button {
             setMinSize(iconSize.getWidth(), iconSize.getHeight());
         }
 
+        Color clr = (Color) color;
+        boolean isLight = !((0.299 * clr.getRed() + 0.587 * clr.getGreen() + 0.114 * clr.getBlue()) > 0.5);
+
+        if (!iconOnly) {
+            if (isLight) {
+                setTextFill(Color.WHITESMOKE);
+            } else {
+                setTextFill(Color.BLACK);
+            }
+        }
+
         if (svgPath != null) {
-
-            Color clr = (Color) color;
-            boolean isLight = !((0.299 * clr.getRed() + 0.587 * clr.getGreen() + 0.114 * clr.getBlue()) > 0.5);
-
             if (svgPath.getStroke() == null) {
                 if (isLight) {
                     svgPath.setFill(Color.WHITESMOKE);
