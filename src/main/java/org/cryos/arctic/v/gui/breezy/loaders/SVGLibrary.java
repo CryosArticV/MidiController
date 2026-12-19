@@ -9,7 +9,8 @@ import javax.xml.parsers.DocumentBuilderFactory;
 import java.io.InputStream;
 
 public class SVGLibrary {
-    public static final SVGPath EXIT = getSVG(GlobalPath.ROOT_PATH + "/svg/icon/Exit.svg");
+    public static final String EXIT_PATH = "/svg/icon/Exit.svg";
+    public static final String RELOAD_PATH = "/svg/icon/Reload.svg";
 
     public static SVGPath getSVG(String svgFilepath) {
         try (InputStream in = SVGLibrary.class.getResourceAsStream(svgFilepath)) {
