@@ -10,17 +10,17 @@ import java.io.InputStream;
 
 public class FontLibrary {
     private static final Logger logger = LogManager.getLogger(FontLibrary.class);
-    private static final String FONT_PATH = "/org/cryos/arctic/v/font/JetBrains Mono/JetBrainsMono-ExtraBold.ttf";
+    private static final String JETBRAINS_MONO_EXTRA_BOLD_PATH = "/org/cryos/arctic/v/font/JetBrains Mono/JetBrainsMono-ExtraBold.ttf";
 //    private static final String FONT_PATH = "/org/cryos/arctic/v/font/Cascadia Mono/CascadiaMono-Bold.ttf";
 
     @Getter
-    private static final Font headingFont1 = getFont(22);
+    private static final Font headingFont1 = getFont(JETBRAINS_MONO_EXTRA_BOLD_PATH, 22);
     @Getter
-    private static final Font paragraphFont1 = getFont(16);
+    private static final Font paragraphFont1 = getFont(JETBRAINS_MONO_EXTRA_BOLD_PATH, 16);
 
-    public static Font getFont(int fontSize) {
+    public static Font getFont(String fontPath, int fontSize) {
         Font font;
-        try (InputStream fontStream = FontLibrary.class.getResourceAsStream(FONT_PATH)) {
+        try (InputStream fontStream = FontLibrary.class.getResourceAsStream(fontPath)) {
             if (fontStream == null)
                 throw new IOException("Cascadia Mono Font Unavailable to load.");
 
