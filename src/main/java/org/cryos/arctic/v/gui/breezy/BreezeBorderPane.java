@@ -7,14 +7,8 @@ import org.cryos.arctic.v.gui.loaders.BackgroundLibrary;
 
 public class BreezeBorderPane extends BorderPane {
     public BreezeBorderPane() {
-        // #E04545 / #163319 / #3FECFC
-        BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.EXIT, true, Paint.valueOf("#E04545"));
-        exitButton.setOnAction(e -> System.exit(0));
-        exitButton.setTextFill(Color.WHITESMOKE);
         setBackground(BackgroundLibrary.baseBackground);
-        setAlignment(exitButton, Pos.CENTER_RIGHT);
-        setMargin(exitButton, new Insets(8, 12, 8, 12));
-        setRight(exitButton);
+//        setMargin(exitButton, new Insets(8, 12, 8, 12));
     }
 
     public void setBreezeRight(Node node, Pos pos) {
