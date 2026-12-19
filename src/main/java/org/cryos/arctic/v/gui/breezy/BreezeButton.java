@@ -38,6 +38,12 @@ public class BreezeButton extends Button {
             double currentScale = svgHeight / getPrefHeight();
             double finalScale = finalHeight / svgHeight;
 
+            System.out.printf("SVG Height: %.2f\n", svgHeight);
+            System.out.printf("Final Height: %.2f\n", finalHeight);
+            System.out.printf("SVG Scale: %.2f\n", currentScale);
+            System.out.printf("Final Scale: %.2f\n", finalScale);
+            System.out.println();
+
             System.out.printf("Width: %.2fpx\n", svgWidth);
             System.out.printf("Height: %.2fpx\n", svgHeight);
 
