@@ -27,7 +27,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
     public BreezeComboBox(String promptText) {
 
         getStyleClass().remove("combo-box"); // default combo box css
-        setBackground(BackgroundLibrary.BASE_BACKGROUND); // set background
+        setBackground(HOVER_BACKGROUND); // set background
 
         setHeight(30);
         setPrefHeight(30);
@@ -46,7 +46,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             protected void updateItem(T item, boolean empty) {
                 super.updateItem(item, empty);
                 setText(empty ? "" : item.toString());
-                setBackground(BackgroundLibrary.BASE_BACKGROUND);
+                setBackground(HOVER_BACKGROUND);
                 setTextFill(ColorLoader.getColor(color));
                 setFont(FontLibrary.getParagraphFont1());
             }
@@ -77,7 +77,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             if (newSkin == null) return;
 
             Node arrowButton = lookup(".arrow-button");
-            if (arrowButton instanceof Region r) r.setBackground(BackgroundLibrary.BASE_BACKGROUND);
+            if (arrowButton instanceof Region r) r.setBackground(HOVER_BACKGROUND);
 
             Node arrow = lookup(".arrow");
             if (arrow instanceof Region r) r.setBackground(new Background(new BackgroundFill(
