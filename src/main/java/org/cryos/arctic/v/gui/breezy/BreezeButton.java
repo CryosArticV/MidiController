@@ -43,6 +43,12 @@ public class BreezeButton extends Button {
                 } else {
                     svgPath.setFill(Color.BLACK);
                 }
+            } else if (svgPath.getFill() == null) {
+                if (isLight) {
+                    svgPath.setStroke(Color.WHITESMOKE);
+                } else {
+                    svgPath.setStroke(Color.BLACK);
+                }
             }
 
             /*
