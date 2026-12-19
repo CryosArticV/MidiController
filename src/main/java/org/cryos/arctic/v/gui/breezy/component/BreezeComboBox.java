@@ -3,12 +3,15 @@ package org.cryos.arctic.v.gui.breezy.component;
 import javafx.geometry.Insets;
 import javafx.scene.Node;
 import javafx.scene.control.ComboBox;
+import javafx.scene.control.ListCell;
 import javafx.scene.layout.Background;
 import javafx.scene.layout.BackgroundFill;
 import javafx.scene.layout.CornerRadii;
 import javafx.scene.layout.Region;
 import javafx.scene.paint.Color;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
+import org.cryos.arctic.v.gui.breezy.loaders.ColorLoader;
+import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeComboBox<T> extends ComboBox<T> {
     public BreezeComboBox() {
