@@ -19,4 +19,29 @@ public class BreezeBorderPane extends BorderPane {
         setMargin(exitButton, new Insets(8, 12, 8, 12));
         setRight(exitButton);
     }
+
+    public void setBreezeRight(Node node, Pos pos) {
+        setRight(node);
+        setAlignment(node, pos);
+    }
+
+    public void setBreezeLeft(Node node, Pos pos) {
+        setLeft(node);
+        setAlignment(node, pos);
+    }
+
+    public void setBreezeCenter(Node node, Pos pos) {
+        setCenter(node);
+        setAlignment(node, pos);
+    }
+
+    public void setBreezeTop(Node node, Pos pos) {
+        setTop(node);
+        setAlignment(node, pos);
+    }
+
+    public void setBreezeBottom(Node node, Pos pos) {
+        setBottom(node);
+        setAlignment(node, pos);
+    }
 }
