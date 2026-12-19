@@ -9,7 +9,6 @@ import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeButton;
 import org.cryos.arctic.v.gui.breezy.component.BreezeComboBox;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
-import org.cryos.arctic.v.gui.breezy.loaders.SVGLibrary;
 import org.cryos.arctic.v.gui.page.InsetLibrary;
 
 import java.util.ArrayList;
@@ -21,16 +20,22 @@ public class MainUI extends Application {
         BreezeBorderPane breezeBorderPane = new BreezeBorderPane();
         breezeBorderPane.setPrefSize(800, 40);
 
-        // #E04545 / #163319 / #3FECFC
-        BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT_PATH), true, Paint.valueOf("#E04545"));
-        exitButton.setOnAction(e -> System.exit(0));
-        BorderPane.setMargin(exitButton, InsetLibrary.CENTER_RIGHT_8);
-        breezeBorderPane.setBreezeRight(exitButton, Pos.CENTER);
+//        // #E04545 / #163319 / #3FECFC
+//        BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT_PATH), true, Paint.valueOf("#E04545"));
+//        exitButton.setOnAction(e -> System.exit(0));
+//        BorderPane.setMargin(exitButton, InsetLibrary.CENTER_RIGHT_8);
+//        breezeBorderPane.setBreezeRight(exitButton, Pos.CENTER);
 
-        // 04A4F9
-        BreezeButton reloadButton = new BreezeButton("Reload", null, false, Paint.valueOf("#04A4F9"));
-        BorderPane.setMargin(reloadButton, InsetLibrary.CENTER_LEFT_8);
-        breezeBorderPane.setBreezeLeft(reloadButton, Pos.CENTER);
+//        // 04A4F9
+//        BreezeButton reloadButton = new BreezeButton("Reload", null, false, Paint.valueOf("#04A4F9"));
+//        BorderPane.setMargin(reloadButton, InsetLibrary.CENTER_LEFT_8);
+//        breezeBorderPane.setBreezeLeft(reloadButton, Pos.CENTER);
+
+        // 04A4F9 /
+        // Button to set config
+        BreezeButton sendButton = new BreezeButton("Run", null, false, Paint.valueOf("#04A4F9"));
+        BorderPane.setMargin(sendButton, InsetLibrary.CENTER_LEFT_8);
+        breezeBorderPane.setBreezeLeft(sendButton, Pos.CENTER);
 
         ArrayList<String> games = new ArrayList<>();
         games.add("ISO-CORE");
