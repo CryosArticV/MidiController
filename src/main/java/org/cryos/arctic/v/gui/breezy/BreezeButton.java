@@ -18,12 +18,12 @@ public class BreezeButton extends Button {
             setText(text);
 
         if (svgPath != null)
+        setPrefSize(80, 30);
             setGraphic(svgPath);
 
         if (color == null)
             color = Color.WHITESMOKE;
 
-        setPrefSize(80, 30);
         setFont(FontLibrary.getParagraphFont1());
         setBackground(new Background(new BackgroundFill(
                 color,
