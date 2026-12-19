@@ -9,6 +9,7 @@ import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeButton;
 import org.cryos.arctic.v.gui.breezy.component.BreezeComboBox;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
+import org.cryos.arctic.v.gui.breezy.loaders.SVGLibrary;
 import org.cryos.arctic.v.gui.page.InsetLibrary;
 
 import java.util.ArrayList;
@@ -33,10 +34,11 @@ public class MainUI extends Application {
 
         // 04A4F9 /
         // Button to set config
-        BreezeButton sendButton = new BreezeButton("Run", null, false, Paint.valueOf("#04A4F9"));
-        BorderPane.setMargin(sendButton, InsetLibrary.CENTER_LEFT_8);
-        breezeBorderPane.setBreezeLeft(sendButton, Pos.CENTER);
         BreezeButton sendButton = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND_PATH), true, Paint.valueOf("#04A4F9"));
+        breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
+        BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
+
+        BreezeButton dialPadMenu = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND_PATH), true, Paint.valueOf("#04A4F9"));
         breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
 
