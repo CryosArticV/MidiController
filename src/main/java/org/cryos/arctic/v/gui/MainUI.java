@@ -2,20 +2,21 @@ package org.cryos.arctic.v.gui;
 
 import javafx.application.Application;
 import javafx.scene.Scene;
-import javafx.scene.layout.BorderPane;
 import javafx.stage.Stage;
 
-public class BreezeUI extends Application {
+public class MainUI extends Application {
     @Override
     public void start(Stage stage) throws Exception {
 
-        BorderPane root = JavaFXUtil.getBorderPane();
-        root.setPrefSize(800, 40);
+        BreezePane breezePane = new BreezePane();
 
-        Scene scene = JavaFXUtil.getScene(root);
+//        BorderPane root = JavaFXUtil.getBorderPane();
+        breezePane.setPrefSize(800, 40);
+
+        Scene scene = JavaFXUtil.getScene(breezePane);
 
         JavaFXUtil.stageSetup(stage);
-        JavaFXUtil.movableStage(stage, root);
+        JavaFXUtil.movableStage(stage, breezePane);
         stage.setScene(scene);
         stage.setTitle("Breeze");
         stage.show();
