@@ -22,8 +22,9 @@ public class SVGLibrary {
             SVGPath svgPath = new SVGPath();
             svgPath.setContent(((Element) paths.item(0)).getAttribute("d"));
             return svgPath;
-        } catch (Exception _) {
-
+        } catch (Exception e) {
+            System.out.println("Error loading SVG File: " + svgFilepath);
+            e.printStackTrace();
         }
         return null; // todo
     }
