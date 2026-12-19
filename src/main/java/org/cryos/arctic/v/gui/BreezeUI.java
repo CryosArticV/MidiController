@@ -28,8 +28,7 @@ public class BreezeUI extends Application {
                 )
         );
 
-        Scene scene = new Scene(root);
-        scene.setFill(null);
+        Scene scene = JavaFXUtil.getScene(root);
         stage.setScene(scene);
         stage.setTitle("Breeze");
         stage.setResizable(false);
