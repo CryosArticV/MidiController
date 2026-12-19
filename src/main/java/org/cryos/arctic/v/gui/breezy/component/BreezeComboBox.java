@@ -45,7 +45,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
                 super.updateItem(item, empty);
                 setText(empty ? "" : item.toString());
                 setBackground(BackgroundLibrary.BASE_BACKGROUND);
-                setTextFill(ColorLoader.getColor(BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill()));
+                setTextFill(ColorLoader.getColor(color));
                 setFont(FontLibrary.getParagraphFont1());
             }
         });
