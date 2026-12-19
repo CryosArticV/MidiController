@@ -12,7 +12,7 @@ import org.cryos.arctic.v.gui.breezy.loaders.ColorLoader;
 import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeComboBox<T> extends ComboBox<T> {
-    public BreezeComboBox() {
+    public BreezeComboBox(String promptText) {
         getStyleClass().remove("combo-box");
         setBackground(BackgroundLibrary.BASE_BACKGROUND);
         setHeight(30);
