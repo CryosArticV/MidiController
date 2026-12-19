@@ -12,6 +12,7 @@ public class SVGLibrary {
     public static final String EXIT_PATH = "/svg/icon/Exit.svg";
     public static final String RELOAD_PATH = "/svg/icon/Reload.svg";
     public static final String SEND_PATH = "/svg/icon/Send.svg";
+    public static final String DIAL_PAD_MENU = "/svg/icon/Dialpad Menu.svg";
 
     public static SVGPath getSVG(String svgFilepath) {
         svgFilepath = GlobalPath.ROOT_PATH + svgFilepath;
