@@ -1,12 +1,9 @@
 package org.cryos.arctic.v.gui.breezy;
 
-import javafx.geometry.Insets;
 import javafx.geometry.Pos;
+import javafx.scene.Node;
 import javafx.scene.layout.BorderPane;
-import javafx.scene.paint.Color;
-import javafx.scene.paint.Paint;
 import org.cryos.arctic.v.gui.loaders.BackgroundLibrary;
-import org.cryos.arctic.v.gui.loaders.SVGLibrary;
 
 public class BreezeBorderPane extends BorderPane {
     public BreezeBorderPane() {
