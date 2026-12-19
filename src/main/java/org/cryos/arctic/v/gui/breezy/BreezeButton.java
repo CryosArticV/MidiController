@@ -34,7 +34,6 @@ public class BreezeButton extends Button {
         if (svgPath != null) {
 
             Color clr = (Color) color;
-
             boolean isLight = !((0.299 * clr.getRed() + 0.587 * clr.getGreen() + 0.114 * clr.getBlue()) > 0.5);
 
             if (svgPath.getStroke() == null) {
