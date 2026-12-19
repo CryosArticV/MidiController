@@ -17,7 +17,7 @@ public class BreezeDialPadMenu extends BreezeButton {
         });
     }
 
-    class BreezeDialPadPopup extends BreezePopup {
+    public static class BreezeDialPadPopup extends BreezePopup {
         public BreezeDialPadPopup() {
             TilePane tilePane = new TilePane();
             tilePane.setHgap(10);
