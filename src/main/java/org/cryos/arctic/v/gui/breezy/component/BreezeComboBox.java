@@ -34,13 +34,6 @@ public class BreezeComboBox<T> extends ComboBox<T> {
         setPromptText(promptText);
         setVisibleRowCount(6);
 
-//        setBorder(new Border(new BorderStroke(
-//                Paint.valueOf("#0290FC"),
-//                BorderStrokeStyle.SOLID,
-//                new CornerRadii(0),
-//                new BorderWidths(0, 0, 2, 0))
-//        ));
-
         setButtonCell(new ListCell<>() {
 
 
@@ -59,10 +52,6 @@ public class BreezeComboBox<T> extends ComboBox<T> {
                 setBackground(BackgroundLibrary.BASE_BACKGROUND);
                 setTextFill(ColorLoader.getColor(color));
                 setFont(FontLibrary.getParagraphFont1());
-
-//                hoverProperty().addListener((obs, was, is) -> {
-//                    setBackground(is ? hoverBackground : BackgroundLibrary.BASE_BACKGROUND);
-//                });
             }
         });
 
