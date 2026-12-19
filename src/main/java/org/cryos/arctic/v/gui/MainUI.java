@@ -33,6 +33,11 @@ public class MainUI extends Application {
         BorderPane.setMargin(reloadButton, InsetLibrary.CENTER_LEFT_8);
         breezeBorderPane.setBreezeLeft(reloadButton, Pos.CENTER);
 
+        ArrayList<String> games = new ArrayList<>();
+        games.add("ISO-CORE");
+        games.add("Tyr");
+        games.add("Blossom: The Seed of Life");
+        games.add("Aviassembly");
 
         BreezeScene scene = new BreezeScene(breezeBorderPane, 800, 48);
 
