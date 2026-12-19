@@ -2,12 +2,9 @@ package org.cryos.arctic.v.gui;
 
 import javafx.application.Application;
 import javafx.stage.Stage;
-import org.cryos.arctic.v.gui.breezy.component.*;
-import org.cryos.arctic.v.gui.breezy.loaders.InsetLibrary;
-import org.cryos.arctic.v.gui.breezy.loaders.SVGLibrary;
-
-import java.util.ArrayList;
+import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
+import org.cryos.arctic.v.gui.page.PageSetup;
 
 public class MainUI extends Application {
     @Override
