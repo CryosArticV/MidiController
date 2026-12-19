@@ -25,7 +25,7 @@ public class PageSetup {
         breezeBorderPane.setBreezeLeft(dialPadMenu, Pos.CENTER);
         BorderPane.setMargin(dialPadMenu, InsetLibrary.CENTER_LEFT_8);
 
-        // get from core :)
+        // todo get from intel :)
         ArrayList<String> games = new ArrayList<>();
         games.add("ISO-CORE");
         games.add("Tyr");
