@@ -13,6 +13,8 @@ public class MainUI extends Application {
         BreezeBorderPane breezeBorderPane = new BreezeBorderPane();
         breezeBorderPane.setPrefSize(800, 40);
 
+        PageSetup.setConfigPage(breezeBorderPane);
+
         BreezeScene scene = new BreezeScene(breezeBorderPane, 800, 48);
 
         BreezeStage.stageSetup(stage);
