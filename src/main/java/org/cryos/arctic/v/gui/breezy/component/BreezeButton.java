@@ -21,7 +21,10 @@ public class BreezeButton extends Button {
 
         Dimension2D iconSize = new Dimension2D(30, 30); // icon only
         Dimension2D displaySize;
-        if (text.length() <= 4) {
+        if (text == null || text.isBlank()) {
+            iconOnly = true;
+            displaySize = null;
+        } else if (text.length() <= 4) {
             displaySize = new Dimension2D(94, 30); // text and/or graphic
         } else if (text.length() <= 6) {
             displaySize = new Dimension2D(120, 30); // text and/or graphic
