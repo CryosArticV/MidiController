@@ -8,8 +8,8 @@ import javafx.scene.paint.Paint;
 import org.cryos.arctic.v.gui.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.loaders.SVGLibrary;
 
-public class BreezePane extends BorderPane {
-    public BreezePane() {
+public class BreezeBorderPane extends BorderPane {
+    public BreezeBorderPane() {
         BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.EXIT_SVG, false, Paint.valueOf("#E04545"));
         exitButton.setOnAction(e -> System.exit(0));
         exitButton.setTextFill(Color.WHITESMOKE);
