@@ -9,9 +9,9 @@ import javax.xml.parsers.DocumentBuilderFactory;
 import java.io.InputStream;
 
 public class SVGLibrary {
-    public static final String EXIT_PATH = "/svg/icon/Exit.svg";
-    public static final String RELOAD_PATH = "/svg/icon/Reload.svg";
-    public static final String SEND_PATH = "/svg/icon/Send.svg";
+    public static final String EXIT_PATH = "/svg/action/Exit.svg";
+    public static final String RELOAD_PATH = "/svg/action/Reload.svg";
+    public static final String SEND_PATH = "/svg/action/Send.svg";
     public static final String DIAL_PAD_MENU = "/svg/icon/Dialpad Menu.svg";
 
     public static SVGPath getSVG(String svgFilepath) {
