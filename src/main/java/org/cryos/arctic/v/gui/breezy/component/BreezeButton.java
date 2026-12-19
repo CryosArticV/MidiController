@@ -65,11 +65,21 @@ public class BreezeButton extends Button {
 
 
         if (color == null)
-            color = Color.WHITESMOKE;
             backgroundColor = Color.WHITESMOKE;
         else
             backgroundColor = (Color) color;
 
+        defaultBackground = new Background(new BackgroundFill(
+                backgroundColor,
+                new CornerRadii(4),
+                Insets.EMPTY
+        ));
+
+        hoverBackground = new Background(new BackgroundFill(
+                backgroundColor.deriveColor(0, 1, 0.9, 1),
+                new CornerRadii(4),
+                Insets.EMPTY
+        ));
 
         if (!iconOnly)
             setTextFill(ColorLoader.getColor(color));
