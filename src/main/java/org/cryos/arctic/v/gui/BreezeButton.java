@@ -1,6 +1,11 @@
 package org.cryos.arctic.v.gui;
 
+import javafx.geometry.Insets;
 import javafx.scene.control.Button;
+import javafx.scene.layout.Background;
+import javafx.scene.layout.BackgroundFill;
+import javafx.scene.layout.CornerRadii;
+import javafx.scene.paint.Color;
 import javafx.scene.shape.SVGPath;
 
 public class BreezeButton extends Button {
@@ -11,7 +16,15 @@ public class BreezeButton extends Button {
             iSvgPath.setContent(svgPath);
             setGraphic(iSvgPath);
         }
+        Color buttonColor = Color.WHITESMOKE;
         setPrefSize(80, 30);
         setFont(FontLibrary.getParagraphFont1());
+        setBackground(BackgroundLibrary.baseBackground);
+        hoverProperty().addListener((obs, was, is) -> {
+            setBackground(new Background(new BackgroundFill(
+                    is ? buttonColor.deriveColor(0, 1, 0.9, 1) : buttonColor,
+                    new CornerRadii(8),
+                    Insets.EMPTY)));
+        });
     }
 }
