@@ -15,14 +15,19 @@ import org.cryos.arctic.v.gui.loaders.FontLibrary;
 public class BreezeButton extends Button {
     public BreezeButton(String text, SVGPath svgPath, boolean iconOnly, Paint color) {
 
-        if (!iconOnly)
         Dimension2D iconSize = new Dimension2D(30, 30); // icon only
         Dimension2D displaySize = new Dimension2D(80, 30); // text and/or graphic
 
+        if (!iconOnly) {
             setText(text);
-
-
-        setPrefSize(80, 30);
+            setPrefSize(displaySize.getWidth(), displaySize.getHeight());
+            setMaxSize(displaySize.getWidth(), displaySize.getHeight());
+            setMinSize(displaySize.getWidth(), displaySize.getHeight());
+        } else {
+            setPrefSize(iconSize.getWidth(), iconSize.getHeight());
+            setMaxSize(iconSize.getWidth(), iconSize.getHeight());
+            setMinSize(iconSize.getWidth(), iconSize.getHeight());
+        }
 
         if (svgPath != null) {
 
