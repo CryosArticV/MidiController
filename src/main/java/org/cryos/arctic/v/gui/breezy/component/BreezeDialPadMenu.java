@@ -16,5 +16,19 @@ public class BreezeDialPadMenu extends BreezeButton {
         });
     }
 
+    class BreezeDialPadPopup extends BreezePopup {
+        public BreezeDialPadPopup() {
+            TilePane tilePane = new TilePane();
+            tilePane.setHgap(10);
+            tilePane.setVgap(10);
+            tilePane.setPrefColumns(4);
+            tilePane.setPrefRows(4);
+
+            for (int i = 0; i < 10; i++) {
+                tilePane.getChildren().add(new Label("L" + (i + 1)));
+            }
+
+            getContent().add(tilePane);
+        }
     }
 }
