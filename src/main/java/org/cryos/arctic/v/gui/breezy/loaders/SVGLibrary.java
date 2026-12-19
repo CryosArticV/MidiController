@@ -13,6 +13,7 @@ public class SVGLibrary {
     public static final String RELOAD_PATH = "/svg/icon/Reload.svg";
 
     public static SVGPath getSVG(String svgFilepath) {
+        svgFilepath = GlobalPath.ROOT_PATH + svgFilepath;
         try (InputStream in = SVGLibrary.class.getResourceAsStream(svgFilepath)) {
             if (in == null) throw new Exception("SVG File not found");
             Document document = DocumentBuilderFactory.newInstance()
