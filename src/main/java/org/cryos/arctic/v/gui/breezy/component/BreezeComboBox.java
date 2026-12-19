@@ -47,6 +47,10 @@ public class BreezeComboBox<T> extends ComboBox<T> {
                 setBackground(BackgroundLibrary.BASE_BACKGROUND);
                 setTextFill(ColorLoader.getColor(color));
                 setFont(FontLibrary.getParagraphFont1());
+
+//                hoverProperty().addListener((obs, was, is) -> {
+//                    setBackground(is ? hoverBackground : BackgroundLibrary.BASE_BACKGROUND);
+//                });
             }
         });
 
