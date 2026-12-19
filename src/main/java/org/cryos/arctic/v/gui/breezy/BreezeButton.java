@@ -32,7 +32,6 @@ public class BreezeButton extends Button {
         }
 
         if (svgPath != null) {
-            double svgWidth = svgPath.getLayoutBounds().getWidth();
 
             double finalHeight = getPrefHeight() * SCALE_FACTOR;
             double svgHeight = svgPath.getLayoutBounds().getHeight();
