@@ -10,7 +10,7 @@ import org.cryos.arctic.v.gui.loaders.SVGLibrary;
 
 public class BreezeBorderPane extends BorderPane {
     public BreezeBorderPane() {
-        // E04545 / 163319 / 3FECFC
+        // #E04545 / #163319 / #3FECFC
         BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.EXIT, true, Paint.valueOf("#E04545"));
         exitButton.setOnAction(e -> System.exit(0));
         exitButton.setTextFill(Color.WHITESMOKE);
