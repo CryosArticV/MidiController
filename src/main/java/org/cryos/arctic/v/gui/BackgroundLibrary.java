@@ -1,0 +1,15 @@
+package org.cryos.arctic.v.gui;
+
+import javafx.geometry.Insets;
+import javafx.scene.layout.Background;
+import javafx.scene.layout.BackgroundFill;
+import javafx.scene.layout.CornerRadii;
+import javafx.scene.paint.Color;
+
+public class BackgroundLibrary {
+    public static final Background baseBackground = new Background(new BackgroundFill(
+            Color.WHITESMOKE,
+            new CornerRadii(8),
+            Insets.EMPTY
+    ));
+}
