@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.breezy;
+package org.cryos.arctic.v.gui.breezy.component;
 
 import javafx.geometry.Dimension2D;
 import javafx.geometry.Insets;
@@ -9,8 +9,8 @@ import javafx.scene.layout.CornerRadii;
 import javafx.scene.paint.Color;
 import javafx.scene.paint.Paint;
 import javafx.scene.shape.SVGPath;
-import org.cryos.arctic.v.gui.loaders.BackgroundLibrary;
-import org.cryos.arctic.v.gui.loaders.FontLibrary;
+import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
+import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeButton extends Button {
     private static final double SCALE_FACTOR = 0.56;

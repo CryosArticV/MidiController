@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.loaders;
+package org.cryos.arctic.v.gui.breezy.loaders;
 
 import javafx.scene.shape.SVGPath;
 import org.w3c.dom.Document;
@@ -9,7 +9,7 @@ import javax.xml.parsers.DocumentBuilderFactory;
 import java.io.InputStream;
 
 public class SVGLibrary {
-    public static final SVGPath EXIT = getSVG(GlobalPath.ROOT_PATH + "/svg/sign/exit_1.svg");
+    public static final SVGPath EXIT = getSVG(GlobalPath.ROOT_PATH + "/svg/icon/Exit.svg");
 
     public static SVGPath getSVG(String svgFilepath) {
         try (InputStream in = SVGLibrary.class.getResourceAsStream(svgFilepath)) {

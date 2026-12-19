@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.breezy;
+package org.cryos.arctic.v.gui.breezy.component;
 
 import javafx.scene.Parent;
 import javafx.scene.Scene;

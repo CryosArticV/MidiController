@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.loaders;
+package org.cryos.arctic.v.gui.breezy.loaders;
 
 import javafx.scene.text.Font;
 import lombok.Getter;

@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.loaders;
+package org.cryos.arctic.v.gui.breezy.loaders;
 
 import javafx.geometry.Insets;
 import javafx.scene.layout.Background;

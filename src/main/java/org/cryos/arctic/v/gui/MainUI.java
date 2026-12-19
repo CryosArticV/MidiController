@@ -5,10 +5,10 @@ import javafx.geometry.Pos;
 import javafx.scene.paint.Color;
 import javafx.scene.paint.Paint;
 import javafx.stage.Stage;
-import org.cryos.arctic.v.gui.breezy.BreezeBorderPane;
-import org.cryos.arctic.v.gui.breezy.BreezeButton;
-import org.cryos.arctic.v.gui.breezy.BreezeScene;
-import org.cryos.arctic.v.gui.loaders.SVGLibrary;
+import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
+import org.cryos.arctic.v.gui.breezy.component.BreezeButton;
+import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
+import org.cryos.arctic.v.gui.breezy.loaders.SVGLibrary;
 
 public class MainUI extends Application {
     @Override
