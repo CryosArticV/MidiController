@@ -6,6 +6,7 @@ import javafx.scene.control.ComboBox;
 import javafx.scene.control.ListCell;
 import javafx.scene.layout.*;
 import javafx.scene.paint.Color;
+import javafx.scene.paint.Paint;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.ColorLoader;
 import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
