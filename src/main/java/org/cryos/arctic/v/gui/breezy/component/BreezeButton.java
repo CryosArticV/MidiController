@@ -26,6 +26,7 @@ public class BreezeButton extends Button {
             setPrefSize(displaySize.getWidth(), displaySize.getHeight());
             setMaxSize(displaySize.getWidth(), displaySize.getHeight());
             setMinSize(displaySize.getWidth(), displaySize.getHeight());
+            setGraphicTextGap(9);
         } else {
             setPrefSize(iconSize.getWidth(), iconSize.getHeight());
             setMaxSize(iconSize.getWidth(), iconSize.getHeight());
