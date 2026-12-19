@@ -1,7 +1,13 @@
 package org.cryos.arctic.v.gui;
 
+import javafx.geometry.Insets;
 import javafx.scene.Scene;
-import javafx.scene.layout.Pane;
+import javafx.scene.layout.*;
+import javafx.scene.paint.Color;
+import javafx.stage.Stage;
+import javafx.stage.StageStyle;
+import lombok.Getter;
+import lombok.Setter;
 
 public class JavaFXUtil {
     public static Scene getScene(Pane pane) {
