@@ -13,6 +13,8 @@ import org.cryos.arctic.v.gui.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.loaders.FontLibrary;
 
 public class BreezeButton extends Button {
+    private static final double SCALE_FACTOR = 0.6;
+
     public BreezeButton(String text, SVGPath svgPath, boolean iconOnly, Paint color) {
 
         Dimension2D iconSize = new Dimension2D(30, 30); // icon only
