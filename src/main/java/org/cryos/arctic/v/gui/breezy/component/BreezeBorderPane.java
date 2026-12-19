@@ -39,6 +39,19 @@ public class BreezeBorderPane extends BorderPane {
         reset(Pos.TOP_RIGHT);
     }
 
+    /**
+     * Reset BorderPane by removing all child nodes except the position given.
+     *
+     * <pre><code>
+     *     Pos.CENTER                               // center
+     *     Pos.TOP_CENTER                           // top
+     *     Pos.BOTTOM_CENTER                        // bottom
+     *     Pos.CENTER_LEFT, Pos.BASELINE_LEFT       // left
+     *     Pos.CENTER_RIGHT, Pos.BASELINE_RIGHT     // right
+     * </code></pre>
+     *
+     * @param pos The position of the node that will not be erased or reset.
+     */
     public void reset(Pos pos) {
         switch (pos) {
             case CENTER -> {
