@@ -18,7 +18,9 @@ public class BreezeComboBox<T> extends ComboBox<T> {
     private static final Background hoverBackground = new Background(new BackgroundFill(
             ((Color) BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill()).deriveColor(0, 1, 0.9, 1),
             new CornerRadii(4),
-            Insets.EMPTY));
+            Insets.EMPTY
+    ));
+    private final Color color = (Color) BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill();
 
     public BreezeComboBox(String promptText) {
         getStyleClass().remove("combo-box");
