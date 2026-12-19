@@ -26,6 +26,7 @@ public class BreezeButton extends Button {
             System.out.printf("Height: %.2fpx\n", svgPath.getLayoutBounds().getHeight());
 
             setGraphic(svgPath);
+        }
 
         if (color == null)
             color = Color.WHITESMOKE;
