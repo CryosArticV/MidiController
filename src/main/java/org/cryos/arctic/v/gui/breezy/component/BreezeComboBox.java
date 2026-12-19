@@ -30,13 +30,14 @@ public class BreezeComboBox<T> extends ComboBox<T> {
         setMinHeight(30);
         setMaxHeight(30);
         setPromptText(promptText);
+        setVisibleRowCount(6);
 
-        setBorder(new Border(new BorderStroke(
-                Paint.valueOf("#0290FC"),
-                BorderStrokeStyle.SOLID,
-                new CornerRadii(0),
-                new BorderWidths(0, 0, 2, 0))
-        ));
+//        setBorder(new Border(new BorderStroke(
+//                Paint.valueOf("#0290FC"),
+//                BorderStrokeStyle.SOLID,
+//                new CornerRadii(0),
+//                new BorderWidths(0, 0, 2, 0))
+//        ));
 
         setButtonCell(new ListCell<>() {
             @Override
