@@ -98,7 +98,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             if (newSkin == null) return;
 
             Node arrowButton = lookup(".arrow-button");
-            if (arrowButton instanceof Region r) r.setBackground(Background.EMPTY);
+            if (arrowButton instanceof Region r) r.setBackground(BackgroundLibrary.BASE_BACKGROUND);
 
             Node arrow = lookup(".arrow");
             if (arrow instanceof Region r) r.setBackground(new Background(
