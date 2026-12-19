@@ -86,8 +86,8 @@ public class BreezeButton extends Button {
         setFont(FontLibrary.getParagraphFont1());
         setBackground(new Background(new BackgroundFill(
                 color,
-                BackgroundLibrary.baseBackground.getFills().getFirst().getRadii(),
-                BackgroundLibrary.baseBackground.getFills().getFirst().getInsets()
+                BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getRadii(),
+                BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getInsets()
         )));
 
         Color finalColor = ((Color) color).deriveColor(0, 1, 0.9, 1);

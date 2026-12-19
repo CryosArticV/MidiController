@@ -7,7 +7,7 @@ import javafx.scene.layout.CornerRadii;
 import javafx.scene.paint.Color;
 
 public class BackgroundLibrary {
-    public static final Background baseBackground = new Background(new BackgroundFill(
+    public static final Background BASE_BACKGROUND = new Background(new BackgroundFill(
             Color.WHITESMOKE,
             new CornerRadii(8),
             Insets.EMPTY

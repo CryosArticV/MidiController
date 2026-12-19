@@ -7,7 +7,7 @@ import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 
 public class BreezeBorderPane extends BorderPane {
     public BreezeBorderPane() {
-        setBackground(BackgroundLibrary.baseBackground);
+        setBackground(BackgroundLibrary.BASE_BACKGROUND);
     }
 
     public void setBreezeRight(Node node, Pos pos) {
