@@ -41,11 +41,6 @@ public class BreezeButton extends Button {
 
             svgPath.setScaleX(svgPath.getScaleX() * finalScale);
             svgPath.setScaleY(svgPath.getScaleY() * finalScale);
-
-            System.out.printf("Before Scale X: %.2fpx\n", svgPath.getScaleX());
-            System.out.printf("Before Scale Y: %.2fpx\n", svgPath.getScaleY());
-            System.out.println();
-
             setGraphic(svgPath);
         }
 
