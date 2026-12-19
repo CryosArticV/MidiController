@@ -8,7 +8,6 @@ import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 public class BreezeBorderPane extends BorderPane {
     public BreezeBorderPane() {
         setBackground(BackgroundLibrary.baseBackground);
-//        setMargin(exitButton, new Insets(8, 12, 8, 12));
     }
 
     public void setBreezeRight(Node node, Pos pos) {

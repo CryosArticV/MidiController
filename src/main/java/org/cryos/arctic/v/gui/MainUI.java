@@ -1,7 +1,9 @@
 package org.cryos.arctic.v.gui;
 
 import javafx.application.Application;
+import javafx.geometry.Insets;
 import javafx.geometry.Pos;
+import javafx.scene.layout.BorderPane;
 import javafx.scene.paint.Color;
 import javafx.scene.paint.Paint;
 import javafx.stage.Stage;
@@ -21,6 +23,7 @@ public class MainUI extends Application {
         BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.EXIT, true, Paint.valueOf("#E04545"));
         exitButton.setOnAction(e -> System.exit(0));
         exitButton.setTextFill(Color.WHITESMOKE);
+        BorderPane.setMargin(exitButton, new Insets(0, 8, 0, 0));
         breezeBorderPane.setBreezeRight(exitButton, Pos.CENTER);
 
         BreezeScene scene = new BreezeScene(breezeBorderPane, 800, 48);
