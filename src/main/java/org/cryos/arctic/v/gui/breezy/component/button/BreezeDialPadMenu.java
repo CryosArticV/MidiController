@@ -1,9 +1,10 @@
-package org.cryos.arctic.v.gui.breezy.component;
+package org.cryos.arctic.v.gui.breezy.component.button;
 
 import javafx.scene.control.Label;
 import javafx.scene.layout.TilePane;
 import javafx.scene.paint.Paint;
 import javafx.scene.shape.SVGPath;
+import org.cryos.arctic.v.gui.breezy.component.BreezePopup;
 
 public class BreezeDialPadMenu extends BreezeButton {
     private final BreezeDialPadPopup popup;
