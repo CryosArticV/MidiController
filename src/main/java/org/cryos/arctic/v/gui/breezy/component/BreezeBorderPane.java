@@ -34,4 +34,12 @@ public class BreezeBorderPane extends BorderPane {
         setBottom(node);
         setAlignment(node, pos);
     }
+
+    public void reset() {
+        setCenter(null);
+        setLeft(null);
+        setRight(null);
+        setTop(null);
+        setBottom(null);
+    }
 }
