@@ -10,7 +10,8 @@ import java.io.InputStream;
 
 public class FontLibrary {
     private static final Logger logger = LogManager.getLogger(FontLibrary.class);
-    private static final String FONT_PATH = "/org/cryos/arctic/v/font/cascadia_mono/CascadiaMono-Bold.ttf";
+    private static final String FONT_PATH = "/org/cryos/arctic/v/font/JetBrains Mono/JetBrainsMono-ExtraBold.ttf";
+//    private static final String FONT_PATH = "/org/cryos/arctic/v/font/Cascadia Mono/CascadiaMono-Bold.ttf";
 
     @Getter
     private static final Font headingFont1 = getFont(22);
