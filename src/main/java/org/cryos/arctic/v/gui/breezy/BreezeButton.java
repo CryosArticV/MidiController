@@ -33,9 +33,12 @@ public class BreezeButton extends Button {
 
         if (svgPath != null) {
 
-            /**
+            /*
              `getPrefHeight()` height of button
              `SCALE_FACTOR` how much should the button height be scaled
+                - The scale that the svg will be scaled to
+             `svgPath.getLayoutBounds().getHeight()` height of svg
+             `finalScale` final height of svg after scaling
              */
             double finalScale = (getPrefHeight() * SCALE_FACTOR) / svgPath.getLayoutBounds().getHeight();
 
