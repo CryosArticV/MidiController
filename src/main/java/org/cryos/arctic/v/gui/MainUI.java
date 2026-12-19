@@ -35,7 +35,7 @@ public class MainUI extends Application {
         breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
 
-        BreezeButton dialPadMenu = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND_PATH), true, Paint.valueOf("#04A4F9"));
+        BreezeDialPadMenu dialPadMenu = new BreezeDialPadMenu("Menu", SVGLibrary.getSVG(SVGLibrary.DIAL_PAD_MENU), true, null);
         breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
 
