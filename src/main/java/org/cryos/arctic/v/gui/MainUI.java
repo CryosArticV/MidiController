@@ -38,6 +38,8 @@ public class MainUI extends Application {
         games.add("Tyr");
         games.add("Blossom: The Seed of Life");
         games.add("Aviassembly");
+        ComboBox<String> comboBox = new ComboBox<>();
+        comboBox.getItems().addAll(games);
 
         BreezeScene scene = new BreezeScene(breezeBorderPane, 800, 48);
 
