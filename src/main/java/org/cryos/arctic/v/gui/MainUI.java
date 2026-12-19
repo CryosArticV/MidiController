@@ -5,6 +5,7 @@ import javafx.scene.Scene;
 import javafx.stage.Stage;
 import org.cryos.arctic.v.gui.breezy.BreezePane;
 import org.cryos.arctic.v.gui.breezy.BreezeBorderPane;
+import org.cryos.arctic.v.gui.breezy.BreezeScene;
 
 public class MainUI extends Application {
     @Override
@@ -16,10 +17,7 @@ public class MainUI extends Application {
 //        BorderPane root = JavaFXUtil.getBorderPane();
         breezePane.setPrefSize(800, 40);
 
-        Scene scene = JavaFXUtil.getScene(breezePane);
-
-        JavaFXUtil.stageSetup(stage);
-        JavaFXUtil.movableStage(stage, breezePane);
+        BreezeStage.stageSetup(stage);
         BreezeStage.movableStage(stage, breezeBorderPane);
         stage.setScene(scene);
         stage.setTitle("Breeze");
