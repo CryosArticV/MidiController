@@ -107,7 +107,6 @@ public class BreezeButton extends Button {
         setFont(FontLibrary.getParagraphFont1());
         setBackground(defaultBackground);
 
-        Color finalColor = ((Color) color).deriveColor(0, 1, 0.9, 1);
         hoverProperty().addListener((obs, was, is) -> {
             setBackground(is ? hoverBackground : defaultBackground);
         });
