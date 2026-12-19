@@ -23,7 +23,7 @@ public class BreezeButton extends Button {
         hoverProperty().addListener((obs, was, is) -> {
             setBackground(new Background(new BackgroundFill(
                     is ? buttonColor.deriveColor(0, 1, 0.9, 1) : buttonColor,
-                    new CornerRadii(8),
+                    new CornerRadii(6),
                     Insets.EMPTY)));
         });
     }
