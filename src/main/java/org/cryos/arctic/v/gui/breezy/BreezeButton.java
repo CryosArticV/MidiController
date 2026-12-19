@@ -12,15 +12,13 @@ import org.cryos.arctic.v.gui.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.loaders.FontLibrary;
 
 public class BreezeButton extends Button {
-    public BreezeButton(String text, String svgPath, boolean iconOnly, Paint color) {
-        if (!iconOnly) setText(text);
-        if (svgPath != null || !svgPath.isBlank()) {
-            SVGPath iSvgPath = new SVGPath();
-            iSvgPath.setContent(svgPath);
-            setGraphic(iSvgPath);
-        }
+    public BreezeButton(String text, SVGPath svgPath, boolean iconOnly, Paint color) {
 
+        if (!iconOnly)
+            setText(text);
 
+        if (svgPath != null)
+            setGraphic(svgPath);
 
         if (color == null)
             color = Color.WHITESMOKE;
