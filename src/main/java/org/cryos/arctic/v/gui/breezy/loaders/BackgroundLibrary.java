@@ -9,7 +9,7 @@ import javafx.scene.paint.Color;
 public class BackgroundLibrary {
     public static final Background BASE_BACKGROUND = new Background(new BackgroundFill(
             Color.WHITESMOKE,
-            new CornerRadii(8),
+            new CornerRadii(4),
             Insets.EMPTY
     ));
 }
