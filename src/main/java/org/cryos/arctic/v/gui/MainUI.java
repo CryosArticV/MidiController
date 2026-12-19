@@ -16,7 +16,6 @@ public class MainUI extends Application {
     public void start(Stage stage) throws Exception {
 
         BreezeBorderPane breezeBorderPane = new BreezeBorderPane();
-//        BreezeBorderPane centerPane = new BreezeBorderPane();
         breezeBorderPane.setPrefSize(800, 40);
 
         // #E04545 / #163319 / #3FECFC
