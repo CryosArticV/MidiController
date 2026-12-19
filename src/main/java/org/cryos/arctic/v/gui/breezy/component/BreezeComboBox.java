@@ -55,6 +55,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
         });
 
         setCellFactory(listCell -> new ListCell<>() {
+        setCellFactory(listView -> new ListCell<>() {
             @Override
             protected void updateItem(T item, boolean empty) {
                 super.updateItem(item, empty);
