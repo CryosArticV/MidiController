@@ -17,6 +17,8 @@ public class FontLibrary {
     private static final Font headingFont1 = getFont(JETBRAINS_MONO_EXTRA_BOLD_PATH, 22);
     @Getter
     private static final Font paragraphFont1 = getFont(JETBRAINS_MONO_EXTRA_BOLD_PATH, 16);
+    @Getter
+    private static final Font paragraphFont2 = getFont(JETBRAINS_MONO_EXTRA_BOLD_PATH, 12);
 
     public static Font getFont(String fontPath, int fontSize) {
         Font font;
