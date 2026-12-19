@@ -1,9 +1,8 @@
 package org.cryos.arctic.v.gui;
 
-import javafx.geometry.Insets;
 import javafx.scene.Scene;
-import javafx.scene.layout.*;
-import javafx.scene.paint.Color;
+import javafx.scene.layout.BorderPane;
+import javafx.scene.layout.Pane;
 import javafx.stage.Stage;
 import javafx.stage.StageStyle;
 import lombok.Getter;
@@ -18,11 +17,7 @@ public class JavaFXUtil {
 
     public static BorderPane getBorderPane() {
         BorderPane borderPane = new BorderPane();
-        borderPane.setBackground(new Background(new BackgroundFill(
-                Color.WHITESMOKE,
-                new CornerRadii(8),
-                Insets.EMPTY
-        )));
+        borderPane.setBackground(BackgroundLibrary.baseBackground);
         return borderPane;
     }
 
