@@ -25,13 +25,16 @@ public class BreezeComboBox<T> extends ComboBox<T> {
     private final Color color = (Color) BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill();
 
     public BreezeComboBox(String promptText) {
-        getStyleClass().remove("combo-box");
-        setBackground(BackgroundLibrary.BASE_BACKGROUND);
+
+        getStyleClass().remove("combo-box"); // default combo box css
+        setBackground(BackgroundLibrary.BASE_BACKGROUND); // set background
+
         setHeight(30);
         setPrefHeight(30);
         setMinHeight(30);
         setMaxHeight(30);
-        setPromptText(promptText);
+
+        setPromptText(promptText); // default text so users can find combo box
         setVisibleRowCount(6);
 
         setButtonCell(new ListCell<>() {
