@@ -36,6 +36,9 @@ public class MainUI extends Application {
         BreezeButton sendButton = new BreezeButton("Run", null, false, Paint.valueOf("#04A4F9"));
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_LEFT_8);
         breezeBorderPane.setBreezeLeft(sendButton, Pos.CENTER);
+        BreezeButton sendButton = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND_PATH), true, Paint.valueOf("#04A4F9"));
+        breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
+        BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
 
         ArrayList<String> games = new ArrayList<>();
         games.add("ISO-CORE");
