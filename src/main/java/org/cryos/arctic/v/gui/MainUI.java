@@ -13,7 +13,7 @@ import org.cryos.arctic.v.gui.page.InsetLibrary;
 
 public class MainUI extends Application {
     @Override
-    public void start(Stage stage) throws Exception {
+    public void start(Stage stage) {
 
         BreezeBorderPane breezeBorderPane = new BreezeBorderPane();
         breezeBorderPane.setPrefSize(800, 40);
