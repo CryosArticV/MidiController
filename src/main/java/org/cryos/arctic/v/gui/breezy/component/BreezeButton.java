@@ -66,6 +66,10 @@ public class BreezeButton extends Button {
 
         if (color == null)
             color = Color.WHITESMOKE;
+            backgroundColor = Color.WHITESMOKE;
+        else
+            backgroundColor = (Color) color;
+
 
         if (!iconOnly)
             setTextFill(ColorLoader.getColor(color));
