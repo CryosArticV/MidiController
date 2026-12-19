@@ -36,7 +36,7 @@ public class MainUI extends Application {
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
 
         BreezeDialPadMenu dialPadMenu = new BreezeDialPadMenu("Menu", SVGLibrary.getSVG(SVGLibrary.DIAL_PAD_MENU), true, null);
-        breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
+        breezeBorderPane.setBreezeLeft(sendButton, Pos.CENTER);
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
 
         ArrayList<String> games = new ArrayList<>();
