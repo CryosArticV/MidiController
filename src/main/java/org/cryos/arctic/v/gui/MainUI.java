@@ -1,10 +1,8 @@
 package org.cryos.arctic.v.gui;
 
 import javafx.application.Application;
-import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.layout.BorderPane;
-import javafx.scene.paint.Color;
 import javafx.scene.paint.Paint;
 import javafx.stage.Stage;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
