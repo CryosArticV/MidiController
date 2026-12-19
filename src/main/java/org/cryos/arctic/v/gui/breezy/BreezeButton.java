@@ -17,8 +17,14 @@ public class BreezeButton extends Button {
         if (!iconOnly)
             setText(text);
 
-        if (svgPath != null)
+
         setPrefSize(80, 30);
+
+        if (svgPath != null) {
+
+            System.out.printf("Width: %.2fpx\n", svgPath.getLayoutBounds().getWidth());
+            System.out.printf("Height: %.2fpx\n", svgPath.getLayoutBounds().getHeight());
+
             setGraphic(svgPath);
 
         if (color == null)
