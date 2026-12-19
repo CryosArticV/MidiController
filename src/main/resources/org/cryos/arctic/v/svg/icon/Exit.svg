@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   width="800px"
+   height="800px"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="exit_1.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.59"
+     inkscape:cx="399.68553"
+     inkscape:cy="400"
+     inkscape:window-width="2560"
+     inkscape:window-height="1560"
+     inkscape:window-x="-12"
+     inkscape:window-y="-12"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <title
+     id="title1">exit-to-app</title>
+  <rect
+     width="48"
+     height="48"
+     fill="none"
+     id="rect1"
+     x="0"
+     y="0" />
+  <path
+     id="path1"
+     d="M 6 3.9999609 A 2 2 0 0 0 3.9999609 6 L 3.9999609 11.000039 A 2 2 0 0 0 6.3 12.999961 A 2.1 2.1 0 0 0 8.0000391 10.899961 L 8.0000391 8.0000391 L 39.999961 8.0000391 L 39.999961 39.999961 L 8.0000391 39.999961 L 8.0000391 36.999961 A 2 2 0 0 0 5.7 35.000039 A 2.1 2.1 0 0 0 3.9999609 37.100039 L 3.9999609 42 A 2 2 0 0 0 6 44.000039 L 42 44.000039 A 2 2 0 0 0 44.000039 42 L 44.000039 6 A 2 2 0 0 0 42 3.9999609 L 6 3.9999609 z M 20.892539 13.005703 A 2.1 2.1 0 0 0 19.8 13.400039 A 1.9 1.9 0 0 0 19.599961 16.400039 L 25.2 21.999961 L 6 21.999961 A 2.0000391 2.0000391 0 0 0 6 26.000039 L 25.2 26.000039 L 19.599961 31.599961 A 1.9 1.9 0 0 0 19.8 34.599961 A 2.1 2.1 0 0 0 22.5 34.400039 L 31.400039 25.400039 A 1.9 1.9 0 0 0 31.400039 22.599961 L 22.5 13.599961 A 2.1 2.1 0 0 0 20.892539 13.005703 z " />
+  <metadata
+     id="metadata2">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>exit-to-app</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
