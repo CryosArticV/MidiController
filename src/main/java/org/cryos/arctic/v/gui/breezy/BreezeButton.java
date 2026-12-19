@@ -1,5 +1,6 @@
 package org.cryos.arctic.v.gui.breezy;
 
+import javafx.geometry.Dimension2D;
 import javafx.geometry.Insets;
 import javafx.scene.control.Button;
 import javafx.scene.layout.Background;
@@ -15,6 +16,9 @@ public class BreezeButton extends Button {
     public BreezeButton(String text, SVGPath svgPath, boolean iconOnly, Paint color) {
 
         if (!iconOnly)
+        Dimension2D iconSize = new Dimension2D(30, 30); // icon only
+        Dimension2D displaySize = new Dimension2D(80, 30); // text and/or graphic
+
             setText(text);
 
 
