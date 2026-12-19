@@ -10,4 +10,21 @@ import java.io.InputStream;
 
 public class SVGLibrary {
     public static final String EXIT_SVG = "";
+
+    public static SVGPath getSVG(String svgFilepath) {
+        try (InputStream in = SVGLibrary.class.getResourceAsStream(svgFilepath)) {
+            if (in == null) throw new Exception("SVG File not found");
+            Document document = DocumentBuilderFactory.newInstance()
+                    .newDocumentBuilder()
+                    .parse(in);
+            NodeList paths = document.getElementsByTagName("path");
+            if (paths.getLength() == 0) throw new Exception("No path in SVG");
+            SVGPath svgPath = new SVGPath();
+            svgPath.setContent(((Element) paths.item(0)).getAttribute("d"));
+            return svgPath;
+        } catch (Exception _) {
+
+        }
+        return null; // todo
+    }
 }
