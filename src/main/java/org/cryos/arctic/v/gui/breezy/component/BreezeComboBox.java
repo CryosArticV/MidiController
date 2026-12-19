@@ -104,6 +104,16 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             if (arrow instanceof Region r) r.setBackground(new Background(
                     new BackgroundFill(Color.WHITE, CornerRadii.EMPTY, Insets.EMPTY)));
         });
+
+        setOnShown(e -> {
+            ListView<?> listView = (ListView<?>) lookup(".list-view");
+            if (listView == null) return;
+            setBackground(BackgroundLibrary.BASE_BACKGROUND);
+
+            Region popup = (Region) listView.getParent();
+            popup.setBackground(BackgroundLibrary.BASE_BACKGROUND);
+            popup.setPadding(Insets.EMPTY);
+        });
     }
 
     public void addAll(Collection<? extends T> c) {
