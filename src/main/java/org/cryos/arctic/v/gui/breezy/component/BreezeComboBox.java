@@ -36,7 +36,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
         setPromptText(promptText); // default text so users can find combo box
         setVisibleRowCount(6);
 
-        setButtonCell(new BreezeListCell<>() {
+        setButtonCell(new BreezeListCell<T>() {
             @Override
             protected void updateItem(T item, boolean empty) {
                 super.updateItem(item, empty);
