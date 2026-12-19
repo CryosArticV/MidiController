@@ -28,7 +28,7 @@ public class MainUI extends Application {
         breezeBorderPane.setBreezeRight(exitButton, Pos.CENTER);
 
         // 04A4F9
-        BreezeButton reloadButton = new BreezeButton("Reload", SVGLibrary.getSVG(SVGLibrary.RELOAD_PATH), false, Paint.valueOf("#04A4F9"));
+        BreezeButton reloadButton = new BreezeButton("Reload", null, false, Paint.valueOf("#04A4F9"));
         BorderPane.setMargin(reloadButton, InsetLibrary.CENTER_LEFT_8);
         breezeBorderPane.setBreezeLeft(reloadButton, Pos.CENTER);
 
