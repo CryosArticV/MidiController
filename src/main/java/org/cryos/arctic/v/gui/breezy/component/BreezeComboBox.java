@@ -36,8 +36,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
         setPromptText(promptText); // default text so users can find combo box
         setVisibleRowCount(6);
 
-        setButtonCell(new ListCell<>() {
-
+        setButtonCell(new BreezeListCell<>() {
             @Override
             protected void updateItem(T item, boolean empty) {
                 super.updateItem(item, empty);
@@ -48,6 +47,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             }
         });
 
+        // each list cell in list view
         setCellFactory(listView -> new BreezeListCell<>() {
             private final Color color = (Color) BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill();
 
