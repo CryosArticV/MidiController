@@ -19,7 +19,7 @@ public class MainUI extends Application {
         breezeBorderPane.setPrefSize(800, 40);
 
         // #E04545 / #163319 / #3FECFC
-        BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.EXIT, true, Paint.valueOf("#E04545"));
+        BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT_PATH), true, Paint.valueOf("#E04545"));
         exitButton.setOnAction(e -> System.exit(0));
         BorderPane.setMargin(exitButton, InsetLibrary.CENTER_RIGHT);
         breezeBorderPane.setBreezeRight(exitButton, Pos.CENTER);
