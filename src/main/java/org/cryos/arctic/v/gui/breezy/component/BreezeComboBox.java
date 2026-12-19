@@ -101,8 +101,11 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             if (arrowButton instanceof Region r) r.setBackground(BackgroundLibrary.BASE_BACKGROUND);
 
             Node arrow = lookup(".arrow");
-            if (arrow instanceof Region r) r.setBackground(new Background(
-                    new BackgroundFill(Color.WHITE, CornerRadii.EMPTY, Insets.EMPTY)));
+            if (arrow instanceof Region r) r.setBackground(new Background(new BackgroundFill(
+                    ColorLoader.getColor(color),
+                    new CornerRadii(4),
+                    Insets.EMPTY
+            )));
         });
 
         setOnShown(e -> {
