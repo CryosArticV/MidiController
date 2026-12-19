@@ -12,6 +12,8 @@ import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.ColorLoader;
 import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
+import java.util.Collection;
+
 public class BreezeComboBox<T> extends ComboBox<T> {
     private static final Background hoverBackground = new Background(new BackgroundFill(
             ((Color) BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill()).deriveColor(0, 1, 0.9, 1),
