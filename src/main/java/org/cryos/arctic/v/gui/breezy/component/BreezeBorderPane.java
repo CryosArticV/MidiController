@@ -38,4 +38,46 @@ public class BreezeBorderPane extends BorderPane {
     public void reset() {
         reset(Pos.TOP_RIGHT);
     }
+
+    public void reset(Pos pos) {
+        switch (pos) {
+            case CENTER -> {
+                setLeft(null);
+                setRight(null);
+                setTop(null);
+                setBottom(null);
+            }
+            case TOP_CENTER -> {
+                setCenter(null);
+                setLeft(null);
+                setRight(null);
+                setBottom(null);
+            }
+            case BOTTOM_CENTER -> {
+                setCenter(null);
+                setLeft(null);
+                setRight(null);
+                setTop(null);
+            }
+            case BASELINE_LEFT, CENTER_LEFT -> {
+                setCenter(null);
+                setRight(null);
+                setTop(null);
+                setBottom(null);
+            }
+            case BASELINE_RIGHT, CENTER_RIGHT -> {
+                setCenter(null);
+                setLeft(null);
+                setTop(null);
+                setBottom(null);
+            }
+            default -> {
+                setCenter(null);
+                setLeft(null);
+                setRight(null);
+                setTop(null);
+                setBottom(null);
+            }
+        }
+    }
 }
