@@ -12,5 +12,6 @@ public class BreezeButton extends Button {
             setGraphic(iSvgPath);
         }
         setPrefSize(80, 30);
+        setFont(FontLibrary.getParagraphFont1());
     }
 }
