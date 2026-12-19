@@ -9,8 +9,7 @@ import javax.xml.parsers.DocumentBuilderFactory;
 import java.io.InputStream;
 
 public class SVGLibrary {
-    private static final String EXIT_PATH = GlobalPath.ROOT_PATH + "/svg/sign/exit_1.svg";
-    public static final SVGPath EXIT = getSVG(EXIT_PATH);
+    public static final SVGPath EXIT = getSVG(GlobalPath.ROOT_PATH + "/svg/sign/exit_1.svg");
 
     public static SVGPath getSVG(String svgFilepath) {
         try (InputStream in = SVGLibrary.class.getResourceAsStream(svgFilepath)) {
