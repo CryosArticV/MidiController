@@ -44,9 +44,12 @@ public class BreezeButton extends Button {
             setMinSize(iconSize.getWidth(), iconSize.getHeight());
         }
 
+
+        if (color == null)
+            color = Color.WHITESMOKE;
+
         if (!iconOnly)
             setTextFill(ColorLoader.getColor(color));
-
 
         if (svgPath != null) {
             if (svgPath.getStroke() == null)
@@ -67,9 +70,6 @@ public class BreezeButton extends Button {
             svgPath.setScaleY(svgPath.getScaleY() * finalScale);
             setGraphic(new Group(svgPath));
         }
-
-        if (color == null)
-            color = Color.WHITESMOKE;
 
         setFont(FontLibrary.getParagraphFont1());
         setBackground(new Background(new BackgroundFill(
