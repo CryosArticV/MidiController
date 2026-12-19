@@ -38,7 +38,7 @@ public class MainUI extends Application {
         games.add("Blossom: The Seed of Life");
         games.add("Aviassembly");
         BreezeComboBox<String> comboBox = new BreezeComboBox<>("Choose Game");
-        comboBox.getItems().addAll(games);
+        comboBox.addAll(games);
         breezeBorderPane.setBreezeCenter(comboBox, Pos.CENTER);
 
         BreezeScene scene = new BreezeScene(breezeBorderPane, 800, 48);
