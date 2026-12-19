@@ -105,18 +105,11 @@ public class BreezeButton extends Button {
         }
 
         setFont(FontLibrary.getParagraphFont1());
-        setBackground(new Background(new BackgroundFill(
-                color,
-                BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getRadii(),
-                BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getInsets()
-        )));
+        setBackground(defaultBackground);
 
         Color finalColor = ((Color) color).deriveColor(0, 1, 0.9, 1);
         hoverProperty().addListener((obs, was, is) -> {
-            setBackground(new Background(new BackgroundFill(
-                    is ? finalColor.deriveColor(0, 1, 0.9, 1) : finalColor,
-                    new CornerRadii(4),
-                    Insets.EMPTY)));
+            setBackground(is ? hoverBackground : defaultBackground);
         });
     }
 }
