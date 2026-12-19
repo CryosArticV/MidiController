@@ -105,4 +105,9 @@ public class BreezeComboBox<T> extends ComboBox<T> {
                     new BackgroundFill(Color.WHITE, CornerRadii.EMPTY, Insets.EMPTY)));
         });
     }
+
+    public void addAll(Collection<? extends T> c) {
+        getItems().addAll(c);
+        setVisibleRowCount(c.size() + 2);
+    }
 }
