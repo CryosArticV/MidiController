@@ -1,6 +1,7 @@
 package org.cryos.arctic.v.gui.breezy.component;
 
 import javafx.geometry.Insets;
+import javafx.geometry.Pos;
 import javafx.scene.Node;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.ListView;
@@ -37,6 +38,10 @@ public class BreezeComboBox<T> extends ComboBox<T> {
         setVisibleRowCount(6);
 
         setButtonCell(new BreezeListCell<T>() {
+            {
+                setAlignment(Pos.CENTER);
+            }
+
             @Override
             protected void updateItem(T item, boolean empty) {
                 super.updateItem(item, empty);
