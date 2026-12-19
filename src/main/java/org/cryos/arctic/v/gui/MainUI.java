@@ -2,7 +2,9 @@ package org.cryos.arctic.v.gui;
 
 import javafx.application.Application;
 import javafx.geometry.Pos;
+import javafx.scene.control.ComboBox;
 import javafx.scene.layout.BorderPane;
+import javafx.scene.layout.HBox;
 import javafx.scene.paint.Paint;
 import javafx.stage.Stage;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
@@ -10,6 +12,8 @@ import org.cryos.arctic.v.gui.breezy.component.BreezeButton;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
 import org.cryos.arctic.v.gui.breezy.loaders.SVGLibrary;
 import org.cryos.arctic.v.gui.page.InsetLibrary;
+
+import java.util.ArrayList;
 
 public class MainUI extends Application {
     @Override
