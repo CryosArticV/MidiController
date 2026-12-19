@@ -40,6 +40,16 @@ public class BreezeComboBox<T> extends ComboBox<T> {
 //        ));
 
         setButtonCell(new ListCell<>() {
+
+
+            {
+                hoverProperty().addListener((obs, was, is) -> {
+                    setBackground(isHover() && !isEmpty() ?
+                            hoverBackground : BackgroundLibrary.BASE_BACKGROUND
+                    );
+                });
+            }
+
             @Override
             protected void updateItem(T item, boolean empty) {
                 super.updateItem(item, empty);
