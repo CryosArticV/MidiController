@@ -54,8 +54,35 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             }
         });
 
-        setCellFactory(listCell -> new ListCell<>() {
         setCellFactory(listView -> new ListCell<>() {
+            private final Color color = (Color) BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill();
+
+            {
+                hoverProperty().addListener((obs, was, is) -> {
+                    setBackground(isHover() && !isEmpty() ?
+                            hoverBackground : BackgroundLibrary.BASE_BACKGROUND
+                    );
+                    setBorder(new Border(
+                            isHover() && !isEmpty() ?
+                                    new BorderStroke(
+                                            Paint.valueOf("#0290FC"),
+                                            BorderStrokeStyle.SOLID,
+                                            new CornerRadii(0),
+                                            new BorderWidths(0, 0, 2, 0)
+                                    ) :
+                                    new BorderStroke(
+                                            Paint.valueOf("#0290FC"),
+                                            BorderStrokeStyle.SOLID,
+                                            new CornerRadii(0),
+                                            new BorderWidths(0, 0, 0, 0)
+                                    )
+                    ));
+                });
+
+                listView.setBackground(BackgroundLibrary.BASE_BACKGROUND);
+
+            }
+
             @Override
             protected void updateItem(T item, boolean empty) {
                 super.updateItem(item, empty);
