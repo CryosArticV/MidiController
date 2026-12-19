@@ -15,7 +15,7 @@ import java.util.ArrayList;
 
 public class PageSetup {
     public static void setConfigPage(BreezeBorderPane breezeBorderPane) {
-        breezeBorderPane.reset();
+        breezeBorderPane.reset(Pos.BASELINE_LEFT);
 
         BreezeButton sendButton = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND_PATH), true, Paint.valueOf("#04A4F9"));
         breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
