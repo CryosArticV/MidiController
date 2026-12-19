@@ -22,27 +22,29 @@ public class BreezeComboBox<T> extends ComboBox<T> {
         setMinHeight(30);
         setMaxHeight(30);
 
-//        setButtonCell(new ListCell<>() {
-//            private void updateItem(String item, boolean empty) {
-//                super.updateItem(item, empty);
-//                setText(empty ? null : item);
-//                setTextFill(Color.WHITE);
-//                setBackground(Background.EMPTY);
-//            }
-//        });
+        setButtonCell(new ListCell<>() {
+            @Override
+            protected void updateItem(T item, boolean empty) {
+                super.updateItem(item, empty);
+                setText(empty ? "" : item.toString());
+                setBackground(BackgroundLibrary.BASE_BACKGROUND);
+                setTextFill(ColorLoader.getColor(BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill()));
+                setFont(FontLibrary.getParagraphFont1());
+            }
+        });
 
-// 3. Popup rows
-//        setCellFactory(lv -> new ListCell<>() {
-//            @Override
-//            private void updateItem(String item, boolean empty) {
-//                super.updateItem(item, empty);
-//                setText(empty ? null : item);
-//                setTextFill(Color.WHITE);
-//                setBackground(BackgroundLibrary.BASE_BACKGROUND);
-//            }
-//        });
-//
-// 4. Arrow button and arrow, once the skin exists
+        setCellFactory(listCell -> new ListCell<>() {
+            @Override
+            protected void updateItem(T item, boolean empty) {
+                super.updateItem(item, empty);
+                setText(empty ? "" : item.toString());
+                setBackground(BackgroundLibrary.BASE_BACKGROUND);
+                setTextFill(ColorLoader.getColor(BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill()));
+                setFont(FontLibrary.getParagraphFont2());
+            }
+        });
+
+        // 4. Arrow button and arrow, once the skin exists
         skinProperty().addListener((obs, oldSkin, newSkin) -> {
             if (newSkin == null) return;
 
