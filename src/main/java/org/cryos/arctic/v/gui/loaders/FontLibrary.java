@@ -11,7 +11,7 @@ import java.io.InputStream;
 public class FontLibrary {
     private static final Logger logger = LogManager.getLogger(FontLibrary.class);
     private static final String JETBRAINS_MONO_EXTRA_BOLD_PATH = GlobalPath.ROOT_PATH + "/font/JetBrains Mono/JetBrainsMono-ExtraBold.ttf";
-//    private static final String CASCADIA_MONO_BOLD_PATH = GlobalPath.ROOT_PATH + "/font/Cascadia Mono/CascadiaMono-Bold.ttf";
+    private static final String CASCADIA_MONO_BOLD_PATH = GlobalPath.ROOT_PATH + "/font/Cascadia Mono/CascadiaMono-Bold.ttf";
 
     @Getter
     private static final Font headingFont1 = getFont(JETBRAINS_MONO_EXTRA_BOLD_PATH, 22);
