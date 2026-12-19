@@ -5,7 +5,8 @@ import javafx.scene.layout.BorderPane;
 public class BreezePane extends BorderPane {
     public BreezePane() {
         BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.EXIT_SVG, false);
-        this.setBackground(BackgroundLibrary.baseBackground);
+        exitButton.setOnAction(e -> System.exit(0));
+        setBackground(BackgroundLibrary.baseBackground);
         setRight(exitButton);
     }
 }
