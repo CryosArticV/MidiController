@@ -6,17 +6,19 @@ import javafx.scene.layout.Background;
 import javafx.scene.layout.BackgroundFill;
 import javafx.scene.layout.CornerRadii;
 import javafx.scene.paint.Color;
+import javafx.scene.paint.Paint;
 import javafx.scene.shape.SVGPath;
 
 public class BreezeButton extends Button {
-    public BreezeButton(String text, String svgPath, boolean iconOnly) {
+    public BreezeButton(String text, String svgPath, boolean iconOnly, Paint color) {
         if (!iconOnly) setText(text);
         if (svgPath != null || !svgPath.isBlank()) {
             SVGPath iSvgPath = new SVGPath();
             iSvgPath.setContent(svgPath);
             setGraphic(iSvgPath);
         }
-        Color buttonColor = Color.WHITESMOKE;
+        if (color == null)
+            color = Color.WHITESMOKE;
         setPrefSize(80, 30);
         setFont(FontLibrary.getParagraphFont1());
         setBackground(new Background(new BackgroundFill(
@@ -27,7 +29,7 @@ public class BreezeButton extends Button {
         Color finalColor = ((Color) color).deriveColor(0, 1, 0.9, 1);
         hoverProperty().addListener((obs, was, is) -> {
             setBackground(new Background(new BackgroundFill(
-                    is ? buttonColor.deriveColor(0, 1, 0.9, 1) : buttonColor,
+                    is ? finalColor.deriveColor(0, 1, 0.9, 1) : finalColor,
                     new CornerRadii(6),
                     Insets.EMPTY)));
         });
