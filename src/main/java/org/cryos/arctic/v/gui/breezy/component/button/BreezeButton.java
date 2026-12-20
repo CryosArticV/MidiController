@@ -27,9 +27,11 @@ public class BreezeButton extends Button {
 
     // base background color
     Color backgroundColor;
+    String text;
 
     public BreezeButton(String text, SVGPath svgPath) {
         this(text, svgPath, null);
+        this.text = text;
     }
 
     public BreezeButton(String text) {
@@ -106,8 +108,15 @@ public class BreezeButton extends Button {
     public void setIconified(boolean iconified) {
         if (iconified) {
             setPrefSize(iconSize.getWidth(), iconSize.getHeight());
+            setText("");
             return;
         }
         setPrefSize(displaySize.getWidth(), displaySize.getHeight());
+        setText(text);
+    }
+
+    public void setBreezeText(String text) {
+        this.text = text;
+        setText(text);
     }
 }
