@@ -17,7 +17,8 @@ import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeButton extends Button {
     private static final double SCALE_FACTOR = 0.56;
-    private final BreezeContextMenu contextMenu;
+    private final ContextMenu contextMenu;
+    private final CheckMenuItem iconified;
 
     // backgrounds
     private final Background defaultBackground;
