@@ -1,6 +1,16 @@
 package org.cryos.arctic.v.gui.breezy.component.popup;
 
-import javafx.scene.control.ContextMenu;
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
+import javafx.geometry.Insets;
+import javafx.scene.control.MenuItem;
+import javafx.scene.layout.Background;
+import javafx.scene.layout.BackgroundFill;
+import javafx.scene.layout.CornerRadii;
+import javafx.scene.layout.VBox;
+import javafx.scene.paint.Color;
+import lombok.Getter;
+import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 
 // fixme: not used maybe delete it
 public class BreezeContextMenu extends ContextMenu {
