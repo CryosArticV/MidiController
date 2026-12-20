@@ -32,6 +32,18 @@ public class PageSetup {
         dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Devices"));
         dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Misc"));
 
+        dialPadMenu.getPopup().getDisplayCases().getFirst().getButtons().addAll(
+                new BreezeButton("Create"),
+                new BreezeButton("Rename"),
+                new BreezeButton("Edit"),
+                new BreezeButton("Delete")
+        );
+
+        dialPadMenu.getPopup().getDisplayCases().getLast().getButtons().addAll(
+                new BreezeButton("Manual"),
+                new BreezeButton("Exit")
+        );
+
         // todo get from intel :)
         ArrayList<String> games = new ArrayList<>();
         games.add("ISO-CORE");
