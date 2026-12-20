@@ -13,10 +13,6 @@ public class ColorLoader {
             return (Color.BLACK);
         }
     }
-
-    public static Paint getColor(Paint paint) {
-        return getColor((Color) paint);
-    }
 }
 
 
