@@ -6,12 +6,9 @@ public class IntelSystem {
 
     @Getter
     private final OperatingSystem OPERATING_SYSTEM;
-    @Getter
-    private final FileSystem2 fileSystem2;
 
     public IntelSystem() {
         OPERATING_SYSTEM = detectPlatform();
-        fileSystem2 = new FileSystem2(OPERATING_SYSTEM);
     }
 
     public static OperatingSystem detectPlatform() {
