@@ -1,6 +1,7 @@
 package org.cryos.arctic.v.gui.page;
 
 import javafx.geometry.Pos;
+import javafx.scene.control.ComboBox;
 import javafx.scene.layout.BorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.control.BreezeButton;
@@ -39,6 +40,13 @@ public class PageSetup {
                 new BreezeButton("Delete", SVGLibrary.getSVG(SVGLibrary.DELETE), ColorLoader.BASIC_RED, true)
         );
 
+
+        BreezeComboBox<String> deviceList = new BreezeComboBox<>("Select Device");
+        deviceList.setPrefWidth(ComboBox.USE_COMPUTED_SIZE);
+        deviceList.setMaxWidth(Double.MAX_VALUE);
+
+        dialPadMenu.getPopup().getDisplayCases().get(1).getButtons().add(deviceList);
+
         dialPadMenu.getPopup().getDisplayCases().getLast().getButtons().addAll(
                 new BreezeButton("Manual", SVGLibrary.getSVG(SVGLibrary.MANUAL_BOOK), ColorLoader.BASIC_BLUE, true),
                 new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT), ColorLoader.BASIC_RED, true)
@@ -53,6 +61,7 @@ public class PageSetup {
 
         BreezeComboBox<String> comboBox = new BreezeComboBox<>("Choose Config");
         comboBox.addAll(games);
+        comboBox.setPrefWidth(350);
         breezeBorderPane.setBreezeCenter(comboBox, Pos.CENTER);
     }
 }
