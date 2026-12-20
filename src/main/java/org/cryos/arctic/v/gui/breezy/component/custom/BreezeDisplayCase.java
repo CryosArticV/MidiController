@@ -31,10 +31,14 @@ public class BreezeDisplayCase extends BreezeBorderPane {
         caseBox.setMinHeight(40);
         caseBox.setPrefHeight(40);
         caseBox.setMaxHeight(40);
+
         caseBox.setBackground(BackgroundLibrary.BASE_BACKGROUND);
         caseBox.setAlignment(Pos.CENTER_LEFT);
         caseBox.setSpacing(5);
         caseBox.setPadding(new Insets(0, 5, 0, 5));
+
+        setBreezeCenter(caseBox, Pos.CENTER_LEFT);
+
         buttonList = FXCollections.observableArrayList();
     }
 
