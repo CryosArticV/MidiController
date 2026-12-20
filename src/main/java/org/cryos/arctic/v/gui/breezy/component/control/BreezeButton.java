@@ -7,6 +7,7 @@ import javafx.scene.Group;
 import javafx.scene.control.Button;
 import javafx.scene.control.ContentDisplay;
 import javafx.scene.control.OverrunStyle;
+import javafx.scene.control.Tooltip;
 import javafx.scene.layout.Background;
 import javafx.scene.layout.BackgroundFill;
 import javafx.scene.layout.CornerRadii;
@@ -86,6 +87,7 @@ public class BreezeButton extends Button {
 
         if (text != null && !text.isBlank()) {
             setText(text);
+            setTooltip(new Tooltip(text));
             setPrefSize(displaySize.getWidth(), displaySize.getHeight());
         } else {
             setPrefSize(iconSize.getWidth(), iconSize.getHeight());
