@@ -2,6 +2,7 @@ package org.cryos.arctic.v.gui.breezy.component.button;
 
 import javafx.geometry.Dimension2D;
 import javafx.geometry.Insets;
+import javafx.geometry.Pos;
 import javafx.scene.Group;
 import javafx.scene.control.Button;
 import javafx.scene.layout.Background;
