@@ -26,6 +26,9 @@ public class BreezeDisplayCase extends BreezeBorderPane {
     public BreezeDisplayCase(String caseText) {
         caseLabel = new Label(caseText);
         buttonList = new ArrayList<>(4);
+
+        setPadding(new Insets(5));
+        setBackground(HOVER_BACKGROUND);
         caseLabel = new BreezeLabel(caseText, FontLibrary.getPARAGRAPH_FONT_16());
         caseLabel.setBackground(HOVER_BACKGROUND);
         caseLabel.setMinWidth(120);
