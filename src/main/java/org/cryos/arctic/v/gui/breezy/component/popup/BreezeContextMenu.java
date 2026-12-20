@@ -1,16 +1,11 @@
 package org.cryos.arctic.v.gui.breezy.component.popup;
 
-import javafx.collections.FXCollections;
-import javafx.collections.ObservableList;
 import javafx.geometry.Insets;
 import javafx.scene.control.ContextMenu;
-import javafx.scene.control.MenuItem;
 import javafx.scene.layout.Background;
 import javafx.scene.layout.BackgroundFill;
 import javafx.scene.layout.CornerRadii;
-import javafx.scene.layout.VBox;
 import javafx.scene.paint.Color;
-import lombok.Getter;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 
 public class BreezeContextMenu extends ContextMenu {
@@ -20,14 +15,13 @@ public class BreezeContextMenu extends ContextMenu {
             Insets.EMPTY
     ));
 
-    @Getter
-    private final ObservableList<MenuItem> items;
-
-    private final VBox root;
+//    @Getter
+//    private final ObservableList<MenuItem> items;
+//
+//    private final VBox root;
 
     public BreezeContextMenu() {
-        items = FXCollections.observableArrayList();
-        root = new VBox();
-
+//        items = FXCollections.observableArrayList();
+//        root = new VBox();
     }
 }
