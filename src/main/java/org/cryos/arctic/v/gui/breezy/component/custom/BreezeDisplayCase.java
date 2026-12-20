@@ -1,10 +1,17 @@
 package org.cryos.arctic.v.gui.breezy.component.custom;
 
-import javafx.scene.control.Label;
+import javafx.collections.FXCollections;
+import javafx.collections.ListChangeListener;
+import javafx.collections.ObservableList;
+import javafx.geometry.Insets;
+import javafx.geometry.Pos;
+import javafx.scene.layout.*;
+import javafx.scene.paint.Color;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.control.BreezeButton;
-
-import java.util.ArrayList;
+import org.cryos.arctic.v.gui.breezy.component.control.BreezeLabel;
+import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
+import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeDisplayCase extends BreezeBorderPane {
     private final Label caseLabel;
