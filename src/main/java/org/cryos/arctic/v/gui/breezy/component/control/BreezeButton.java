@@ -139,9 +139,11 @@ public class BreezeButton extends Button {
         if (getContentDisplay() == ContentDisplay.GRAPHIC_ONLY) {
             setContentDisplay(ContentDisplay.LEFT);
             setPrefSize(displaySize.getWidth(), displaySize.getHeight());
+            iconified.setSelected(false);
         } else {
             setContentDisplay(ContentDisplay.GRAPHIC_ONLY);
             setPrefSize(iconSize.getWidth(), iconSize.getHeight());
+            iconified.setSelected(true);
         }
     }
 }
