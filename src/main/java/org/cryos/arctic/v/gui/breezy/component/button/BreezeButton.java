@@ -22,7 +22,7 @@ public class BreezeButton extends Button {
     private final Background hoverBackground;
 
     // button dimensions
-    private final Dimension2D iconSize = new Dimension2D(30, 30); // icon only
+    private final Dimension2D iconSize = new Dimension2D(40, 30); // icon only
     private final Dimension2D displaySize = new Dimension2D(120, 30);
 
     // base background color
