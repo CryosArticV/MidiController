@@ -53,6 +53,15 @@ public class BreezeDisplayCase extends BreezeBorderPane {
         setBreezeCenter(caseBox, Pos.CENTER_LEFT);
 
         buttonList = FXCollections.observableArrayList();
+        buttonList.addListener((ListChangeListener<BreezeButton>) change -> {
+            while (change.next()) {
+                if (change.wasAdded()) {
+                    caseBox.getChildren().addAll(change.getAddedSubList());
+                } else if (change.wasRemoved()) {
+                    caseBox.getChildren().removeAll(change.getRemoved());
+                }
+            }
+        });
     }
 
     public ObservableList<BreezeButton> getButtons() {
