@@ -21,6 +21,7 @@ public class BreezeDisplayCase extends BreezeBorderPane {
             new CornerRadii(4),
             Insets.EMPTY
     ));
+    private final BreezeLabel caseLabel;
     private final HBox caseBox;
     private final ObservableList<BreezeButton> buttonList;
 
