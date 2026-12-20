@@ -55,12 +55,10 @@ public class PageSetup {
                 exitButton
         );
 
-        // todo get from intel :)
-        ArrayList<String> games = new ArrayList<>();
-        games.add("ISO-CORE");
-        games.add("Tyr");
-        games.add("Blossom: The Seed of Life");
-        games.add("Aviassembly");
+        BreezeComboBox<String> configComboBox = new BreezeComboBox<>("Choose Config");
+        configComboBox.addAll(new ArrayList<>(Arrays.asList("ISO-CORE", "Tyr", "Blossom: The Seed of Life", "Aviassembly")));
+        configComboBox.setPrefWidth(350);
+        breezeBorderPane.setBreezeCenter(configComboBox, Pos.CENTER);
 
         BreezeComboBox<String> comboBox = new BreezeComboBox<>("Choose Config");
         comboBox.addAll(games);
