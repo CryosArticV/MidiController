@@ -6,6 +6,13 @@ public class FileSystem2 {
     private final String APP_DATA_FOLDER;
     private final String APP_LOG_FOLDER;
 
+    private final String APP_FOLDER_NAME = AppData.APP_NAME;
+    private final String APP_FOLDER_VERSION = AppData.APP_RELEASE_VERSION.toString();
+
+    {
+        System.out.println(APP_FOLDER_VERSION);
+    }
+
     public FileSystem2(IntelSystem.OperatingSystem operatingSystem) {
         APP_SETTINGS_FOLDER = getSettingsFolder(operatingSystem);
         APP_DATA_FOLDER = getDataFolder(operatingSystem);
