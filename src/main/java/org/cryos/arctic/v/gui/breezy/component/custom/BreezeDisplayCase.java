@@ -24,8 +24,6 @@ public class BreezeDisplayCase extends BreezeBorderPane {
     private final ObservableList<BreezeButton> buttonList;
 
     public BreezeDisplayCase(String caseText) {
-        caseLabel = new Label(caseText);
-        buttonList = new ArrayList<>(4);
 
         setPadding(new Insets(5));
         setBackground(HOVER_BACKGROUND);
