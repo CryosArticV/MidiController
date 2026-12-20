@@ -44,6 +44,13 @@ public class BreezeDialPadMenu extends BreezeButton {
         });
     }
 
+    public boolean anotherPopupActive() {
+        for (Window w : Window.getWindows())
+            if (w != popup && w instanceof PopupWindow pw && pw.isShowing() && !(pw instanceof Tooltip))
+                return true;
+        return false;
+    }
+
     private void popPopup() {
         Bounds bounds = this.localToScreen(this.getBoundsInLocal());
         if (bounds == null) return;
