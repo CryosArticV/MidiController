@@ -126,8 +126,8 @@ public class BreezeButton extends Button {
             setBackground(focused ? hoverBackground : defaultBackground);
         });
 
-        contextMenu = new BreezeContextMenu();
-        CheckMenuItem iconified = new CheckMenuItem("Iconify");
+        contextMenu = new ContextMenu();
+        iconified = new CheckMenuItem("Iconify");
         iconified.setOnAction(event -> {
             iconify();
         });
