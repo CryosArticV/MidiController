@@ -19,6 +19,9 @@ public class BreezeDialPadMenu extends BreezeButton {
     @Getter
     private final BreezeDialPadPopup popup;
 
+    // a timer that can be used to run events
+    private final PauseTransition closeDelay = new PauseTransition(Duration.millis(200));
+
     public BreezeDialPadMenu(String text, SVGPath svgPath, Paint color) {
         super(text, svgPath, color);
         popup = new BreezeDialPadPopup();
