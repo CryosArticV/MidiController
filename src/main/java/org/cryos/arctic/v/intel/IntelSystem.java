@@ -3,7 +3,7 @@ package org.cryos.arctic.v.intel;
 public class IntelSystem {
 
     private final OperatingSystem OPERATING_SYSTEM;
-    private final String ROOT_FOLDER;
+    private final FileSystem2 fileSystem2;
 
     public IntelSystem() {
         OPERATING_SYSTEM = detectPlatform();
