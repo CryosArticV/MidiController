@@ -39,6 +39,9 @@ public class BreezeDialPadMenu extends BreezeButton {
 
         public BreezeDialPadPopup() {
             tilePane = new TilePane();
+            tilePane.setBackground(BackgroundLibrary.BASE_BACKGROUND);
+            tilePane.setPadding(new Insets(6));
+
             tilePane.setHgap(10);
             tilePane.setVgap(10);
 
