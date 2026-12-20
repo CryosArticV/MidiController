@@ -1,5 +1,7 @@
 package org.cryos.arctic.v.intel;
 
+import java.nio.file.Path;
+
 public class IntelAPI {
     private static IntelAPI intelAPI;
     private final IntelSystem INTEL_SYSTEM;
@@ -13,5 +15,9 @@ public class IntelAPI {
     public static IntelAPI getInstance() {
         if (intelAPI == null) intelAPI = new IntelAPI();
         return intelAPI;
+    }
+
+    public Path getLogFolder() {
+        return FILE_SYSTEM_2.getAPP_LOG_FOLDER();
     }
 }
