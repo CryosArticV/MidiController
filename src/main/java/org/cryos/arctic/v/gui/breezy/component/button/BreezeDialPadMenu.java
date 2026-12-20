@@ -66,10 +66,8 @@ public class BreezeDialPadMenu extends BreezeButton {
                                     Insets.EMPTY
                             )));
                 });
-
                 tilePane.getChildren().add(label);
             }
-
             getContent().add(tilePane);
         }
 
