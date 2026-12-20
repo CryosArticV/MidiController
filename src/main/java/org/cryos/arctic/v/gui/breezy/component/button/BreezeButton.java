@@ -27,7 +27,7 @@ public class BreezeButton extends Button {
 
     // base background color
     Color backgroundColor;
-    String text;
+    String text = "";
 
     public BreezeButton(String text, SVGPath svgPath) {
         this(text, svgPath, null);
