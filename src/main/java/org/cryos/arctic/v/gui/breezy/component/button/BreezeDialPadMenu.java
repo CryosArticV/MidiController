@@ -17,8 +17,8 @@ import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 public class BreezeDialPadMenu extends BreezeButton {
     private final BreezeDialPadPopup popup;
 
-    public BreezeDialPadMenu(String text, SVGPath svgPath, boolean iconOnly, Paint color) {
-        super(text, svgPath, iconOnly, color);
+    public BreezeDialPadMenu(String text, SVGPath svgPath, Paint color) {
+        super(text, svgPath, color);
         popup = new BreezeDialPadPopup();
 
         this.setOnAction(event -> {
