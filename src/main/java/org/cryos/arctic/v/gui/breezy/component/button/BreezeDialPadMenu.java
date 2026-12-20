@@ -3,7 +3,6 @@ package org.cryos.arctic.v.gui.breezy.component.button;
 import javafx.geometry.Bounds;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
-import javafx.scene.control.Label;
 import javafx.scene.layout.Background;
 import javafx.scene.layout.BackgroundFill;
 import javafx.scene.layout.CornerRadii;
@@ -13,6 +12,7 @@ import javafx.scene.paint.Paint;
 import javafx.scene.shape.SVGPath;
 import org.cryos.arctic.v.gui.breezy.component.BreezePopup;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
+import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeDialPadMenu extends BreezeButton {
     private final BreezeDialPadPopup popup;
