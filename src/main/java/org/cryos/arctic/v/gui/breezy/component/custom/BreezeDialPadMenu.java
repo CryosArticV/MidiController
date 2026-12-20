@@ -68,6 +68,15 @@ public class BreezeDialPadMenu extends BreezeButton {
             getContent().add(tilePane);
 
             displayCaseList = FXCollections.observableArrayList();
+            displayCaseList.addListener((ListChangeListener<BreezeDisplayCase>) change -> {
+                while (change.next()) {
+                    if (change.wasAdded()) {
+                        tilePane.getChildren().addAll(change.getAddedSubList());
+                    } else if (change.wasRemoved()) {
+                        tilePane.getChildren().removeAll(change.getRemoved());
+                    }
+                }
+            });
         }
     }
 }
