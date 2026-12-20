@@ -8,6 +8,8 @@ import javafx.geometry.Insets;
 import javafx.scene.layout.TilePane;
 import javafx.scene.paint.Paint;
 import javafx.scene.shape.SVGPath;
+import javafx.stage.PopupWindow;
+import javafx.stage.Window;
 import lombok.Getter;
 import org.cryos.arctic.v.gui.breezy.component.control.BreezeButton;
 import org.cryos.arctic.v.gui.breezy.component.popup.BreezePopup;
