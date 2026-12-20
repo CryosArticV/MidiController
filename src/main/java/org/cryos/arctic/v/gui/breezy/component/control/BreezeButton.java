@@ -17,6 +17,7 @@ import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeButton extends Button {
     private static final double SCALE_FACTOR = 0.56;
+    private final BreezeContextMenu contextMenu;
 
     // backgrounds
     private final Background defaultBackground;
@@ -124,6 +125,14 @@ public class BreezeButton extends Button {
         focusedProperty().addListener((obs, was, focused) -> {
             setBackground(focused ? hoverBackground : defaultBackground);
         });
+
+        contextMenu = new BreezeContextMenu();
+        CheckMenuItem iconified = new CheckMenuItem("Iconify");
+        iconified.setOnAction(event -> {
+            iconify();
+        });
+        contextMenu.getItems().add(iconified);
+        setContextMenu(contextMenu);
     }
 
     public void iconify() {
