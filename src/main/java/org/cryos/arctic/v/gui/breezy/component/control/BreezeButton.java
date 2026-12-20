@@ -122,6 +122,10 @@ public class BreezeButton extends Button {
         hoverProperty().addListener((obs, was, is) -> {
             setBackground(is ? hoverBackground : defaultBackground);
         });
+
+        focusedProperty().addListener((obs, was, focused) -> {
+            setBackground(focused ? hoverBackground : defaultBackground);
+        });
     }
 
     public void iconify() {
