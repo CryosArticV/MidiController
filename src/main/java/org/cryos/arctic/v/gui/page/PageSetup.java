@@ -60,9 +60,11 @@ public class PageSetup {
         configComboBox.setPrefWidth(350);
         breezeBorderPane.setBreezeCenter(configComboBox, Pos.CENTER);
 
-        BreezeComboBox<String> comboBox = new BreezeComboBox<>("Choose Config");
-        comboBox.addAll(games);
-        comboBox.setPrefWidth(350);
-        breezeBorderPane.setBreezeCenter(comboBox, Pos.CENTER);
+        sendButton.setOnAction(e -> {
+            String selectedConfig = configComboBox.getValue();
+            String selectedDevice = deviceList.getValue();
+            System.out.println("Selected Device: " + selectedDevice);
+            System.out.println("Selected Config: " + selectedConfig);
+        });
     }
 }
