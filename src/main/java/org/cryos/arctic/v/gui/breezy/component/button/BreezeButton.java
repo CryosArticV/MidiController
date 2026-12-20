@@ -111,7 +111,6 @@ public class BreezeButton extends Button {
     }
 
     public void iconify() {
-
         if (getContentDisplay() == ContentDisplay.GRAPHIC_ONLY) {
             setContentDisplay(ContentDisplay.LEFT);
             setPrefSize(displaySize.getWidth(), displaySize.getHeight());
@@ -119,7 +118,6 @@ public class BreezeButton extends Button {
             setContentDisplay(ContentDisplay.GRAPHIC_ONLY);
             setPrefSize(iconSize.getWidth(), iconSize.getHeight());
         }
-
     }
 
     public void setBreezeText(String text) {
