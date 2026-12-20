@@ -1,8 +1,12 @@
 package org.cryos.arctic.v.intel;
 
+import lombok.Getter;
+
 public class IntelSystem {
 
+    @Getter
     private final OperatingSystem OPERATING_SYSTEM;
+    @Getter
     private final FileSystem2 fileSystem2;
 
     public IntelSystem() {
