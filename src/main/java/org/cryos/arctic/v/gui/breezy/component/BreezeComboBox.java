@@ -50,7 +50,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
                 setText(empty ? "" : item.toString());
                 setBackground(HOVER_BACKGROUND);
                 setTextFill(ColorLoader.getColor(color));
-                setFont(FontLibrary.getParagraphFont1());
+                setFont(FontLibrary.getPARAGRAPH_FONT_16());
             }
         });
 
@@ -70,7 +70,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
                 setText(empty ? "" : item.toString());
                 setBackground(BackgroundLibrary.BASE_BACKGROUND);
                 setTextFill(ColorLoader.getColor(color));
-                setFont(FontLibrary.getParagraphFont2());
+                setFont(FontLibrary.getPARAGRAPH_FONT_12());
             }
         });
 
