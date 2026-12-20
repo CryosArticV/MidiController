@@ -72,5 +72,9 @@ public class BreezeDialPadMenu extends BreezeButton {
 
             getContent().add(tilePane);
         }
+
+        public double getComputerHeight() {
+            return tilePane.prefHeight(-1);
+        }
     }
 }
