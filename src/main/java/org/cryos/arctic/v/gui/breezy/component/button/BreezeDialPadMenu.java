@@ -44,9 +44,30 @@ public class BreezeDialPadMenu extends BreezeButton {
             tilePane.setPrefWidth(170);
 
             tilePane.setBackground(BackgroundLibrary.BASE_BACKGROUND);
+            tilePane.setPadding(new Insets(6));
 
-            for (int i = 0; i < 10; i++) {
-                tilePane.getChildren().add(new Label("L" + (i + 1)));
+            for (int i = 0; i < 18; i++) {
+                Label label = new Label("L" + (i + 1));
+                label.setPrefSize(30, 30);
+                label.setMinSize(30, 30);
+                label.setMaxSize(30, 30);
+                label.setAlignment(Pos.CENTER);
+
+                Color backgroundColor = Color.WHITESMOKE;
+                label.hoverProperty().addListener((obs, was, is) -> {
+                    label.setBackground(is ? new Background(new BackgroundFill(
+                            backgroundColor.deriveColor(0, 1, 0.9, 1),
+                            new CornerRadii(4),
+                            Insets.EMPTY
+                    )) :
+                            new Background(new BackgroundFill(
+                                    backgroundColor,
+                                    new CornerRadii(4),
+                                    Insets.EMPTY
+                            )));
+                });
+
+                tilePane.getChildren().add(label);
             }
 
             getContent().add(tilePane);
