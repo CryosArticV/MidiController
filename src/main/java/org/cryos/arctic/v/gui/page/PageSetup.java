@@ -2,6 +2,8 @@ package org.cryos.arctic.v.gui.page;
 
 import javafx.geometry.Pos;
 import javafx.scene.layout.BorderPane;
+import javafx.scene.layout.HBox;
+import javafx.scene.layout.Priority;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.control.BreezeButton;
 import org.cryos.arctic.v.gui.breezy.component.custom.BreezeDialPadMenu;
