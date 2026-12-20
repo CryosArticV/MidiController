@@ -18,7 +18,7 @@ public class PageSetup {
     public static void setConfigPage(BreezeBorderPane breezeBorderPane) {
         breezeBorderPane.reset(Pos.BASELINE_LEFT);
 
-        BreezeButton sendButton = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND_PATH), Paint.valueOf("#04A4F9"));
+        BreezeButton sendButton = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND), Paint.valueOf("#04A4F9"));
         sendButton.iconify();
         breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
@@ -40,8 +40,8 @@ public class PageSetup {
         );
 
         dialPadMenu.getPopup().getDisplayCases().getLast().getButtons().addAll(
-                new BreezeButton("Manual"),
-                new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT_PATH), Paint.valueOf("#ed4934"), true)
+                new BreezeButton("Manual", SVGLibrary.getSVG(SVGLibrary.EXIT), true),
+                new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT), Paint.valueOf("#ed4934"), true)
         );
 
         // todo get from intel :)
