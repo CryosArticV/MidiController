@@ -117,4 +117,12 @@ public class BreezeButton extends Button {
             setBackground(is ? hoverBackground : defaultBackground);
         });
     }
+
+    public void setIconified(boolean iconified) {
+        if (iconified) {
+            setPrefSize(iconSize.getWidth(), iconSize.getHeight());
+            return;
+        }
+        setPrefSize(displaySize.getWidth(), displaySize.getHeight());
+    }
 }
