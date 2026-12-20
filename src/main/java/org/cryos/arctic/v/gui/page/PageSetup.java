@@ -47,8 +47,9 @@ public class PageSetup {
         BreezeComboBox<String> deviceList = new BreezeComboBox<>("Select Device");
         deviceList.setPrefWidth(175);
         deviceList.setMaxWidth(Double.MAX_VALUE);
-        deviceList.addAll(new ArrayList<>(Arrays.asList("Piano", "Guitar", "Cello", "Flute")));
+        HBox.setHgrow(deviceList, Priority.ALWAYS);
 
+        deviceList.addAll(new ArrayList<>(Arrays.asList("Piano", "Guitar", "Cello", "Flute")));
         BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT), ColorLoader.BASIC_RED, true);
         exitButton.setOnAction(e -> System.exit(0));
 
