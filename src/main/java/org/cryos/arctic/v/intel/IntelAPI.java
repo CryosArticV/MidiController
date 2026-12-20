@@ -12,4 +12,9 @@ public class IntelAPI {
         INTEL_SYSTEM = new IntelSystem();
         FILE_SYSTEM_2 = new FileSystem2(INTEL_SYSTEM.getOPERATING_SYSTEM());
     }
+
+    public static IntelAPI getInstance() {
+        if (intelAPI == null) intelAPI = new IntelAPI();
+        return intelAPI;
+    }
 }
