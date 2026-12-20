@@ -28,7 +28,7 @@ public class BreezeDialPadMenu extends BreezeButton {
             }
             Bounds buttonBounds = this.localToScreen(this.getBoundsInLocal());
             if (buttonBounds == null) return;
-            popup.show(this, buttonBounds.getMinX() - 8, buttonBounds.getMinY() - 186); // y:176
+            popup.show(this, buttonBounds.getMinX() - 8, (buttonBounds.getMinY() - (popup.getComputerHeight() + 16))); // y:176
         });
     }
 
