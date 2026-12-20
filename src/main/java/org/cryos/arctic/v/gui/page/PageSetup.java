@@ -42,7 +42,7 @@ public class PageSetup {
 
 
         BreezeComboBox<String> deviceList = new BreezeComboBox<>("Select Device");
-        deviceList.setPrefWidth(ComboBox.USE_COMPUTED_SIZE);
+        deviceList.setPrefWidth(175);
         deviceList.setMaxWidth(Double.MAX_VALUE);
 
         dialPadMenu.getPopup().getDisplayCases().get(1).getButtons().add(deviceList);
