@@ -29,21 +29,18 @@ public class BreezeButton extends Button {
     Color backgroundColor;
 
     public BreezeButton(String text, SVGPath svgPath) {
-        this(text, svgPath, false, null);
+        this(text, svgPath, null);
+    }
+
+    public BreezeButton(String text) {
+        this(text, null, null);
+    }
+
+    public BreezeButton(String text, Paint color) {
+        this(text, null, color);
     }
 
     public BreezeButton(String text, SVGPath svgPath, Paint color) {
-        this(text, svgPath, false, color);
-    }
-
-    public BreezeButton(String text, SVGPath svgPath, boolean iconOnly) {
-        this(text, svgPath, iconOnly, null);
-    }
-
-    public BreezeButton(String text, boolean iconOnly, Paint color) {
-        this(text, null, iconOnly, color);
-    }
-
 
     public BreezeButton(String text, SVGPath svgPath, boolean iconOnly, Paint color) {
 
