@@ -14,8 +14,11 @@ public class BreezeDialPadMenu extends BreezeButton {
     public BreezeDialPadMenu(String text, SVGPath svgPath, boolean iconOnly, Paint color) {
         super(text, svgPath, iconOnly, color);
         popup = new BreezeDialPadPopup();
-        setOnContextMenuRequested(event -> {
-            popup.show(this, event.getScreenX(), event.getScreenY());
+
+        this.setOnAction(event -> {
+            Bounds buttonBounds = this.localToScreen(this.getBoundsInLocal());
+            if (buttonBounds == null) return;
+            popup.show(this, buttonBounds.getMinX() - 8, buttonBounds.getMinY() - 142); // y:176
         });
     }
 
