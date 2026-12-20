@@ -26,6 +26,8 @@ public class BreezeContextMenu extends ContextMenu {
     private final VBox root;
 
     public BreezeContextMenu() {
-        super();
+        items = FXCollections.observableArrayList();
+        root = new VBox();
+
     }
 }
