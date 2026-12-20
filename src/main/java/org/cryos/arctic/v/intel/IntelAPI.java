@@ -3,9 +3,8 @@ package org.cryos.arctic.v.intel;
 import lombok.Getter;
 
 public class IntelAPI {
-    @Getter
-    public static final IntelAPI INTEL_API = new IntelAPI();
-    public final IntelSystem INTEL_SYSTEM;
+    private static IntelAPI intelAPI;
+    private final IntelSystem INTEL_SYSTEM;
     private final FileSystem2 FILE_SYSTEM_2;
 
     public IntelAPI() {
