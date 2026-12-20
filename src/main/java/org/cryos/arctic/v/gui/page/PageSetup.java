@@ -17,11 +17,11 @@ public class PageSetup {
     public static void setConfigPage(BreezeBorderPane breezeBorderPane) {
         breezeBorderPane.reset(Pos.BASELINE_LEFT);
 
-        BreezeButton sendButton = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND_PATH), true, Paint.valueOf("#04A4F9"));
+        BreezeButton sendButton = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND_PATH), Paint.valueOf("#04A4F9"));
         breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
 
-        BreezeDialPadMenu dialPadMenu = new BreezeDialPadMenu("Menu", SVGLibrary.getSVG(SVGLibrary.DIAL_PAD_MENU), true, null);
+        BreezeDialPadMenu dialPadMenu = new BreezeDialPadMenu("Menu", SVGLibrary.getSVG(SVGLibrary.DIAL_PAD_MENU), null);
         breezeBorderPane.setBreezeLeft(dialPadMenu, Pos.CENTER);
         BorderPane.setMargin(dialPadMenu, InsetLibrary.CENTER_LEFT_8);
 
