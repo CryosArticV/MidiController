@@ -20,6 +20,11 @@ public class BreezeContextMenu extends ContextMenu {
             Insets.EMPTY
     ));
 
+    @Getter
+    private final ObservableList<MenuItem> items;
+
+    private final VBox root;
+
     public BreezeContextMenu() {
         super();
     }
