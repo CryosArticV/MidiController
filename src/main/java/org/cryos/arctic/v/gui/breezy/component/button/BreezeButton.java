@@ -46,6 +46,9 @@ public class BreezeButton extends Button {
 
     public BreezeButton(String text, SVGPath svgPath, Paint color) {
 
+        setTextOverrun(OverrunStyle.ELLIPSIS);
+        setWrapText(true);
+
         // checking color
         if (color == null) {
             backgroundColor = Color.WHITESMOKE;
