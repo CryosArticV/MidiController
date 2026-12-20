@@ -8,6 +8,8 @@ import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
 import org.cryos.arctic.v.gui.breezy.loaders.GlobalPath;
 import org.cryos.arctic.v.gui.page.PageSetup;
 
+import java.io.InputStream;
+
 public class MainUI extends Application {
     @Override
     public void start(Stage stage) {
@@ -24,15 +26,13 @@ public class MainUI extends Application {
         stage.setScene(scene);
         stage.setTitle("Breeze");
         try {
-            stage.getIcons().addAll(
-                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_16.png")),
-                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_32.png")),
-                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_64.png")),
-                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_128.png")),
-                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_256.png")),
-                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_512.png")),
-                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_1024.png"))
-            );
+            for (int res : new int[]{16, 32, 48, 64, 128, 256, 512, 1024}) {
+                InputStream resourceAsStream = getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_" + res + ".png");
+                if (resourceAsStream == null) {
+                    throw new Exception("Logo Resource Stream is Null > " + res + "px");
+                }
+                stage.getIcons().add(new Image(resourceAsStream));
+            }
         } catch (Exception e) {
             System.err.println("Unable to load logo");
         }
