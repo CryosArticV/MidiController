@@ -70,14 +70,6 @@ public class BreezeDialPadMenu extends BreezeButton {
             tilePane.setPrefWidth(TilePane.USE_COMPUTED_SIZE);
             tilePane.setMaxWidth(Double.MAX_VALUE);
 
-            tilePane.setOnMouseExited(event -> {
-                for (Window window : Window.getWindows()) {
-                    if (window != this && window instanceof PopupWindow popupWindow && popupWindow.isShowing())
-                        return;
-                }
-                hide();
-            });
-
             getContent().add(tilePane);
 
             displayCases = FXCollections.observableArrayList();
