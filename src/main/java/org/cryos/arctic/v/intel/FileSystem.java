@@ -13,14 +13,14 @@ public class FileSystem {
     private final Path rootAppSettingsPath;
     private final Path rootAppDataPath;
 
-    public FileSystem(OperatingSystem os) {
+    public FileSystem(IntelSystem.OperatingSystem os) {
 
         // setting base file locations
         rootAppDataPath = getRootAppDataPath(os);
         rootAppSettingsPath = getRootAppSettingsPath(os);
     }
 
-    public Path getRootAppSettingsPath(OperatingSystem os) {
+    public Path getRootAppSettingsPath(IntelSystem.OperatingSystem os) {
         Path path = null;
         switch (os) {
             case WINDOWS:
@@ -57,7 +57,7 @@ public class FileSystem {
         return path;
     }
 
-    public Path getRootAppDataPath(OperatingSystem os) {
+    public Path getRootAppDataPath(IntelSystem.OperatingSystem os) {
         Path path = null;
         switch (os) {
             case WINDOWS:
