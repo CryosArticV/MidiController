@@ -91,6 +91,7 @@ public class BreezeButton extends Button {
             svgPath.setScaleX(svgPath.getScaleX() * finalScale);
             svgPath.setScaleY(svgPath.getScaleY() * finalScale);
             setGraphic(new Group(svgPath));
+            if (text != null && !text.isBlank()) setGraphicTextGap(5);
         }
 
         setFont(FontLibrary.getPARAGRAPH_FONT_16());
