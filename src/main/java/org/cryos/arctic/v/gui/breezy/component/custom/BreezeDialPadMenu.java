@@ -31,6 +31,7 @@ public class BreezeDialPadMenu extends BreezeButton {
 
         closeDelay.setOnFinished(e -> {
             if (!isHover() && !popup.getContent().getFirst().isHover()) popup.hide();
+            if (isHover() || popup.getContent().getFirst().isHover()) return;
         });
         popup.getContent().getFirst().setOnMouseExited(e -> closeDelay.playFromStart());
 
