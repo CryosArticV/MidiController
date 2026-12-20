@@ -18,7 +18,7 @@ public class PageSetup {
     public static void setConfigPage(BreezeBorderPane breezeBorderPane) {
         breezeBorderPane.reset(Pos.BASELINE_LEFT);
 
-        BreezeButton sendButton = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND), Paint.valueOf("#04A4F9"));
+        BreezeButton sendButton = new BreezeButton("Run", SVGLibrary.getSVG(SVGLibrary.SEND), ColorLoader.BASIC_BLUE);
         sendButton.iconify();
         breezeBorderPane.setBreezeRight(sendButton, Pos.CENTER);
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
@@ -33,15 +33,15 @@ public class PageSetup {
         dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Misc"));
 
         dialPadMenu.getPopup().getDisplayCases().getFirst().getButtons().addAll(
-                new BreezeButton("Create"),
-                new BreezeButton("Rename"),
-                new BreezeButton("Edit"),
-                new BreezeButton("Delete")
+                new BreezeButton("Create", SVGLibrary.getSVG(SVGLibrary.CREATE), ColorLoader.BASIC_BLUE, true),
+                new BreezeButton("Rename", SVGLibrary.getSVG(SVGLibrary.RENAME), true),
+                new BreezeButton("Edit", SVGLibrary.getSVG(SVGLibrary.EDIT), true),
+                new BreezeButton("Delete", SVGLibrary.getSVG(SVGLibrary.DELETE), ColorLoader.BASIC_RED, true)
         );
 
         dialPadMenu.getPopup().getDisplayCases().getLast().getButtons().addAll(
-                new BreezeButton("Manual", SVGLibrary.getSVG(SVGLibrary.EXIT), true),
-                new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT), Paint.valueOf("#ed4934"), true)
+                new BreezeButton("Manual", SVGLibrary.getSVG(SVGLibrary.MANUAL_BOOK), ColorLoader.BASIC_BLUE, true),
+                new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT), ColorLoader.BASIC_RED, true)
         );
 
         // todo get from intel :)
