@@ -35,6 +35,7 @@ public class MainUI extends Application {
             }
         } catch (Exception e) {
             System.err.println("Unable to load logo");
+            System.err.println(e.getMessage());
         }
         stage.show();
     }
