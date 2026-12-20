@@ -11,7 +11,6 @@ import javafx.scene.layout.CornerRadii;
 import javafx.scene.paint.Color;
 import javafx.scene.paint.Paint;
 import javafx.scene.shape.SVGPath;
-import org.cryos.arctic.v.gui.breezy.component.popup.BreezeContextMenu;
 import org.cryos.arctic.v.gui.breezy.loaders.ColorLoader;
 import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
