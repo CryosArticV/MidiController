@@ -110,7 +110,7 @@ public class BreezeButton extends Button {
             setGraphic(new Group(svgPath));
         }
 
-        setFont(FontLibrary.getParagraphFont1());
+        setFont(FontLibrary.getPARAGRAPH_FONT_16());
         setBackground(defaultBackground);
 
         hoverProperty().addListener((obs, was, is) -> {
