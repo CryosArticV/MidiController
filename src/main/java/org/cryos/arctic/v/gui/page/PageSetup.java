@@ -41,7 +41,7 @@ public class PageSetup {
 
         dialPadMenu.getPopup().getDisplayCases().getLast().getButtons().addAll(
                 new BreezeButton("Manual"),
-                new BreezeButton("Exit")
+                new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT_PATH), Paint.valueOf("#ed4934"), true)
         );
 
         // todo get from intel :)
