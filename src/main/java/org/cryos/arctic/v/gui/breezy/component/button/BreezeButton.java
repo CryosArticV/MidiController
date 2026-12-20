@@ -95,6 +95,7 @@ public class BreezeButton extends Button {
 
         setFont(FontLibrary.getPARAGRAPH_FONT_16());
         setBackground(defaultBackground);
+        setAlignment(Pos.CENTER);
 
         hoverProperty().addListener((obs, was, is) -> {
             setBackground(is ? hoverBackground : defaultBackground);
