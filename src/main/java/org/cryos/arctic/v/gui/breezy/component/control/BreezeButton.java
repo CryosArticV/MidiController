@@ -42,6 +42,20 @@ public class BreezeButton extends Button {
         this(text, null, color);
     }
 
+    public BreezeButton(String text, SVGPath svgPath, Paint color, boolean iconify) {
+        this(text, svgPath, color);
+        if (iconify) {
+            iconify();
+        }
+    }
+
+    public BreezeButton(String text, SVGPath svgPath, boolean iconify) {
+        this(text, svgPath);
+        if (iconify) {
+            iconify();
+        }
+    }
+
     public BreezeButton(String text, SVGPath svgPath, Paint color) {
 
         setTextOverrun(OverrunStyle.ELLIPSIS);
