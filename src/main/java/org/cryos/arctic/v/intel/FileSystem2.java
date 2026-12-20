@@ -10,7 +10,8 @@ public class FileSystem2 {
     private final String APP_FOLDER_VERSION = AppData.APP_RELEASE_VERSION.toString();
 
     {
-        System.out.println(APP_FOLDER_VERSION);
+        System.out.printf("[%s v%s]\n", APP_FOLDER_NAME, APP_FOLDER_VERSION);
+        System.out.printf("[%s Dev v%s]\n", APP_FOLDER_NAME, AppData.APP_DEVELOPER_VERSION);
     }
 
     public FileSystem2(IntelSystem.OperatingSystem operatingSystem) {
