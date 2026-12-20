@@ -21,7 +21,18 @@ public class FileSystem2 {
     }
 
     public String getSettingsFolder(IntelSystem.OperatingSystem operatingSystem) {
-        return null;
+        return switch (operatingSystem) {
+            case WINDOWS -> Path.of(System.getenv("APPDATA"), APP_FOLDER_NAME, APP_FOLDER_VERSION).toString();
+            case LINUX -> SYSTEM_HOME.resolve("Library/Application Support")
+                    .resolve(APP_FOLDER_NAME)
+                    .resolve(APP_FOLDER_VERSION)
+                    .toString();
+            case MACOS -> SYSTEM_HOME.resolve(".config")
+                    .resolve(APP_FOLDER_NAME.toLowerCase())
+                    .resolve(APP_FOLDER_VERSION)
+                    .toString();
+            default -> null;
+        };
     }
 
     public String getDataFolder(IntelSystem.OperatingSystem operatingSystem) {
