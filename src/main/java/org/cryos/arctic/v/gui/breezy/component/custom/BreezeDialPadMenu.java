@@ -23,25 +23,23 @@ public class BreezeDialPadMenu extends BreezeButton {
         super(text, svgPath, color);
         popup = new BreezeDialPadPopup();
 
-        this.setOnAction(event -> {
-            if (popup.isShowing()) {
-                popup.hide();
-                return;
-            }
-
         this.setOnMouseEntered(event -> {
             if (!popup.isShowing()) popPopup();
         });
     }
+
+    private void popPopup() {
+        if (popup.isShowing()) {
+            popup.hide();
+        } else {
             Bounds buttonBounds = this.localToScreen(this.getBoundsInLocal());
             if (buttonBounds == null) return;
             popup.show(this, buttonBounds.getMinX() - 8, buttonBounds.getMinY() - 16); // y:176
-        });
+        }
     }
 
     public static class BreezeDialPadPopup extends BreezePopup {
         private final TilePane tilePane;
-
         @Getter
         private final ObservableList<BreezeDisplayCase> displayCases;
 
