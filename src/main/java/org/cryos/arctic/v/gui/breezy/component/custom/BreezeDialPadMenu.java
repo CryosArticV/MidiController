@@ -73,7 +73,8 @@ public class BreezeDialPadMenu extends BreezeButton {
                 while (change.next()) {
                     if (change.wasAdded()) {
                         tilePane.getChildren().addAll(change.getAddedSubList());
-                    } else if (change.wasRemoved()) {
+                    }
+                    if (change.wasRemoved()) {
                         tilePane.getChildren().removeAll(change.getRemoved());
                     }
                 }
