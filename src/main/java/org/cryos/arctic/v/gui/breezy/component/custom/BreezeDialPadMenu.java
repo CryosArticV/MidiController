@@ -1,19 +1,17 @@
 package org.cryos.arctic.v.gui.breezy.component.custom;
 
+import javafx.collections.FXCollections;
+import javafx.collections.ListChangeListener;
+import javafx.collections.ObservableList;
 import javafx.geometry.Bounds;
 import javafx.geometry.Insets;
-import javafx.geometry.Pos;
-import javafx.scene.layout.Background;
-import javafx.scene.layout.BackgroundFill;
-import javafx.scene.layout.CornerRadii;
 import javafx.scene.layout.TilePane;
-import javafx.scene.paint.Color;
 import javafx.scene.paint.Paint;
 import javafx.scene.shape.SVGPath;
+import lombok.Getter;
 import org.cryos.arctic.v.gui.breezy.component.control.BreezeButton;
 import org.cryos.arctic.v.gui.breezy.component.popup.BreezePopup;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
-import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeDialPadMenu extends BreezeButton {
     private final BreezeDialPadPopup popup;
