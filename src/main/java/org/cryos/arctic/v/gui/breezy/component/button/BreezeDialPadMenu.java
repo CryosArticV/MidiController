@@ -33,8 +33,10 @@ public class BreezeDialPadMenu extends BreezeButton {
     }
 
     public static class BreezeDialPadPopup extends BreezePopup {
+        private final TilePane tilePane;
+
         public BreezeDialPadPopup() {
-            TilePane tilePane = new TilePane();
+            tilePane = new TilePane();
             tilePane.setHgap(10);
             tilePane.setVgap(10);
             tilePane.setPrefColumns(4);
