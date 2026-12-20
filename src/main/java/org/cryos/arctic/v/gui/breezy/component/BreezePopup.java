@@ -9,5 +9,6 @@ public class BreezePopup extends Popup {
         setAutoFix(true);
         setConsumeAutoHidingEvents(true);
         setHideOnEscape(true);
+        setAnchorLocation(AnchorLocation.WINDOW_BOTTOM_LEFT);
     }
 }
