@@ -31,6 +31,11 @@ public class BreezeDisplayCase extends BreezeBorderPane {
         setMinWidth(240);
         setPrefWidth(VBox.USE_COMPUTED_SIZE);
         setMaxWidth(Double.MAX_VALUE);
+
+        setMinHeight(50);
+        setPrefHeight(50);
+        setMaxHeight(50);
+
         caseLabel = new BreezeLabel(caseText, FontLibrary.getPARAGRAPH_FONT_16());
         caseLabel.setBackground(HOVER_BACKGROUND);
         caseLabel.setMinWidth(120);
