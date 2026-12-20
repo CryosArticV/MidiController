@@ -4,7 +4,10 @@ import javafx.geometry.Dimension2D;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.Group;
-import javafx.scene.control.*;
+import javafx.scene.control.Button;
+import javafx.scene.control.ContentDisplay;
+import javafx.scene.control.OverrunStyle;
+import javafx.scene.control.Tooltip;
 import javafx.scene.layout.Background;
 import javafx.scene.layout.BackgroundFill;
 import javafx.scene.layout.CornerRadii;
@@ -16,8 +19,8 @@ import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeButton extends Button {
     private static final double SCALE_FACTOR = 0.56;
-    private final ContextMenu contextMenu;
-    private final CheckMenuItem iconified;
+//    private final ContextMenu contextMenu;
+//    private final CheckMenuItem iconified;
 
     // backgrounds
     private final Background defaultBackground;
@@ -126,24 +129,24 @@ public class BreezeButton extends Button {
             setBackground(focused ? hoverBackground : defaultBackground);
         });
 
-        contextMenu = new ContextMenu();
-        iconified = new CheckMenuItem("Iconify");
-        iconified.setOnAction(event -> {
-            iconify();
-        });
-        contextMenu.getItems().add(iconified);
-        setContextMenu(contextMenu);
+//        contextMenu = new ContextMenu();
+//        iconified = new CheckMenuItem("Iconify");
+//        iconified.setOnAction(event -> {
+//            iconify();
+//        });
+//        contextMenu.getItems().add(iconified);
+//        setContextMenu(contextMenu);
     }
 
     public void iconify() {
         if (getContentDisplay() == ContentDisplay.GRAPHIC_ONLY) {
             setContentDisplay(ContentDisplay.LEFT);
             setPrefSize(displaySize.getWidth(), displaySize.getHeight());
-            iconified.setSelected(false);
+//            iconified.setSelected(false);
         } else {
             setContentDisplay(ContentDisplay.GRAPHIC_ONLY);
             setPrefSize(iconSize.getWidth(), iconSize.getHeight());
-            iconified.setSelected(true);
+//            iconified.setSelected(true);
         }
     }
 }
