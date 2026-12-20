@@ -1,7 +1,5 @@
 package org.cryos.arctic.v.intel;
 
-import lombok.Getter;
-
 public class IntelAPI {
     private static IntelAPI intelAPI;
     private final IntelSystem INTEL_SYSTEM;
