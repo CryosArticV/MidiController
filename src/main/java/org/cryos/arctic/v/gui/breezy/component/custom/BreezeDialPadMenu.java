@@ -35,6 +35,7 @@ public class BreezeDialPadMenu extends BreezeButton {
 
     public static class BreezeDialPadPopup extends BreezePopup {
         private final TilePane tilePane;
+        private final ObservableList<BreezeDisplayCase> displayCaseList;
 
         public BreezeDialPadPopup() {
             tilePane = new TilePane();
@@ -65,6 +66,8 @@ public class BreezeDialPadMenu extends BreezeButton {
                 tilePane.getChildren().add(label);
             }
             getContent().add(tilePane);
+
+            displayCaseList = FXCollections.observableArrayList();
         }
     }
 }
