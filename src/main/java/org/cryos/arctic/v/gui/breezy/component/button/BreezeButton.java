@@ -42,39 +42,14 @@ public class BreezeButton extends Button {
 
     public BreezeButton(String text, SVGPath svgPath, Paint color) {
 
-    public BreezeButton(String text, SVGPath svgPath, boolean iconOnly, Paint color) {
-
-        Dimension2D iconSize = new Dimension2D(30, 30); // icon only
-        Dimension2D displaySize;
-        if (text == null || text.isBlank()) {
-            iconOnly = true;
-            displaySize = null;
-        } else if (text.length() <= 4) {
-            displaySize = new Dimension2D(94, 30); // text and/or graphic
-        } else if (text.length() <= 6) {
-            displaySize = new Dimension2D(120, 30); // text and/or graphic
-        } else {
-            displaySize = new Dimension2D(25, 30); // text and/or graphic
-        }
-
-        if (!iconOnly) {
-            setText(text);
-            setPrefSize(displaySize.getWidth(), displaySize.getHeight());
-            setMaxSize(displaySize.getWidth(), displaySize.getHeight());
-            setMinSize(displaySize.getWidth(), displaySize.getHeight());
-            setGraphicTextGap(9);
-        } else {
-            setPrefSize(iconSize.getWidth(), iconSize.getHeight());
-            setMaxSize(iconSize.getWidth(), iconSize.getHeight());
-            setMinSize(iconSize.getWidth(), iconSize.getHeight());
-        }
-
-
-        if (color == null)
+        // checking color
+        if (color == null) {
             backgroundColor = Color.WHITESMOKE;
-        else
+        } else {
             backgroundColor = (Color) color;
+        }
 
+        // set background color
         defaultBackground = new Background(new BackgroundFill(
                 backgroundColor,
                 new CornerRadii(4),
@@ -87,9 +62,17 @@ public class BreezeButton extends Button {
                 Insets.EMPTY
         ));
 
-        if (!iconOnly)
-            setTextFill(ColorLoader.getColor(backgroundColor));
+        // set text color
+        setTextFill(ColorLoader.getColor(backgroundColor));
 
+        if (text != null && !text.isBlank()) {
+            setText(text);
+            setPrefSize(displaySize.getWidth(), displaySize.getHeight());
+        } else {
+            setPrefSize(iconSize.getWidth(), iconSize.getHeight());
+        }
+
+        // icon size
         if (svgPath != null) {
             if (svgPath.getStroke() == null)
                 svgPath.setFill(ColorLoader.getColor(backgroundColor));
