@@ -1,9 +1,11 @@
 package org.cryos.arctic.v.gui;
 
 import javafx.application.Application;
+import javafx.scene.image.Image;
 import javafx.stage.Stage;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
+import org.cryos.arctic.v.gui.breezy.loaders.GlobalPath;
 import org.cryos.arctic.v.gui.page.PageSetup;
 
 public class MainUI extends Application {
