@@ -11,25 +11,17 @@ public class IntelSystem {
     }
 
     public static OperatingSystem detectPlatform() {
-
-        OperatingSystem os;
-
         String osName = System.getProperty("os.name").toLowerCase();
-        if (osName.contains("win")) {
-            os = OperatingSystem.WINDOWS;
-//            PROJECTROOT = Paths.get(System.getenv("APPDATA")).resolve("FloatDataVisualizer").resolve(AppData.APP_RELEASE_VERSION.toString());
-        } else if (osName.contains("mac") || osName.contains("darwin")) {
-            os = OperatingSystem.MACOS;
-//            PROJECTROOT = Paths.get(System.getProperty("user.home")).resolve("Library").resolve("Application Support").resolve("FloatDataVisualizer").resolve(AppInfo.RELEASE_VERSION);
-        } else if (osName.contains("linux")) {
-            os = OperatingSystem.LINUX;
-//            PROJECTROOT = Paths.get(System.getProperty("user.home")).resolve(".local").resolve("share").resolve("FloatDataVisualizer").resolve(AppInfo.RELEASE_VERSION);
-        } else {
-            os = OperatingSystem.OTHER;
-        }
+        if (osName.contains("win")) return OperatingSystem.WINDOWS;
+        else if (osName.contains("mac") || osName.contains("darwin")) return OperatingSystem.MACOS;
+        else if (osName.contains("linux")) return OperatingSystem.LINUX;
+        else return OperatingSystem.OTHER;
     }
 
     enum OperatingSystem {
         WINDOWS, MACOS, LINUX, OTHER
     }
 }
+//            PROJECTROOT = Paths.get(System.getenv("APPDATA")).resolve("FloatDataVisualizer").resolve(AppData.APP_RELEASE_VERSION.toString());
+//            PROJECTROOT = Paths.get(System.getProperty("user.home")).resolve("Library").resolve("Application Support").resolve("FloatDataVisualizer").resolve(AppInfo.RELEASE_VERSION);
+//            PROJECTROOT = Paths.get(System.getProperty("user.home")).resolve(".local").resolve("share").resolve("FloatDataVisualizer").resolve(AppInfo.RELEASE_VERSION);
