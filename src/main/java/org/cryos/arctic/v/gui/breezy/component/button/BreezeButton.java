@@ -114,6 +114,7 @@ public class BreezeButton extends Button {
         }
         setPrefSize(displaySize.getWidth(), displaySize.getHeight());
         setText(text);
+    public void iconify() {
     }
 
     public void setBreezeText(String text) {
