@@ -46,12 +46,13 @@ public class PageSetup {
         deviceList.setMaxWidth(Double.MAX_VALUE);
         deviceList.addAll(new ArrayList<>(Arrays.asList("Piano", "Guitar", "Cello", "Flute")));
 
+        BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT), ColorLoader.BASIC_RED, true);
+        exitButton.setOnAction(e -> System.exit(0));
 
         dialPadMenu.getPopup().getDisplayCases().get(1).getButtons().add(deviceList);
-
         dialPadMenu.getPopup().getDisplayCases().getLast().getButtons().addAll(
                 new BreezeButton("Manual", SVGLibrary.getSVG(SVGLibrary.MANUAL_BOOK), ColorLoader.BASIC_BLUE, true),
-                new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT), ColorLoader.BASIC_RED, true)
+                exitButton
         );
 
         // todo get from intel :)
