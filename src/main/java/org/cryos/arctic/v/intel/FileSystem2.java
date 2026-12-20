@@ -7,20 +7,20 @@ public class FileSystem2 {
     private final String APP_LOG_FOLDER;
 
     public FileSystem2(IntelSystem.OperatingSystem operatingSystem) {
-        APP_SETTINGS_FOLDER = getSettingsFolder();
-        APP_DATA_FOLDER = getDataFolder();
-        APP_LOG_FOLDER = getLogFolder();
+        APP_SETTINGS_FOLDER = getSettingsFolder(operatingSystem);
+        APP_DATA_FOLDER = getDataFolder(operatingSystem);
+        APP_LOG_FOLDER = getLogFolder(operatingSystem);
     }
 
-    public String getSettingsFolder() {
+    public String getSettingsFolder(IntelSystem.OperatingSystem operatingSystem) {
         return null;
     }
 
-    public String getDataFolder() {
+    public String getDataFolder(IntelSystem.OperatingSystem operatingSystem) {
         return null;
     }
 
-    public String getLogFolder() {
+    public String getLogFolder(IntelSystem.OperatingSystem operatingSystem) {
         return null;
     }
 
