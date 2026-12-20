@@ -26,6 +26,11 @@ public class BreezeDialPadMenu extends BreezeButton {
         super(text, svgPath, color);
         popup = new BreezeDialPadPopup();
 
+        closeDelay.setOnFinished(e -> {
+            if (!isHover() && !popup.getContent().getFirst().isHover()) popup.hide();
+        });
+        popup.getContent().getFirst().setOnMouseExited(e -> closeDelay.playFromStart());
+
         this.setOnMouseEntered(event -> {
             if (!popup.isShowing()) popPopup();
         });
