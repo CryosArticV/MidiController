@@ -5,10 +5,10 @@ import javafx.collections.ListChangeListener;
 import javafx.collections.ObservableList;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
+import javafx.scene.Node;
 import javafx.scene.layout.*;
 import javafx.scene.paint.Color;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
-import org.cryos.arctic.v.gui.breezy.component.control.BreezeButton;
 import org.cryos.arctic.v.gui.breezy.component.control.BreezeLabel;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
@@ -21,7 +21,7 @@ public class BreezeDisplayCase extends BreezeBorderPane {
     ));
     private final BreezeLabel caseLabel;
     private final HBox caseBox;
-    private final ObservableList<BreezeButton> buttonList;
+    private final ObservableList<Node> buttonList;
 
     public BreezeDisplayCase(String caseText) {
 
@@ -61,7 +61,7 @@ public class BreezeDisplayCase extends BreezeBorderPane {
         setBreezeCenter(caseBox, Pos.CENTER_LEFT);
 
         buttonList = FXCollections.observableArrayList();
-        buttonList.addListener((ListChangeListener<BreezeButton>) change -> {
+        buttonList.addListener((ListChangeListener<Node>) change -> {
             while (change.next()) {
                 if (change.wasAdded()) {
                     caseBox.getChildren().addAll(change.getAddedSubList());
@@ -72,7 +72,7 @@ public class BreezeDisplayCase extends BreezeBorderPane {
         });
     }
 
-    public ObservableList<BreezeButton> getButtons() {
+    public ObservableList<Node> getButtons() {
         return buttonList;
     }
 
