@@ -14,6 +14,14 @@ public class SVGLibrary {
     public static final String SEND = "/svg/action/Send.svg";
     public static final String DIAL_PAD_MENU = "/svg/icon/Dialpad Menu.svg";
 
+    public static final String MANUAL_BOOK = "/svg/icon/Manual.svg";
+    public static final String CREATE = "/svg/action/Create.svg";
+    public static final String EDIT = "/svg/action/Edit.svg";
+    public static final String DELETE = "/svg/action/Delete.svg";
+    public static final String RENAME = "/svg/action/Rename.svg";
+//    public static final String __ = "/svg/.svg";
+
+
     public static SVGPath getSVG(String svgFilepath) {
         svgFilepath = GlobalPath.ROOT_PATH + svgFilepath;
         try (InputStream in = SVGLibrary.class.getResourceAsStream(svgFilepath)) {
