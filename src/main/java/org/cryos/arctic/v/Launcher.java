@@ -2,6 +2,7 @@ package org.cryos.arctic.v;
 
 import javafx.application.Application;
 import org.cryos.arctic.v.gui.MainUI;
+import org.cryos.arctic.v.intel.IntelAPI;
 
 /**
  * Hello world!
@@ -9,6 +10,7 @@ import org.cryos.arctic.v.gui.MainUI;
  */
 public class Launcher {
     static void main(String[] args) {
+        IntelAPI intelAPI = IntelAPI.getInstance();
         Application.launch(MainUI.class, args);
     }
 }
