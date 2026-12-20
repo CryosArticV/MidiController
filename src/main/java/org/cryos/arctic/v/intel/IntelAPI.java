@@ -20,4 +20,12 @@ public class IntelAPI {
     public Path getLogFolder() {
         return FILE_SYSTEM_2.getAPP_LOG_FOLDER();
     }
+
+    public Path getSettingsFolder() {
+        return FILE_SYSTEM_2.getAPP_SETTINGS_FOLDER();
+    }
+
+    public Path getDataFolder() {
+        return FILE_SYSTEM_2.getAPP_DATA_FOLDER();
+    }
 }
