@@ -14,6 +14,7 @@ import org.cryos.arctic.v.gui.breezy.component.popup.BreezePopup;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 
 public class BreezeDialPadMenu extends BreezeButton {
+    @Getter
     private final BreezeDialPadPopup popup;
 
     public BreezeDialPadMenu(String text, SVGPath svgPath, Paint color) {
