@@ -105,15 +105,6 @@ public class BreezeButton extends Button {
         });
     }
 
-    public void setIconified(boolean iconified) {
-        if (iconified) {
-            setPrefSize(iconSize.getWidth(), iconSize.getHeight());
-            if (text == null || text.length() > 2)
-                setText("");
-            return;
-        }
-        setPrefSize(displaySize.getWidth(), displaySize.getHeight());
-        setText(text);
     public void iconify() {
     }
 
