@@ -29,7 +29,7 @@ public class PageSetup {
         BorderPane.setMargin(dialPadMenu, InsetLibrary.CENTER_LEFT_8);
 
         dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Config"));
-        dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Devices"));
+        dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Device"));
         dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Misc"));
 
         dialPadMenu.getPopup().getDisplayCases().getFirst().getButtons().addAll(
