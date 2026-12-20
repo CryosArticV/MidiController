@@ -65,5 +65,9 @@ public class BreezeDialPadMenu extends BreezeButton {
                 }
             });
         }
+
+        public ObservableList<BreezeDisplayCase> getDisplayCases() {
+            return displayCaseList;
+        }
     }
 }
