@@ -28,6 +28,10 @@ public class PageSetup {
         breezeBorderPane.setBreezeLeft(dialPadMenu, Pos.CENTER);
         BorderPane.setMargin(dialPadMenu, InsetLibrary.CENTER_LEFT_8);
 
+        dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Config"));
+        dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Devices"));
+        dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Misc"));
+
         // todo get from intel :)
         ArrayList<String> games = new ArrayList<>();
         games.add("ISO-CORE");
