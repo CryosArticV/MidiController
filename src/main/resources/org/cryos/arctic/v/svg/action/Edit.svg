@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   width="800px"
+   height="800px"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Edit.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs2">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,1.6137418,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 | F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 | F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.1242998"
+     inkscape:cx="390.46525"
+     inkscape:cy="432.26904"
+     inkscape:window-width="2560"
+     inkscape:window-height="1560"
+     inkscape:window-x="-12"
+     inkscape:window-y="-12"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <title
+     id="title1">file-edit</title>
+  <path
+     id="path1"
+     style="stroke-width:0.989071"
+     d="M 6.2028516 6.1965234 C 5.1103544 6.1965234 4.2247266 7.0821511 4.2247266 8.1746484 L 4.2247266 39.825 C 4.2247266 40.917497 5.1103544 41.803125 6.2028516 41.803125 L 10.060313 41.803125 C 11.069167 41.821565 11.945318 41.112302 12.137344 40.121719 C 12.320394 38.915715 11.378956 37.832938 10.159219 37.846758 L 8.1809766 37.846758 L 8.1809766 10.152891 L 35.874961 10.152891 L 35.874961 11.57707 C 35.861147 12.796807 36.943919 13.738245 38.149922 13.555195 C 39.140505 13.363169 39.849768 12.487019 39.831328 11.478164 L 39.831328 8.1746484 C 39.831328 7.0821511 38.9457 6.1965234 37.853203 6.1965234 L 6.2028516 6.1965234 z M 32.088867 12.774258 C 31.582697 12.774258 31.076539 12.977096 30.70418 13.38293 L 26.352305 17.734922 L 17.198906 26.817891 A 3.8323949 3.8323949 0 0 0 16.065938 29.538164 L 16.065938 38.505352 C 16.065938 39.597848 16.951566 40.483477 18.044062 40.483477 L 27.736992 40.483477 C 28.258766 40.476059 28.756454 40.26275 29.12168 39.890039 L 43.166484 25.845234 C 43.978151 25.100517 43.978151 23.820577 43.166484 23.075859 L 33.473555 13.38293 C 33.101196 12.977096 32.595037 12.774258 32.088867 12.774258 z M 32.088867 17.537109 L 39.012422 24.460547 L 35.946328 27.427734 L 29.12168 20.603203 L 32.088867 17.537109 z M 26.352305 23.372578 L 33.176836 30.197227 L 26.846836 36.527227 L 20.022305 36.527227 L 20.022305 29.702695 L 26.352305 23.372578 z " />
+  <metadata
+     id="metadata2">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>file-edit</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
