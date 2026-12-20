@@ -23,4 +23,8 @@ public class FileSystem2 {
     public String getLogFolder() {
         return null;
     }
+
+    static class FileManager {
+        // code
+    }
 }
