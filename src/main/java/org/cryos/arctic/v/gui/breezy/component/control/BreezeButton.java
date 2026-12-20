@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.breezy.component.button;
+package org.cryos.arctic.v.gui.breezy.component.control;
 
 import javafx.geometry.Dimension2D;
 import javafx.geometry.Insets;

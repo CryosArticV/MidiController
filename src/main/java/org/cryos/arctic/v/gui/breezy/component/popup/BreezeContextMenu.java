@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.breezy.component;
+package org.cryos.arctic.v.gui.breezy.component.popup;
 
 import javafx.scene.control.ContextMenu;
 

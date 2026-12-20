@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.breezy.component;
+package org.cryos.arctic.v.gui.breezy.component.popup;
 
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
@@ -10,6 +10,7 @@ import javafx.scene.layout.BackgroundFill;
 import javafx.scene.layout.CornerRadii;
 import javafx.scene.layout.Region;
 import javafx.scene.paint.Color;
+import org.cryos.arctic.v.gui.breezy.component.BreezeListCell;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.ColorLoader;
 import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
