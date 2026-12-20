@@ -7,9 +7,7 @@ public class IntelSystem {
 
     public IntelSystem() {
         OPERATING_SYSTEM = detectPlatform();
-        APP_SETTINGS_FOLDER = FileSystem2.getSettingsFolder();
-        APP_DATA_FOLDER = FileSystem2.getDataFolder();
-        APP_LOG_FOLDER = FileSystem2.getLogFolder();
+        fileSystem2 = new FileSystem2(OPERATING_SYSTEM);
     }
 
     public static OperatingSystem detectPlatform() {
