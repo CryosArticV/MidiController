@@ -21,6 +21,19 @@ public class MainUI extends Application {
         BreezeStage.movableStage(stage, breezeBorderPane);
         stage.setScene(scene);
         stage.setTitle("Breeze");
+        try {
+            stage.getIcons().addAll(
+                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_16.png")),
+                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_32.png")),
+                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_64.png")),
+                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_128.png")),
+                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_256.png")),
+                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_512.png")),
+                    new Image(getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_1024.png"))
+            );
+        } catch (Exception e) {
+            System.err.println("Unable to load logo");
+        }
         stage.show();
     }
 }
