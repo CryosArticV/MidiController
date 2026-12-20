@@ -1,7 +1,6 @@
 package org.cryos.arctic.v.gui.page;
 
 import javafx.geometry.Pos;
-import javafx.scene.control.ComboBox;
 import javafx.scene.layout.BorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.control.BreezeButton;
@@ -13,6 +12,7 @@ import org.cryos.arctic.v.gui.breezy.loaders.InsetLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.SVGLibrary;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 
 
 public class PageSetup {
