@@ -35,8 +35,6 @@ public class BreezeComboBox<T> extends ComboBox<T> {
         setMinHeight(30);
         setMaxHeight(30);
 
-        setPrefWidth(350);
-
         setPromptText(promptText); // default text so users can find combo box
         setVisibleRowCount(6);
 
