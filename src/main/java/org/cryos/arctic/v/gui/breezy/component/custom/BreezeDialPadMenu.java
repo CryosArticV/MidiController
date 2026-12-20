@@ -52,21 +52,6 @@ public class BreezeDialPadMenu extends BreezeButton {
             tilePane.setPrefWidth(TilePane.USE_COMPUTED_SIZE);
             tilePane.setMaxWidth(Double.MAX_VALUE);
 
-                Color backgroundColor = Color.WHITESMOKE;
-                label.hoverProperty().addListener((obs, was, is) -> {
-                    label.setBackground(is ? new Background(new BackgroundFill(
-                            backgroundColor.deriveColor(0, 1, 0.9, 1),
-                            new CornerRadii(4),
-                            Insets.EMPTY
-                    )) :
-                            new Background(new BackgroundFill(
-                                    backgroundColor,
-                                    new CornerRadii(4),
-                                    Insets.EMPTY
-                            )));
-                });
-                tilePane.getChildren().add(label);
-            }
             getContent().add(tilePane);
 
             displayCaseList = FXCollections.observableArrayList();
