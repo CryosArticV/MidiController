@@ -45,8 +45,8 @@ public class BreezeDialPadMenu extends BreezeButton {
             tilePane.setHgap(10);
             tilePane.setVgap(10);
 
-            tilePane.setBackground(BackgroundLibrary.BASE_BACKGROUND);
-            tilePane.setPadding(new Insets(6));
+            tilePane.setPrefColumns(1);
+            tilePane.setPrefRows(4);
 
             for (int i = 0; i < 25; i++) {
                 BreezeButton label = new BreezeButton("B" + (i + 1));
