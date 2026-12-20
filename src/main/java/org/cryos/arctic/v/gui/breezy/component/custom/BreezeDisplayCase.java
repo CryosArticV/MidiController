@@ -16,11 +16,13 @@ import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 public class BreezeDisplayCase extends BreezeBorderPane {
     private final Label caseLabel;
     private final ArrayList<BreezeButton> buttonList;
+    private final HBox caseBox;
     private final ObservableList<BreezeButton> buttonList;
 
     public BreezeDisplayCase(String caseText) {
         caseLabel = new Label(caseText);
         buttonList = new ArrayList<>(4);
+        caseBox = new HBox();
         buttonList = FXCollections.observableArrayList();
     }
 
