@@ -21,6 +21,7 @@ public class SVGLibrary {
     public static final String EDIT = "/svg/action/Edit.svg";
     public static final String DELETE = "/svg/action/Delete.svg";
     public static final String RENAME = "/svg/action/Rename.svg";
+    public static final String SELECT = "/svg/action/Select.svg";
 //    public static final String __ = "/svg/.svg";
 
 

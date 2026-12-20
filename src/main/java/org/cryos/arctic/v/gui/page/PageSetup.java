@@ -34,6 +34,7 @@ public class PageSetup {
         dialPadMenu.getPopup().getDisplayCases().add(new BreezeDisplayCase("Misc"));
 
         dialPadMenu.getPopup().getDisplayCases().getFirst().getButtons().addAll(
+                new BreezeButton("Select", SVGLibrary.getSVG(SVGLibrary.SELECT), true),
                 new BreezeButton("Create", SVGLibrary.getSVG(SVGLibrary.CREATE), ColorLoader.BASIC_BLUE, true),
                 new BreezeButton("Rename", SVGLibrary.getSVG(SVGLibrary.RENAME), true),
                 new BreezeButton("Edit", SVGLibrary.getSVG(SVGLibrary.EDIT), true),
@@ -64,8 +65,9 @@ public class PageSetup {
         sendButton.setOnAction(e -> {
             String selectedConfig = configComboBox.getValue();
             String selectedDevice = deviceList.getValue();
-            System.out.println("Selected Device: " + selectedDevice);
-            System.out.println("Selected Config: " + selectedConfig);
+            System.out.println("[Selection]");
+            System.out.printf(" > Device: %s\n", selectedDevice);
+            System.out.printf(" > Config: %s\n", selectedConfig);
         });
     }
 }
