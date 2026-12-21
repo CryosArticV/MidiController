@@ -2,6 +2,8 @@ package org.cryos.arctic.v.intel;
 
 import lombok.Getter;
 
+import java.io.IOException;
+import java.nio.file.Files;
 import java.nio.file.Path;
 
 public class FileSystem2 {
@@ -92,5 +94,14 @@ public class FileSystem2 {
 
     static class FileManager {
         // code
+        public static boolean createFolder(Path path) {
+            try {
+                if (Files.exists(path)) return true;
+                Files.createDirectories(path);
+            } catch (IOException e) {
+                return false;
+            }
+            return true;
+        }
     }
 }
