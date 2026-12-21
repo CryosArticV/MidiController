@@ -37,6 +37,7 @@ public class DisplayPane extends Pane {
         ArrayList<Display> displays = displaySystem.getDisplays();
         if (displays.isEmpty()) return;
 
+        // final scale is low because the actual monitor size is huge
         final double SCALE_FACTOR = 0.1;
 
         double totalW = 0, totalH = 0;
