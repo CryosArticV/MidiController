@@ -21,7 +21,7 @@
         <!--    Keep this at "debug" for now but later "info"    -->
         <Root level="debug">
             <AppenderRef ref="Console"/>
-            <AppenderRef ref="File"/>
+            <AppenderRef ref="RoutingFile"/>
         </Root>
     </Loggers>
 </Configuration>
