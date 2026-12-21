@@ -1,8 +1,10 @@
 package org.cryos.arctic.v.gui;
 
 import javafx.application.Application;
+import javafx.geometry.Rectangle2D;
 import javafx.scene.control.Alert;
 import javafx.scene.image.Image;
+import javafx.stage.Screen;
 import javafx.stage.Stage;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -58,7 +60,12 @@ public class MainUI extends Application {
             System.err.println("Unable to load logo");
             System.err.println(e.getMessage());
         }
+
         logger.info("Midi Controller Ready to Use!");
         stage.show();
+
+        Rectangle2D screen = Screen.getPrimary().getVisualBounds();
+        stage.setX(screen.getMinX() + (screen.getWidth() - stage.getWidth()) / 2);
+        stage.setY(screen.getMaxY() - stage.getHeight() - 16);
     }
 }
