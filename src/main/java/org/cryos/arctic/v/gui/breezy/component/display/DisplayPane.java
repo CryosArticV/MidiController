@@ -44,6 +44,13 @@ public class DisplayPane extends Pane {
         // same for height
         double totalW = 0, totalH = 0;
 
+        // go through each display and find the bounds of the entire display matrix.
+        for (Display display : displays) {
+            // right edge of pane - display.minX() + display.width()
+            // bottom edge of pane - display.minY() + display.height()
+            totalW = Math.max(totalW, display.minX() + display.width());
+            totalH = Math.max(totalH, display.minY() + display.height());
+        }
         for (int i = 0; i < displays.size(); i++) {
             Display display = displays.get(i);
             Paint base = Paint.valueOf("#e8e8e8");//c9c9c9
