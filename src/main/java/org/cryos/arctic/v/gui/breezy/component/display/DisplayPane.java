@@ -1,6 +1,8 @@
 package org.cryos.arctic.v.gui.breezy.component.display;
 
-import javafx.scene.layout.VBox;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+import org.cryos.arctic.v.gui.breezy.component.pane.BreezeTilePane;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 
 import java.util.ArrayList;
