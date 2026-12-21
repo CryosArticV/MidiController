@@ -24,14 +24,6 @@ public class DisplayPane extends Pane {
 //                        new Insets(5)
 //                ))
         );
-//        setBackground(
-//                new Background(new BackgroundFill(
-//                        BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill(),
-//                        BackgroundLibrary.BASE_BACKGROUND
-//                                .getFills().getFirst().getRadii(),
-//                        new Insets(-10)
-//                ))
-//        );
         displaySystem = new DisplaySystem();
     }
 
