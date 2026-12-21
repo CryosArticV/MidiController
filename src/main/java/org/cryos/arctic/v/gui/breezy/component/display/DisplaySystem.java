@@ -12,12 +12,12 @@ public class DisplaySystem {
     private static final Logger logger = LogManager.getLogger(DisplaySystem.class);
     private static DisplaySystem displaySystem;
 
-    public static void getDisplays() {
     public static DisplaySystem getInstance() {
         if (displaySystem == null) displaySystem = new DisplaySystem();
         return displaySystem;
     }
 
+    public ArrayList<Display> getDisplays() {
         ObservableList<Screen> screens = Screen.getScreens();
         for (Screen screen : screens) {
             Rectangle2D visualBounds = screen.getVisualBounds();
