@@ -2,25 +2,23 @@ package org.cryos.arctic.v.gui.breezy.component.display;
 
 import javafx.collections.ObservableList;
 import javafx.geometry.Rectangle2D;
+import javafx.scene.layout.Pane;
 import javafx.stage.Screen;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import org.cryos.arctic.v.gui.breezy.component.pane.BreezeTilePane;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
-public class DisplayPane extends BreezeTilePane {
+public class DisplayPane extends Pane {
     private final DisplaySystem displaySystem;
     private final Logger logger = LogManager.getLogger(DisplayPane.class);
 
     public DisplayPane() {
         setBackground(BackgroundLibrary.BASE_BACKGROUND);
         displaySystem = new DisplaySystem();
-        setVgap(10);
-        setHgap(10);
     }
 
     public void update() {
