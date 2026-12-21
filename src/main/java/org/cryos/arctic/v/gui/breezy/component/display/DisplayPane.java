@@ -66,8 +66,9 @@ public class DisplayPane extends Pane {
 
             button.setPrefWidth(display.width() * SCALE_FACTOR);
             button.setPrefHeight(display.height() * SCALE_FACTOR);
-            button.setLayoutX(display.minX() * SCALE_FACTOR);
-            button.setLayoutY(display.minY() * SCALE_FACTOR);
+            button.setLayoutX(offsetX + display.minX() * SCALE_FACTOR);
+            button.setLayoutY(offsetY + display.minY() * SCALE_FACTOR);
+
             getChildren().add(button);
         }
     }
