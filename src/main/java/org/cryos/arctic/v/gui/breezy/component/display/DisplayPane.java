@@ -45,12 +45,16 @@ public class DisplayPane extends Pane {
     static class DisplaySystem {
         private final Logger logger = LogManager.getLogger(DisplaySystem.class);
 
-        private ArrayList<Display> getDisplays() {
-            ObservableList<Screen> screens = Screen.getScreens();
+        public ArrayList<Display> getDisplays() {
             ArrayList<Display> displays = new ArrayList<>();
-            for (Screen screen : screens) {
-                Rectangle2D bounds = screen.getBounds();
-                displays.add(new Display(bounds.getMinX(), bounds.getMinY(), bounds.getWidth(), bounds.getHeight()));
+            GraphicsEnvironment env = GraphicsEnvironment.getLocalGraphicsEnvironment();
+
+            for (GraphicsDevice device : env.getScreenDevices()) {
+                Rectangle bounds = device.getDefaultConfiguration().getBounds();
+                DisplayMode mode = device.getDisplayMode();
+
+                displays.add(new Display(bounds.x, bounds.y,
+                        mode.getWidth(), mode.getHeight()));
             }
             return displays;
         }
