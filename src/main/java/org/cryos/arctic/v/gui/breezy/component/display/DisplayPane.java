@@ -34,7 +34,6 @@ public class DisplayPane extends BreezeTilePane {
             ObservableList<Screen> screens = Screen.getScreens();
             ArrayList<Display> displays = new ArrayList<>();
             for (Screen screen : screens) {
-                Rectangle2D visualBounds = screen.getVisualBounds();
                 Rectangle2D bounds = screen.getBounds();
                 displays.add(new Display(bounds.getMinX(), bounds.getMinY(), bounds.getWidth(), bounds.getHeight()));
             }
