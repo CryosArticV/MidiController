@@ -1,0 +1,15 @@
+package org.cryos.arctic.v.gui;
+
+import javafx.stage.Stage;
+import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
+import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
+
+public class BreezeWindow extends Stage {
+    public BreezeWindow(String name, double width, double height) {
+        BreezeBorderPane root = new BreezeBorderPane();
+        setTitle(name);
+        setScene(new BreezeScene(root, width, height));
+        BreezeStage.movableStage(this, root);
+        BreezeStage.stageSetup(this);
+    }
+}
