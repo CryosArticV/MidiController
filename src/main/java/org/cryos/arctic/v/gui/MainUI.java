@@ -10,6 +10,7 @@ import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
 import org.cryos.arctic.v.gui.breezy.loaders.GlobalPath;
 import org.cryos.arctic.v.gui.page.PageSetup;
 
+import java.io.IOException;
 import java.io.InputStream;
 
 public class MainUI extends Application {

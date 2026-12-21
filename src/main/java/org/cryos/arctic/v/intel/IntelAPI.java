@@ -1,5 +1,6 @@
 package org.cryos.arctic.v.intel;
 
+import java.io.IOException;
 import java.nio.file.Path;
 
 public class IntelAPI {
@@ -27,5 +28,9 @@ public class IntelAPI {
 
     public Path getDataFolder() {
         return FILE_SYSTEM_2.getAPP_DATA_FOLDER();
+    }
+
+    public void generateSystemFolders() throws IOException {
+        FILE_SYSTEM_2.generateSystemFolders();
     }
 }
