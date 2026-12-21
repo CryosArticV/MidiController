@@ -29,6 +29,10 @@ public class DisplayPane extends BreezeTilePane {
         ArrayList<ArrayList<Display>> display = new ArrayList<>();
         for (Display d : displaySystem.getDisplays()) {
             logger.info(d.toString());
+            if (display.isEmpty()) {
+                display.add(new ArrayList<>(List.of(d)));
+                continue;
+            }
         }
     }
 
