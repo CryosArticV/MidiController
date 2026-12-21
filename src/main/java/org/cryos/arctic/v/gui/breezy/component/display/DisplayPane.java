@@ -40,6 +40,8 @@ public class DisplayPane extends Pane {
         // final scale is low because the actual monitor size is huge
         final double SCALE_FACTOR = 0.1;
 
+        // monitors are placed next together. so get the final width of monitors as a group
+        // same for height
         double totalW = 0, totalH = 0;
 
         for (int i = 0; i < displays.size(); i++) {
