@@ -26,6 +26,7 @@ public class DisplaySystem {
             logger.info("MinVal - x: {} :: y: {}", bounds.getMinX(), bounds.getMinY());
             logger.info("D_Size - x: {} :: y: {}", bounds.getWidth(), bounds.getHeight());
             logger.info("");
+            displays.add(new Display(bounds.getMinX(), bounds.getMinY(), bounds.getWidth(), bounds.getHeight()));
         }
     }
 }
