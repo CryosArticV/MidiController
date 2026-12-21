@@ -71,7 +71,7 @@ public class MainUI extends Application {
 
         DisplayPane displayPane = new DisplayPane();
         displayPane.update();
-        BreezeWindow window = new BreezeWindow(displayPane, "BreezeWindow", 100, 100);
+        BreezeWindow window = new BreezeWindow(displayPane, "BreezeWindow", 600, 600);
         window.setX(screen.getMinX() + (screen.getWidth() - window.getWidth()) / 2);
         window.setY(screen.getMaxY() - window.getHeight() - 16);
         window.show();
