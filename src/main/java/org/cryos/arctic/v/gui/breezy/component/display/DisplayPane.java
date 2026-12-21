@@ -17,10 +17,6 @@ public class DisplayPane extends BreezeTilePane {
     public DisplayPane() {
         setBackground(BackgroundLibrary.BASE_BACKGROUND);
         displaySystem = new DisplaySystem();
-        ArrayList<Display> display = displaySystem.getDisplays();
-        for (Display d : display) {
-            logger.info(d.toString());
-        }
         setVgap(10);
         setHgap(10);
         setPrefColumns(5);
