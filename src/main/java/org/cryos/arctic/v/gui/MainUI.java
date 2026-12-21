@@ -18,6 +18,16 @@ public class MainUI extends Application {
 
     @Override
     public void start(Stage stage) {
+        try {
+            IntelAPI.getInstance().generateSystemFolders();
+        } catch (IOException e) {
+            Alert alert = new Alert(Alert.AlertType.ERROR);
+            alert.setTitle("Error");
+            alert.setHeaderText(null);
+            alert.setContentText(e.getMessage());
+            alert.showAndWait();
+            System.exit(-1);
+        }
 
         logger.info("Midi Controller UI Startup");
 
