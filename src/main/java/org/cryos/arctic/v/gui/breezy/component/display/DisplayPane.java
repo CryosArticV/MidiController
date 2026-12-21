@@ -33,6 +33,10 @@ public class DisplayPane extends BreezeTilePane {
                 display.add(new ArrayList<>(List.of(d)));
                 continue;
             }
+
+            double posX = d.minX();
+            double posY = d.minY();
+
         }
     }
 
