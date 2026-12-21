@@ -1,6 +1,9 @@
 package org.cryos.arctic.v.intel;
 
 import lombok.Getter;
+import org.apache.logging.log4j.LogManager;
+
+import java.awt.*;
 
 public class IntelSystem {
 
