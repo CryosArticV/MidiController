@@ -51,6 +51,12 @@ public class DisplayPane extends Pane {
             totalW = Math.max(totalW, display.minX() + display.width());
             totalH = Math.max(totalH, display.minY() + display.height());
         }
+
+        // calculate the offset then apply scale to make the buttons as small as it can be
+        double offsetX = (getWidth() - totalW * SCALE_FACTOR) / 2;
+        double offsetY = (getHeight() - totalH * SCALE_FACTOR) / 2;
+
+        // place each button
         for (int i = 0; i < displays.size(); i++) {
             Display display = displays.get(i);
             Paint base = Paint.valueOf("#e8e8e8");//c9c9c9
