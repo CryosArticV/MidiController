@@ -27,25 +27,6 @@ public class FileSystem2 {
         APP_SETTINGS_FOLDER = generateSettingsFolder(operatingSystem);
         APP_DATA_FOLDER = generateDataFolder(operatingSystem);
         APP_LOG_FOLDER = generateLogFolder(operatingSystem);
-
-//        try {
-//            Files.createDirectories(APP_SETTINGS_FOLDER);
-//        } catch (IOException e) {
-//            throw new UncheckedIOException(e);
-//        }
-//
-//        try {
-//            Files.createDirectories(APP_DATA_FOLDER);
-//        } catch (IOException e) {
-//            throw new UncheckedIOException(e);
-//        }
-//
-//        try {
-//            Files.createDirectories(APP_LOG_FOLDER);
-//        } catch (IOException e) {
-//            throw new UncheckedIOException(e);
-//        }
-
     }
 
     public Path generateSettingsFolder(IntelSystem.OperatingSystem operatingSystem) {
