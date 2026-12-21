@@ -71,8 +71,8 @@ public class MainUI extends Application {
 
         DisplaySystem.getInstance().getDisplays();
         BreezeWindow window = new BreezeWindow("BreezeWindow", 100, 100);
-        window.setX(screen.getMinX() + (screen.getWidth() - stage.getWidth()) / 2);
-        window.setY(screen.getMaxY() - stage.getHeight() - 16);
+        window.setX(screen.getMinX() + (screen.getWidth() - window.getWidth()) / 2);
+        window.setY(screen.getMaxY() - window.getHeight() - 16);
         window.show();
 
     }
