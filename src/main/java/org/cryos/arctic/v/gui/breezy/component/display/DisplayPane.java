@@ -13,7 +13,7 @@ public class DisplayPane extends BreezeTilePane {
         displaySystem = DisplaySystem.getInstance();
         ArrayList<Display> display = displaySystem.getDisplays();
         for (Display d : display) {
-            System.out.println(d.toString());
+            logger.info(d.toString());
         }
         setVgap(10);
         setHgap(10);
