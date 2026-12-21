@@ -3,6 +3,8 @@ package org.cryos.arctic.v.gui;
 import javafx.application.Application;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
 import org.cryos.arctic.v.gui.breezy.loaders.GlobalPath;
@@ -11,13 +13,19 @@ import org.cryos.arctic.v.gui.page.PageSetup;
 import java.io.InputStream;
 
 public class MainUI extends Application {
+
+    private final Logger logger = LogManager.getLogger(MainUI.class);
+
     @Override
     public void start(Stage stage) {
+
+        logger.info("Midi Controller UI Startup");
 
         BreezeBorderPane breezeBorderPane = new BreezeBorderPane();
         breezeBorderPane.setPrefSize(800, 40);
 
         PageSetup.setConfigPage(breezeBorderPane);
+        logger.info("Config Panel Ready");
 
         BreezeScene scene = new BreezeScene(breezeBorderPane, 800, 48);
 
@@ -37,6 +45,7 @@ public class MainUI extends Application {
             System.err.println("Unable to load logo");
             System.err.println(e.getMessage());
         }
+        logger.info("Midi Controller Ready to Use!");
         stage.show();
     }
 }
