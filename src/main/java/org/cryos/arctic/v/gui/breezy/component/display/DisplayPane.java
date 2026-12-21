@@ -5,7 +5,7 @@ import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 
 import java.util.ArrayList;
 
-public class DisplayPane extends VBox {
+public class DisplayPane extends BreezeTilePane {
     private final DisplaySystem displaySystem;
 
     public DisplayPane() {
