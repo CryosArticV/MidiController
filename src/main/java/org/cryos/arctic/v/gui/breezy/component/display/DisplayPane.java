@@ -26,19 +26,23 @@ public class DisplayPane extends BreezeTilePane {
     }
 
     public void update() {
-        // list holds the pos of all displays. used to recreate them back
-        ArrayList<ArrayList<Display>> display = new ArrayList<>();
-        for (Display d : displaySystem.getDisplays()) {
-            logger.info(d.toString());
-            if (display.isEmpty()) {
-                display.add(new ArrayList<>(List.of(d)));
-                continue;
-            }
-
-            double posX = d.minX();
-            double posY = d.minY();
-
-        }
+//        Map<Double, ArrayList<Display>> displayPos = displaySystem.getDisplayPositions();
+//
+//        int maxRows = displayPos.size();
+//        int maxCols = 0;
+//
+//        for (int i = 0; i < displayPos.size(); i++) {
+//            int size = displayPos.entrySet().iterator().next().getValue().size();
+//            if (size > maxCols) {
+//                maxCols = size;
+//            }
+//        }
+//
+//        for (Map.Entry<Double, ArrayList<Display>> entry : displayPos.entrySet()) {
+//            for (Display display : entry.getValue()) {
+//
+//            }
+//        }
     }
 
     static class DisplaySystem {
