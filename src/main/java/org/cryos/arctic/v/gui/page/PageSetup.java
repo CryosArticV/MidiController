@@ -56,6 +56,7 @@ public class PageSetup {
         dialPadMenu.getPopup().getDisplayCases().get(1).getButtons().add(deviceList);
         dialPadMenu.getPopup().getDisplayCases().getLast().getButtons().addAll(
                 new BreezeButton("Manual", SVGLibrary.getSVG(SVGLibrary.MANUAL_BOOK), true),
+                new BreezeButton("Display", SVGLibrary.getSVG(SVGLibrary.DISPLAY), true),
                 new BreezeButton("About", SVGLibrary.getSVG(SVGLibrary.ABOUT), true),
                 exitButton
         );
