@@ -1,5 +1,6 @@
 package org.cryos.arctic.v.gui;
 
+import javafx.geometry.Rectangle2D;
 import javafx.stage.Stage;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
