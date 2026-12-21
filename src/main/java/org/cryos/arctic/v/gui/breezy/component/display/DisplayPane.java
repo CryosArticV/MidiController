@@ -39,6 +39,8 @@ public class DisplayPane extends Pane {
 
         final double SCALE_FACTOR = 0.1;
 
+        double totalW = 0, totalH = 0;
+
         for (int i = 0; i < displays.size(); i++) {
             Display display = displays.get(i);
             Paint base = Paint.valueOf("#e8e8e8");//c9c9c9
