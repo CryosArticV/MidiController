@@ -26,22 +26,6 @@ public class DisplayPane extends Pane {
 
         double displayWidth = getWidth();
         double displayHeight = getHeight();
-//
-//        int maxRows = displayPos.size();
-//        int maxCols = 0;
-//
-//        for (int i = 0; i < displayPos.size(); i++) {
-//            int size = displayPos.entrySet().iterator().next().getValue().size();
-//            if (size > maxCols) {
-//                maxCols = size;
-//            }
-//        }
-//
-//        for (Map.Entry<Double, ArrayList<Display>> entry : displayPos.entrySet()) {
-//            for (Display display : entry.getValue()) {
-//
-//            }
-//        }
     }
 
     static class DisplaySystem {
