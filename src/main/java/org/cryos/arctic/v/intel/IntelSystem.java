@@ -1,9 +1,6 @@
 package org.cryos.arctic.v.intel;
 
 import lombok.Getter;
-import org.apache.logging.log4j.LogManager;
-
-import java.awt.*;
 
 public class IntelSystem {
 
@@ -22,25 +19,25 @@ public class IntelSystem {
         else return OperatingSystem.OTHER;
     }
 
-    public static void displayDisplays() {
-        if (GraphicsEnvironment.isHeadless()) {
-            LogManager.getLogger(IntelSystem.class).warn("There are no displays");
-            return;
-        }
-
-        GraphicsEnvironment env = GraphicsEnvironment.getLocalGraphicsEnvironment();
-        for (GraphicsDevice device : env.getScreenDevices()) {
-            GraphicsConfiguration config = device.getDefaultConfiguration();
-            Rectangle bounds = config.getBounds();
-            Insets insets = Toolkit.getDefaultToolkit().getScreenInsets(config);
-            System.out.println(device.getIDstring()
-                    + " x: " + (bounds.x + insets.left)
-                    + " y: " + (bounds.y + insets.top)
-                    + " w: " + (bounds.width - insets.left - insets.right)
-                    + " h: " + (bounds.height - insets.top - insets.bottom)
-            );
-        }
-    }
+//    public void displayDisplays() {
+//        if (GraphicsEnvironment.isHeadless()) {
+//            LogManager.getLogger(IntelSystem.class).warn("There are no displays");
+//            return;
+//        }
+//
+//        GraphicsEnvironment env = GraphicsEnvironment.getLocalGraphicsEnvironment();
+//        for (GraphicsDevice device : env.getScreenDevices()) {
+//            GraphicsConfiguration config = device.getDefaultConfiguration();
+//            Rectangle bounds = config.getBounds();
+//            Insets insets = Toolkit.getDefaultToolkit().getScreenInsets(config);
+//            System.out.println(device.getIDstring()
+//                    + " x: " + (bounds.x + insets.left)
+//                    + " y: " + (bounds.y + insets.top)
+//                    + " w: " + (bounds.width - insets.left - insets.right)
+//                    + " h: " + (bounds.height - insets.top - insets.bottom)
+//            );
+//        }
+//    }
 
     enum OperatingSystem {
         WINDOWS, MACOS, LINUX, OTHER
