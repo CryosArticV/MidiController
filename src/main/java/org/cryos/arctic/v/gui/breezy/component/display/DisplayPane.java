@@ -12,5 +12,8 @@ public class DisplayPane extends VBox {
         setBackground(BackgroundLibrary.BASE_BACKGROUND);
         displaySystem = DisplaySystem.getInstance();
         ArrayList<Display> display = displaySystem.getDisplays();
+        for (Display d : display) {
+            System.out.println(d.toString());
+        }
     }
 }
