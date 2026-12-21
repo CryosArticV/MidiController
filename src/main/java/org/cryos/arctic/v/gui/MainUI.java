@@ -10,7 +10,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
-import org.cryos.arctic.v.gui.breezy.component.display.DisplaySystem;
+import org.cryos.arctic.v.gui.breezy.component.display.DisplayPane;
 import org.cryos.arctic.v.gui.breezy.loaders.GlobalPath;
 import org.cryos.arctic.v.gui.page.PageSetup;
 import org.cryos.arctic.v.intel.IntelAPI;
@@ -69,8 +69,8 @@ public class MainUI extends Application {
         stage.setX(screen.getMinX() + (screen.getWidth() - stage.getWidth()) / 2);
         stage.setY(screen.getMaxY() - stage.getHeight() - 16);
 
-        DisplaySystem.getInstance().getDisplays();
-        BreezeWindow window = new BreezeWindow("BreezeWindow", 100, 100);
+        DisplayPane displayPane = new DisplayPane();
+        BreezeWindow window = new BreezeWindow(displayPane, "BreezeWindow", 100, 100);
         window.setX(screen.getMinX() + (screen.getWidth() - window.getWidth()) / 2);
         window.setY(screen.getMaxY() - window.getHeight() - 16);
         window.show();
