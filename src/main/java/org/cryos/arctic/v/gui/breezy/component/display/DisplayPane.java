@@ -1,6 +1,8 @@
 package org.cryos.arctic.v.gui.breezy.component.display;
 
-import javafx.scene.layout.Pane;
+import javafx.scene.layout.*;
+import javafx.scene.paint.Color;
+import javafx.scene.paint.Paint;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.cryos.arctic.v.gui.breezy.component.control.BreezeButton;
