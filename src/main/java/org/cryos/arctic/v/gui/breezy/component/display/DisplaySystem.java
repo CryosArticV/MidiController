@@ -22,17 +22,9 @@ public class DisplaySystem {
         for (Screen screen : screens) {
             Rectangle2D visualBounds = screen.getVisualBounds();
             Rectangle2D bounds = screen.getBounds();
-            double[] position = new double[]{
-                    bounds.getMinX(),
-                    bounds.getMinY()
-            };
-            double[] size = new double[]{
-                    bounds.getWidth(),
-                    bounds.getHeight()
-            };
             logger.info("Bounds - x: {} :: y: {}", bounds.getWidth(), bounds.getHeight());
-            logger.info("MinVal - x: {} :: y: {}", position[0], position[1]);
-            logger.info("D_Size - x: {} :: y: {}", size[0], size[1]);
+            logger.info("MinVal - x: {} :: y: {}", bounds.getMinX(), bounds.getMinY());
+            logger.info("D_Size - x: {} :: y: {}", bounds.getWidth(), bounds.getHeight());
             logger.info("");
         }
     }
