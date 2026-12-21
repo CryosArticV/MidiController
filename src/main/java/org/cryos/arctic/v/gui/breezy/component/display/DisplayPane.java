@@ -21,8 +21,6 @@ public class DisplayPane extends BreezeTilePane {
         displaySystem = new DisplaySystem();
         setVgap(10);
         setHgap(10);
-        setPrefColumns(5);
-        setPrefRows(5);
     }
 
     public void update() {
