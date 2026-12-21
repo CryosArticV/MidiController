@@ -22,7 +22,10 @@ public class DisplayPane extends Pane {
     }
 
     public void update() {
-//        Map<Double, ArrayList<Display>> displayPos = displaySystem.getDisplayPositions();
+        Map<Double, ArrayList<Display>> displayPos = displaySystem.getDisplayPositions();
+
+        double displayWidth = getWidth();
+        double displayHeight = getHeight();
 //
 //        int maxRows = displayPos.size();
 //        int maxCols = 0;
