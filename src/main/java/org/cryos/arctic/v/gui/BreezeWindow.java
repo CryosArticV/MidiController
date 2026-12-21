@@ -19,5 +19,8 @@ public class BreezeWindow extends Stage {
         setHeight(height);
     }
 
+    public Rectangle2D getSize() {
+        return new Rectangle2D(getX(), getY(), getWidth(), getHeight());
+    }
     }
 }
