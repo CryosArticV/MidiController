@@ -9,7 +9,8 @@ import org.cryos.arctic.v.gui.breezy.component.pane.BreezeTilePane;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 
 import java.util.ArrayList;
-import java.util.List;
+import java.util.HashMap;
+import java.util.Map;
 
 public class DisplayPane extends BreezeTilePane {
     private final DisplaySystem displaySystem;
