@@ -16,6 +16,7 @@ public class SVGLibrary {
 
     public static final String MANUAL_BOOK = "/svg/icon/Manual.svg";
     public static final String ABOUT = "/svg/icon/About.svg";
+    public static final String DISPLAY = "/svg/icon/Display.svg";
 
     public static final String CREATE = "/svg/action/Create.svg";
     public static final String EDIT = "/svg/action/Edit.svg";
