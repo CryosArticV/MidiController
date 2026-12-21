@@ -28,5 +28,6 @@ public class DisplaySystem {
             logger.info("");
             displays.add(new Display(bounds.getMinX(), bounds.getMinY(), bounds.getWidth(), bounds.getHeight()));
         }
+        return displays;
     }
 }
