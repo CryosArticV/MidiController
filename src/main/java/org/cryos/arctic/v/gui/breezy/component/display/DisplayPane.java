@@ -7,6 +7,7 @@ import java.util.ArrayList;
 
 public class DisplayPane extends BreezeTilePane {
     private final DisplaySystem displaySystem;
+    private final Logger logger = LogManager.getLogger(DisplayPane.class);
 
     public DisplayPane() {
         setBackground(BackgroundLibrary.BASE_BACKGROUND);
