@@ -52,5 +52,24 @@ public class DisplayPane extends BreezeTilePane {
             }
             return displays;
         }
+
+        public void printDisplays(Map<Double, ArrayList<Display>> displayPos) {
+            for (ArrayList<Display> displayList : displayPos.values()) {
+                for (Display display : displayList) {
+                    System.out.print("{" + display.minX() + ", " + display.minY() + "}\t\t");
+                }
+                System.out.println();
+            }
+        }
+
+        public Map<Double, ArrayList<Display>> getDisplayPositions(ArrayList<Display> displays) {
+            Map<Double, ArrayList<Display>> displayPos = new HashMap<>();
+            for (Display display : displays) {
+                logger.info(display.toString());
+                displayPos.putIfAbsent(display.minY(), new ArrayList<>());
+                displayPos.get(display.minY()).add(display);
+            }
+            return displayPos;
+        }
     }
 }
