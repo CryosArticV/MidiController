@@ -43,6 +43,3 @@ public class IntelSystem {
         WINDOWS, MACOS, LINUX, OTHER
     }
 }
-//            PROJECTROOT = Paths.get(System.getenv("APPDATA")).resolve("FloatDataVisualizer").resolve(AppData.APP_RELEASE_VERSION.toString());
-//            PROJECTROOT = Paths.get(System.getProperty("user.home")).resolve("Library").resolve("Application Support").resolve("FloatDataVisualizer").resolve(AppInfo.RELEASE_VERSION);
-//            PROJECTROOT = Paths.get(System.getProperty("user.home")).resolve(".local").resolve("share").resolve("FloatDataVisualizer").resolve(AppInfo.RELEASE_VERSION);
