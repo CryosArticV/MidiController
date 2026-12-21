@@ -25,7 +25,7 @@ public class DisplayPane extends BreezeTilePane {
 
     public void update() {
         // list holds the pos of all displays. used to recreate them back
-        ArrayList<Display> display = new ArrayList<>();
+        ArrayList<ArrayList<Display>> display = new ArrayList<>();
         for (Display d : displaySystem.getDisplays()) {
             logger.info(d.toString());
         }
