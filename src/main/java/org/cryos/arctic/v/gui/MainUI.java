@@ -70,6 +70,7 @@ public class MainUI extends Application {
         stage.setY(screen.getMaxY() - stage.getHeight() - 16);
 
         DisplayPane displayPane = new DisplayPane();
+        displayPane.update();
         BreezeWindow window = new BreezeWindow(displayPane, "BreezeWindow", 100, 100);
         window.setX(screen.getMinX() + (screen.getWidth() - window.getWidth()) / 2);
         window.setY(screen.getMaxY() - window.getHeight() - 16);
