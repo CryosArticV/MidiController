@@ -72,5 +72,10 @@ public class DisplayPane extends BreezeTilePane {
             }
             return displayPos;
         }
+
+        public Map<Double, ArrayList<Display>> getDisplayPositions() {
+            return getDisplayPositions(getDisplays());
+        }
+
     }
 }
