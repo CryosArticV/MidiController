@@ -1,6 +1,7 @@
 package org.cryos.arctic.v.gui;
 
 import javafx.application.Application;
+import javafx.scene.control.Alert;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
 import org.apache.logging.log4j.LogManager;
@@ -9,6 +10,7 @@ import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
 import org.cryos.arctic.v.gui.breezy.loaders.GlobalPath;
 import org.cryos.arctic.v.gui.page.PageSetup;
+import org.cryos.arctic.v.intel.IntelAPI;
 
 import java.io.IOException;
 import java.io.InputStream;
