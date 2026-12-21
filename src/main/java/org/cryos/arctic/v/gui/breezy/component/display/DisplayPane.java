@@ -27,6 +27,8 @@ public class DisplayPane extends Pane {
 //                ))
         );
         displaySystem = new DisplaySystem();
+        widthProperty().addListener((obs, oldValue, newValue) -> update());
+        heightProperty().addListener((obs, oldValue, newValue) -> update());
     }
 
     public void update() {
