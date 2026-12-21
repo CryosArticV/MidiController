@@ -19,6 +19,7 @@ public class DisplaySystem {
 
     public ArrayList<Display> getDisplays() {
         ObservableList<Screen> screens = Screen.getScreens();
+        ArrayList<Display> displays = new ArrayList<>();
         for (Screen screen : screens) {
             Rectangle2D visualBounds = screen.getVisualBounds();
             Rectangle2D bounds = screen.getBounds();
