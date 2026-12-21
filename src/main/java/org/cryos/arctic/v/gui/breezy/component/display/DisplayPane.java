@@ -15,5 +15,9 @@ public class DisplayPane extends BreezeTilePane {
         for (Display d : display) {
             System.out.println(d.toString());
         }
+        setVgap(10);
+        setHgap(10);
+        setPrefColumns(5);
+        setPrefRows(5);
     }
 }
