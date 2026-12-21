@@ -44,7 +44,7 @@ public class DisplayPane extends BreezeTilePane {
     static class DisplaySystem {
         private final Logger logger = LogManager.getLogger(DisplaySystem.class);
 
-        public ArrayList<Display> getDisplays() {
+        private ArrayList<Display> getDisplays() {
             ObservableList<Screen> screens = Screen.getScreens();
             ArrayList<Display> displays = new ArrayList<>();
             for (Screen screen : screens) {
@@ -63,7 +63,7 @@ public class DisplayPane extends BreezeTilePane {
             }
         }
 
-        public Map<Double, ArrayList<Display>> getDisplayPositions(ArrayList<Display> displays) {
+        private Map<Double, ArrayList<Display>> getDisplayPositions(ArrayList<Display> displays) {
             Map<Double, ArrayList<Display>> displayPos = new HashMap<>();
             for (Display display : displays) {
                 logger.info(display.toString());
