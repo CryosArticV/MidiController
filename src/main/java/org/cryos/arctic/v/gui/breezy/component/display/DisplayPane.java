@@ -21,7 +21,22 @@ public class DisplayPane extends Pane {
     private final Logger logger = LogManager.getLogger(DisplayPane.class);
 
     public DisplayPane() {
-        setBackground(BackgroundLibrary.BASE_BACKGROUND);
+        setBackground(
+//                new Background(new BackgroundFill(
+//                        BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill(),
+                BackgroundLibrary.BASE_BACKGROUND
+//                                .getFills().getFirst().getRadii(),
+//                        new Insets(5)
+//                ))
+        );
+//        setBackground(
+//                new Background(new BackgroundFill(
+//                        BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill(),
+//                        BackgroundLibrary.BASE_BACKGROUND
+//                                .getFills().getFirst().getRadii(),
+//                        new Insets(-10)
+//                ))
+//        );
         displaySystem = new DisplaySystem();
     }
 
