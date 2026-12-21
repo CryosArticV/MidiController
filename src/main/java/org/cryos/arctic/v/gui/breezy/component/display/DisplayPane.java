@@ -1,13 +1,17 @@
 package org.cryos.arctic.v.gui.breezy.component.display;
 
-import javafx.collections.ObservableList;
-import javafx.geometry.Rectangle2D;
+import javafx.geometry.Insets;
+import javafx.geometry.Pos;
+import javafx.scene.layout.Background;
+import javafx.scene.layout.BackgroundFill;
 import javafx.scene.layout.Pane;
-import javafx.stage.Screen;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
+import org.cryos.arctic.v.gui.breezy.component.control.BreezeButton;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 
+import java.awt.*;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
