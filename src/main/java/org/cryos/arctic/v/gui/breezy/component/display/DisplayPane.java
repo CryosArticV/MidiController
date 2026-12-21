@@ -37,7 +37,8 @@ public class DisplayPane extends Pane {
 
         for (int i = 0; i < displays.size(); i++) {
             Display display = displays.get(i);
-            BreezeButton button = new BreezeButton("B" + i);
+            Paint base = Paint.valueOf("#e8e8e8");//c9c9c9
+            BreezeButton button = new BreezeButton("B" + i, base);
             button.setPrefWidth(display.width() * SCALE_FACTOR);
             button.setPrefHeight(display.height() * SCALE_FACTOR);
             button.setLayoutX(display.minX() * SCALE_FACTOR);
