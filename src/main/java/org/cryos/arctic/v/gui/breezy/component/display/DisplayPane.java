@@ -36,10 +36,22 @@ public class DisplayPane extends Pane {
     }
 
     public void update() {
-        Map<Double, ArrayList<Display>> displayPos = displaySystem.getDisplayPositions();
+        getChildren().clear();
 
-        double displayWidth = getWidth();
-        double displayHeight = getHeight();
+        ArrayList<Display> displays = displaySystem.getDisplays();
+        if (displays.isEmpty()) return;
+
+        final double SCALE_FACTOR = 0.1;
+
+        for (int i = 0; i < displays.size(); i++) {
+            Display display = displays.get(i);
+            BreezeButton button = new BreezeButton("B" + i);
+            button.setPrefWidth(display.width() * SCALE_FACTOR);
+            button.setPrefHeight(display.height() * SCALE_FACTOR);
+            button.setLayoutX(display.minX() * SCALE_FACTOR);
+            button.setLayoutY(display.minY() * SCALE_FACTOR);
+            getChildren().add(button);
+        }
     }
 
     static class DisplaySystem {
