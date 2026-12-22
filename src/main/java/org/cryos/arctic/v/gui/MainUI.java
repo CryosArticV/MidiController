@@ -76,6 +76,7 @@ public class MainUI extends Application {
         dataBox.setPrefSize(600, 400);
         dataBox.update();
 
+        // container that will display anything that is not using touch bar
         BreezeBorderPane dataBoxContainer = new BreezeBorderPane();
         dataBoxContainer.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
         dataBoxContainer.setPadding(InsetLibrary.CENTER_10);
