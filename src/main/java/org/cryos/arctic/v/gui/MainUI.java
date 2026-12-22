@@ -70,8 +70,15 @@ public class MainUI extends Application {
         stage.setY(screen.getMaxY() - stage.getHeight() - 16);
 
         DisplayPane displayPane = new DisplayPane();
+        displayPane.setPrefSize(600, 400);
         displayPane.update();
-        BreezeWindow window = new BreezeWindow(displayPane, "BreezeWindow", 600, 600);
+
+        BreezeBorderPane borderPane = new BreezeBorderPane();
+        borderPane.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
+        borderPane.setPadding(InsetLibrary.CENTER_10);
+        borderPane.setCenter(displayPane);
+
+        BreezeWindow window = new BreezeWindow(borderPane, "BreezeWindow", 600, 600);
         window.show();
 
     }

@@ -23,7 +23,7 @@ public class DisplayPane extends Pane {
 //                        BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill(),
                 BackgroundLibrary.BASE_BACKGROUND
 //                                .getFills().getFirst().getRadii(),
-//                        new Insets(5)
+//                        InsetLibrary.CENTER_5
 //                ))
         );
         displaySystem = new DisplaySystem();

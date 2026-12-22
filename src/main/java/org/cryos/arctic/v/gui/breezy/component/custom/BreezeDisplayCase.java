@@ -12,6 +12,7 @@ import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.control.BreezeLabel;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
+import org.cryos.arctic.v.gui.breezy.loaders.InsetLibrary;
 
 public class BreezeDisplayCase extends BreezeBorderPane {
 
@@ -21,7 +22,7 @@ public class BreezeDisplayCase extends BreezeBorderPane {
 
     public BreezeDisplayCase(String caseText) {
 
-        setPadding(new Insets(5));
+        setPadding(InsetLibrary.CENTER_5);
         setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
 
         setMinWidth(240);

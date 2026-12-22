@@ -14,6 +14,7 @@ import org.cryos.arctic.v.gui.breezy.component.BreezeListCell;
 import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.ColorLoader;
 import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
+import org.cryos.arctic.v.gui.breezy.loaders.InsetLibrary;
 
 import java.util.Collection;
 
@@ -56,7 +57,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             {
                 listView.setBackground(BackgroundLibrary.BASE_BACKGROUND);
                 listView.setFixedCellSize(30);
-                listView.setPadding(new Insets(5));
+                listView.setPadding(InsetLibrary.CENTER_5);
             }
 
             @Override
