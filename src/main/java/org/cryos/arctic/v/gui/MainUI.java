@@ -39,16 +39,16 @@ public class MainUI extends Application {
 
         logger.info("Midi Controller UI Startup");
 
-        BreezeBorderPane breezeBorderPane = new BreezeBorderPane();
-        breezeBorderPane.setPrefSize(800, 40);
+        BreezeBorderPane touchBar = new BreezeBorderPane();
+        touchBar.setPrefSize(800, 40);
 
-        PageSetup.setConfigPage(breezeBorderPane);
+        PageSetup.setConfigPage(touchBar);
         logger.info("Config Panel Ready");
 
-        BreezeScene scene = new BreezeScene(breezeBorderPane, 800, 48);
+        BreezeScene scene = new BreezeScene(touchBar, 800, 48);
 
         BreezeStage.stageSetup(stage);
-        BreezeStage.movableStage(stage, breezeBorderPane);
+        BreezeStage.movableStage(stage, touchBar);
         stage.setScene(scene);
         stage.setTitle("Breeze");
         try {
@@ -75,12 +75,12 @@ public class MainUI extends Application {
         breezeDisplayPane.setPrefSize(600, 400);
         breezeDisplayPane.update();
 
-        BreezeBorderPane mainPane = new BreezeBorderPane();
-        mainPane.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
-        mainPane.setPadding(InsetLibrary.CENTER_10);
-        mainPane.setCenter(breezeDisplayPane);
+        BreezeBorderPane dataBar = new BreezeBorderPane();
+        dataBar.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
+        dataBar.setPadding(InsetLibrary.CENTER_10);
+        dataBar.setCenter(breezeDisplayPane);
 
-        BreezeWindow window = new BreezeWindow(mainPane, "BreezeWindow", 600, 600);
+        BreezeWindow window = new BreezeWindow(dataBar, "BreezeWindow", 600, 600);
         window.show();
     }
 
