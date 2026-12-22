@@ -42,22 +42,21 @@ public class MainUI extends Application {
         BreezeBorderPane touchBar = new BreezeBorderPane();
         touchBar.setPrefSize(800, 40);
 
+        BreezeBorderPane touchBarContainer = new BreezeBorderPane();
+        touchBarContainer.setBreezeCenter(touchBar, Pos.CENTER);
+
         PageSetup.setConfigPage(touchBar);
         logger.info("Config Panel Ready");
 
-        BreezeScene scene = new BreezeScene(touchBar, 800, 48);
+        BreezeWindow mainWindow = new BreezeWindow(touchBarContainer, "MidiController TouchBar", 800, 48);
 
-        BreezeStage.stageSetup(stage);
-        BreezeStage.movableStage(stage, touchBar);
-        stage.setScene(scene);
-        stage.setTitle("Breeze");
         try {
             for (int res : new int[]{16, 32, 48, 64, 128, 256, 512, 1024}) {
                 InputStream resourceAsStream = getClass().getResourceAsStream(GlobalPath.ROOT_PATH + "/logo/MidiController_Logo_v1_" + res + ".png");
                 if (resourceAsStream == null) {
                     throw new Exception("Logo Resource Stream is Null > " + res + "px");
                 }
-                stage.getIcons().add(new Image(resourceAsStream));
+                mainWindow.getIcons().add(new Image(resourceAsStream));
             }
         } catch (Exception e) {
             System.err.println("Unable to load logo");
@@ -65,11 +64,12 @@ public class MainUI extends Application {
         }
 
         logger.info("Midi Controller Ready to Use!");
-        stage.show();
+        mainWindow.show();
 
+        // positioning touch bar to the bottom of the main screen
         Rectangle2D screen = Screen.getPrimary().getVisualBounds();
-        stage.setX(screen.getMinX() + (screen.getWidth() - stage.getWidth()) / 2);
-        stage.setY(screen.getMaxY() - stage.getHeight() - 16);
+        mainWindow.setX(screen.getMinX() + (screen.getWidth() - mainWindow.getWidth()) / 2);
+        mainWindow.setY(screen.getMaxY() - mainWindow.getHeight() - 16);
 
         BreezeDisplayPane breezeDisplayPane = new BreezeDisplayPane();
         breezeDisplayPane.setPrefSize(600, 400);
