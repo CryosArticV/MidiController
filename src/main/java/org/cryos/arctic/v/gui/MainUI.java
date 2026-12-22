@@ -71,17 +71,18 @@ public class MainUI extends Application {
         mainWindow.setX(screen.getMinX() + (screen.getWidth() - mainWindow.getWidth()) / 2);
         mainWindow.setY(screen.getMaxY() - mainWindow.getHeight() - 16);
 
-        BreezeDisplayPane breezeDisplayPane = new BreezeDisplayPane();
-        breezeDisplayPane.setPrefSize(600, 400);
-        breezeDisplayPane.update();
+        // data bar
+        BreezeDisplayPane dataBox = new BreezeDisplayPane();
+        dataBox.setPrefSize(600, 400);
+        dataBox.update();
 
-        BreezeBorderPane dataBar = new BreezeBorderPane();
-        dataBar.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
-        dataBar.setPadding(InsetLibrary.CENTER_10);
-        dataBar.setCenter(breezeDisplayPane);
+        BreezeBorderPane dataBoxContainer = new BreezeBorderPane();
+        dataBoxContainer.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
+        dataBoxContainer.setPadding(InsetLibrary.CENTER_10);
+        dataBoxContainer.setBreezeCenter(dataBox, Pos.CENTER);
 
-        BreezeWindow window = new BreezeWindow(dataBar, "BreezeWindow", 600, 600);
-        window.show();
+        BreezeWindow dataWindow = new BreezeWindow(dataBoxContainer, "MidiController DataBox", 600, 600);
+        dataWindow.show();
     }
 
     enum Position {
