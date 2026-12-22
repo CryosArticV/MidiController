@@ -61,7 +61,7 @@ public class DisplayPane extends Pane {
             Display display = displays.get(i);
 
             Paint base = Paint.valueOf("#e8e8e8");//c9c9c9
-            BreezeButton button = new BreezeButton("B" + i, base);
+            BreezeButton button = new BreezeButton("Display " + i, base);
             button.setBorder(new Border(new BorderStroke(((Color) base).deriveColor(.5, 0.5, 0.9, 1), BorderStrokeStyle.SOLID, new CornerRadii(5), new BorderWidths(2))));
 
             button.setPrefWidth(display.width() * SCALE_FACTOR);
