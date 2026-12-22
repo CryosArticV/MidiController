@@ -75,12 +75,12 @@ public class MainUI extends Application {
         displayPane.setPrefSize(600, 400);
         displayPane.update();
 
-        BreezeBorderPane borderPane = new BreezeBorderPane();
-        borderPane.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
-        borderPane.setPadding(InsetLibrary.CENTER_10);
-        borderPane.setCenter(displayPane);
+        BreezeBorderPane mainPane = new BreezeBorderPane();
+        mainPane.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
+        mainPane.setPadding(InsetLibrary.CENTER_10);
+        mainPane.setCenter(displayPane);
 
-        BreezeWindow window = new BreezeWindow(borderPane, "BreezeWindow", 600, 600);
+        BreezeWindow window = new BreezeWindow(mainPane, "BreezeWindow", 600, 600);
         window.show();
 
     }
