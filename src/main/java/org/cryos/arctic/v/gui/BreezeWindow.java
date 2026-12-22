@@ -10,6 +10,8 @@ public class BreezeWindow extends Stage {
 
         setScene(new BreezeScene(root, width, height));
         root.setPrefSize(width, height);
+        root.setMaxSize(width, height);
+        root.setMinSize(width, height);
 
         BreezeStage.movableStage(this, root);
         BreezeStage.stageSetup(this);
