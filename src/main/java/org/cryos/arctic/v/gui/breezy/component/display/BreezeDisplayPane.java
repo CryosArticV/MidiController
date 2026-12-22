@@ -13,19 +13,12 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
-public class DisplayPane extends Pane {
+public class BreezeDisplayPane extends Pane {
     private final DisplaySystem displaySystem;
-    private final Logger logger = LogManager.getLogger(DisplayPane.class);
+    private final Logger logger = LogManager.getLogger(BreezeDisplayPane.class);
 
-    public DisplayPane() {
-        setBackground(
-//                new Background(new BackgroundFill(
-//                        BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill(),
-                BackgroundLibrary.BASE_BACKGROUND
-//                                .getFills().getFirst().getRadii(),
-//                        InsetLibrary.CENTER_5
-//                ))
-        );
+    public BreezeDisplayPane() {
+        setBackground(BackgroundLibrary.BASE_BACKGROUND);
         displaySystem = new DisplaySystem();
         widthProperty().addListener((obs, oldValue, newValue) -> update());
         heightProperty().addListener((obs, oldValue, newValue) -> update());
@@ -34,7 +27,7 @@ public class DisplayPane extends Pane {
     public void update() {
         getChildren().clear();
 
-        ArrayList<Display> displays = displaySystem.getDisplays();
+        ArrayList<BreezeDisplay> displays = displaySystem.getDisplays();
         if (displays.isEmpty()) return;
 
         // final scale is low because the actual monitor size is huge
@@ -45,7 +38,7 @@ public class DisplayPane extends Pane {
         double totalW = 0, totalH = 0;
 
         // go through each display and find the bounds of the entire display matrix.
-        for (Display display : displays) {
+        for (BreezeDisplay display : displays) {
             // right edge of pane - display.minX() + display.width()
             // bottom edge of pane - display.minY() + display.height()
             totalW = Math.max(totalW, display.minX() + display.width());
@@ -58,10 +51,10 @@ public class DisplayPane extends Pane {
 
         // place each button
         for (int i = 0; i < displays.size(); i++) {
-            Display display = displays.get(i);
+            BreezeDisplay display = displays.get(i);
 
             Paint base = Paint.valueOf("#e8e8e8");//c9c9c9
-            BreezeButton button = new BreezeButton("Display " + i, base);
+            BreezeButton button = new BreezeButton("BreezeDisplay " + i, base);
             button.setBorder(new Border(new BorderStroke(((Color) base).deriveColor(.5, 0.5, 0.9, 1), BorderStrokeStyle.SOLID, new CornerRadii(5), new BorderWidths(2))));
 
             button.setPrefWidth(display.width() * SCALE_FACTOR);
@@ -76,32 +69,32 @@ public class DisplayPane extends Pane {
     static class DisplaySystem {
         private final Logger logger = LogManager.getLogger(DisplaySystem.class);
 
-        public ArrayList<Display> getDisplays() {
-            ArrayList<Display> displays = new ArrayList<>();
+        public ArrayList<BreezeDisplay> getDisplays() {
+            ArrayList<BreezeDisplay> displays = new ArrayList<>();
             GraphicsEnvironment env = GraphicsEnvironment.getLocalGraphicsEnvironment();
 
             for (GraphicsDevice device : env.getScreenDevices()) {
                 Rectangle bounds = device.getDefaultConfiguration().getBounds();
                 DisplayMode mode = device.getDisplayMode();
 
-                displays.add(new Display(bounds.x, bounds.y,
+                displays.add(new BreezeDisplay(bounds.x, bounds.y,
                         mode.getWidth(), mode.getHeight()));
             }
             return displays;
         }
 
-        public void printDisplays(Map<Double, ArrayList<Display>> displayPos) {
-            for (ArrayList<Display> displayList : displayPos.values()) {
-                for (Display display : displayList) {
+        public void printDisplays(Map<Double, ArrayList<BreezeDisplay>> displayPos) {
+            for (ArrayList<BreezeDisplay> displayList : displayPos.values()) {
+                for (BreezeDisplay display : displayList) {
                     System.out.print("{" + display.minX() + ", " + display.minY() + "}\t\t");
                 }
                 System.out.println();
             }
         }
 
-        private Map<Double, ArrayList<Display>> getDisplayPositions(ArrayList<Display> displays) {
-            Map<Double, ArrayList<Display>> displayPos = new HashMap<>();
-            for (Display display : displays) {
+        private Map<Double, ArrayList<BreezeDisplay>> getDisplayPositions(ArrayList<BreezeDisplay> displays) {
+            Map<Double, ArrayList<BreezeDisplay>> displayPos = new HashMap<>();
+            for (BreezeDisplay display : displays) {
                 logger.info(display.toString());
                 displayPos.putIfAbsent(display.minY(), new ArrayList<>());
                 displayPos.get(display.minY()).add(display);
@@ -109,7 +102,7 @@ public class DisplayPane extends Pane {
             return displayPos;
         }
 
-        public Map<Double, ArrayList<Display>> getDisplayPositions() {
+        public Map<Double, ArrayList<BreezeDisplay>> getDisplayPositions() {
             return getDisplayPositions(getDisplays());
         }
 
