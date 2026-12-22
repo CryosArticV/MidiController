@@ -18,17 +18,13 @@ import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 import java.util.Collection;
 
 public class BreezeComboBox<T> extends ComboBox<T> {
-    private static final Background HOVER_BACKGROUND = new Background(new BackgroundFill(
-            ((Color) BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill()).deriveColor(0, 1, 0.9, 1),
-            new CornerRadii(4),
-            Insets.EMPTY
-    ));
+
     private final Color color = (Color) BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill();
 
     public BreezeComboBox(String promptText) {
 
         getStyleClass().remove("combo-box"); // default combo box css
-        setBackground(HOVER_BACKGROUND); // set background
+        setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER); // set background
 
         setHeight(30);
         setPrefHeight(30);
@@ -47,7 +43,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             protected void updateItem(T item, boolean empty) {
                 super.updateItem(item, empty);
                 setText(empty ? "" : item.toString());
-                setBackground(HOVER_BACKGROUND);
+                setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
                 setTextFill(ColorLoader.getColor(color));
                 setFont(FontLibrary.getPARAGRAPH_FONT_16());
             }
@@ -78,7 +74,7 @@ public class BreezeComboBox<T> extends ComboBox<T> {
             if (newSkin == null) return;
 
             Node arrowButton = lookup(".arrow-button");
-            if (arrowButton instanceof Region r) r.setBackground(HOVER_BACKGROUND);
+            if (arrowButton instanceof Region r) r.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
 
             Node arrow = lookup(".arrow");
             if (arrow instanceof Region r) r.setBackground(new Background(new BackgroundFill(

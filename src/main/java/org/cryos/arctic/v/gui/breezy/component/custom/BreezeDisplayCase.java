@@ -14,11 +14,7 @@ import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.FontLibrary;
 
 public class BreezeDisplayCase extends BreezeBorderPane {
-    private static final Background HOVER_BACKGROUND = new Background(new BackgroundFill(
-            ((Color) BackgroundLibrary.BASE_BACKGROUND.getFills().getFirst().getFill()).deriveColor(0, 1, 0.9, 1),
-            new CornerRadii(4),
-            Insets.EMPTY
-    ));
+
     private final BreezeLabel caseLabel;
     private final HBox caseBox;
     private final ObservableList<Node> buttonList;
@@ -26,7 +22,7 @@ public class BreezeDisplayCase extends BreezeBorderPane {
     public BreezeDisplayCase(String caseText) {
 
         setPadding(new Insets(5));
-        setBackground(HOVER_BACKGROUND);
+        setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
 
         setMinWidth(240);
         setPrefWidth(VBox.USE_COMPUTED_SIZE);
@@ -37,7 +33,7 @@ public class BreezeDisplayCase extends BreezeBorderPane {
         setMaxHeight(50);
 
         caseLabel = new BreezeLabel(caseText, FontLibrary.getPARAGRAPH_FONT_16());
-        caseLabel.setBackground(HOVER_BACKGROUND);
+        caseLabel.setBackground(BackgroundLibrary.BASE_BACKGROUND_DARKER);
         caseLabel.setMinWidth(120);
         caseLabel.setPrefWidth(120);
         caseLabel.setMaxWidth(120);
