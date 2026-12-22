@@ -11,7 +11,9 @@ import org.apache.logging.log4j.Logger;
 import org.cryos.arctic.v.gui.breezy.component.BreezeBorderPane;
 import org.cryos.arctic.v.gui.breezy.component.BreezeScene;
 import org.cryos.arctic.v.gui.breezy.component.display.DisplayPane;
+import org.cryos.arctic.v.gui.breezy.loaders.BackgroundLibrary;
 import org.cryos.arctic.v.gui.breezy.loaders.GlobalPath;
+import org.cryos.arctic.v.gui.breezy.loaders.InsetLibrary;
 import org.cryos.arctic.v.gui.page.PageSetup;
 import org.cryos.arctic.v.intel.IntelAPI;
 
