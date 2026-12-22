@@ -82,7 +82,6 @@ public class MainUI extends Application {
 
         BreezeWindow window = new BreezeWindow(mainPane, "BreezeWindow", 600, 600);
         window.show();
-
     }
 
     enum Position {
