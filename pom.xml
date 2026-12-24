@@ -11,6 +11,8 @@
     <url>http://maven.apache.org</url>
     <modules>
         <module>breezy</module>
+        <module>core</module>
+        <module>app</module>
     </modules>
 
     <properties>
