@@ -10,6 +10,7 @@
     </parent>
 
     <artifactId>app</artifactId>
+    <name>MidiController</name>
 
     <profiles>
         <profile>
@@ -29,7 +30,7 @@
                         <groupId>org.panteleyev</groupId>
                         <artifactId>jpackage-maven-plugin</artifactId>
                         <configuration>
-                            <macPackageName>MidiController</macPackageName>
+                            <macPackageName>${name}</macPackageName>
                             <macSign>true</macSign>
                         </configuration>
                     </plugin>
@@ -54,7 +55,7 @@
                         <groupId>org.panteleyev</groupId>
                         <artifactId>jpackage-maven-plugin</artifactId>
                         <configuration>
-                            <macPackageName>MidiController</macPackageName>
+                            <macPackageName>${name}</macPackageName>
                         </configuration>
                     </plugin>
                 </plugins>
@@ -134,7 +135,7 @@
                             <linuxShortcut>true</linuxShortcut>
                             <linuxMenuGroup>Utility</linuxMenuGroup>
                             <!--                            <linuxAppRelease>alpha</linuxAppRelease>-->
-                            <linuxPackageName>MidiController</linuxPackageName>
+                            <linuxPackageName>${name}</linuxPackageName>
                         </configuration>
                     </plugin>
                 </plugins>
@@ -161,7 +162,7 @@
                             <linuxShortcut>true</linuxShortcut>
                             <linuxMenuGroup>Utility</linuxMenuGroup>
                             <!--                            <linuxAppRelease>alpha</linuxAppRelease>-->
-                            <linuxPackageName>MidiController</linuxPackageName>
+                            <linuxPackageName>${name}</linuxPackageName>
                         </configuration>
                     </plugin>
                 </plugins>
