@@ -49,7 +49,7 @@ public class PageSetup {
         deviceList.setMaxWidth(Double.MAX_VALUE);
         HBox.setHgrow(deviceList, Priority.ALWAYS);
 
-        deviceList.addAll(new ArrayList<>(Arrays.asList("Piano", "Guitar", "Cello", "Flute")));
+        deviceList.addAll(new ArrayList<>(Arrays.asList("Piano", "Guitar", "Cello", "Flute", "Digital Drums", "Bass", "Violin")));
         BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT), ColorLoader.BASIC_RED, true);
         exitButton.setOnAction(e -> System.exit(0));
 
