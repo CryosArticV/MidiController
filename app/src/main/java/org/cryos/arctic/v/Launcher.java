@@ -2,7 +2,6 @@ package org.cryos.arctic.v;
 
 import javafx.application.Application;
 import org.apache.logging.log4j.LogManager;
-import org.cryos.arctic.v.gui.MainUI;
 import org.cryos.arctic.v.intel.IntelAPI;
 
 /**
