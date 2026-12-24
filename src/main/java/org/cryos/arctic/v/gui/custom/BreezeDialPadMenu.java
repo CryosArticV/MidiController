@@ -1,4 +1,4 @@
-package org.cryos.arctic.v.gui.breezy.component.custom;
+package org.cryos.arctic.v.gui.custom;
 
 import javafx.animation.PauseTransition;
 import javafx.collections.FXCollections;
