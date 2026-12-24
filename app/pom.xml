@@ -171,11 +171,15 @@
     </profiles>
 
     <dependencies>
+
+        <!--    Cryos Core    -->
         <dependency>
             <groupId>org.cryos.arctic.v</groupId>
             <artifactId>core</artifactId>
             <version>${project.version}</version>
         </dependency>
+
+        <!--    Cryos Breezy GUI    -->
         <dependency>
             <groupId>org.cryos.arctic.v</groupId>
             <artifactId>breezy</artifactId>
