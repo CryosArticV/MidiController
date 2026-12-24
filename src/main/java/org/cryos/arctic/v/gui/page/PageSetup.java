@@ -53,10 +53,13 @@ public class PageSetup {
         BreezeButton exitButton = new BreezeButton("Exit", SVGLibrary.getSVG(SVGLibrary.EXIT), ColorLoader.BASIC_RED, true);
         exitButton.setOnAction(e -> System.exit(0));
 
+        BreezeButton displaysButton = new BreezeButton("Display", SVGLibrary.getSVG(SVGLibrary.DISPLAY), true);
+        displaysButton.setDisable(true);
+
         dialPadMenu.getPopup().getDisplayCases().get(1).getButtons().add(deviceList);
         dialPadMenu.getPopup().getDisplayCases().getLast().getButtons().addAll(
                 new BreezeButton("Manual", SVGLibrary.getSVG(SVGLibrary.MANUAL_BOOK), true),
-                new BreezeButton("Display", SVGLibrary.getSVG(SVGLibrary.DISPLAY), true),
+                displaysButton,
                 new BreezeButton("About", SVGLibrary.getSVG(SVGLibrary.ABOUT), true),
                 exitButton
         );
