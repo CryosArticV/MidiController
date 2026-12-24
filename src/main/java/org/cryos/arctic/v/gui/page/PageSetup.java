@@ -27,7 +27,7 @@ public class PageSetup {
         BorderPane.setMargin(sendButton, InsetLibrary.CENTER_RIGHT_8);
 
         BreezeDialPadMenu dialPadMenu = new BreezeDialPadMenu("Menu", SVGLibrary.getSVG(SVGLibrary.DIAL_PAD_MENU), null);
-//        dialPadMenu.iconify();
+        dialPadMenu.iconify();
         breezeBorderPane.setBreezeLeft(dialPadMenu, Pos.CENTER);
         BorderPane.setMargin(dialPadMenu, InsetLibrary.CENTER_LEFT_8);
 
